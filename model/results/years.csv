@@ -1,0 +1,6 @@
+year,journeys_model_k,journeys_scaled_to_plan_k,published_before_k,residents_reached_model,km_per_journey,boardings_per_journey
+2025,552,552,552,1457110,7.5,1.25
+2032,1600,1589,1618,2536319,9.2,1.49
+2038,2218,2188,2314,3605391,9.6,1.6
+2046,2893,2854,2782,4180784,10.2,1.67
+2053,3346,3278,3278,4706020,10.6,1.68

@@ -1,0 +1,786 @@
+district,neighbourhood,residents_2025
+Çankaya,Alacaatlı,46632
+Çankaya,Üniversiteler,34242
+Çankaya,Birlik,30598
+Çankaya,Yaşamkent,22677
+Çankaya,Emek,22420
+Çankaya,Beytepe,20608
+Çankaya,Mutlukent,20458
+Çankaya,Kırkkonaklar,19146
+Çankaya,Harbiye,18766
+Çankaya,Prof. Dr. Ahmet Taner Kışlalı,18751
+Çankaya,İlkbahar,17938
+Çankaya,Mürsel Uluç,17774
+Çankaya,Huzur,17039
+Çankaya,İşçi Blokları,16497
+Çankaya,Yukarı Bahçelievler,15726
+Çankaya,Ayrancı,15682
+Çankaya,Keklik Pınarı,14246
+Çankaya,Ümit,14019
+Çankaya,Koru,14010
+Çankaya,Dodurga,13355
+Çankaya,Çukurambar,12811
+Çankaya,Ahlatlıbel,12742
+Çankaya,Akpınar,12634
+Çankaya,Cevizlidere,12632
+Çankaya,İlkadım,12520
+Çankaya,Çiğdem,12508
+Çankaya,Yıldızevler,12493
+Çankaya,Oran,12122
+Çankaya,Ata,11235
+Çankaya,Dumlupınar,10721
+Çankaya,Aziziye,10625
+Çankaya,Sancak,10573
+Çankaya,Bahçelievler,10565
+Çankaya,Yukarı Dikmen,10484
+Çankaya,Konutkent,9487
+Çankaya,Osman Temiz,9194
+Çankaya,Karapınar,9161
+Çankaya,Aşıkpaşa,9017
+Çankaya,Maltepe,8988
+Çankaya,Öveçler,8726
+Çankaya,Büyükesat,8626
+Çankaya,Naci Çakır,8602
+Çankaya,Güvenevler,8528
+Çankaya,Gökkuşağı,8524
+Çankaya,Aşağı Öveçler,8229
+Çankaya,Şehit Cevdet Özdemir,8169
+Çankaya,Sokullu Mehmet Paşa,8108
+Çankaya,Devlet,7928
+Çankaya,Oğuzlar,7886
+Çankaya,Çankaya,7786
+Çankaya,Mustafa Kemal,7557
+Çankaya,Şehit Cengiz Karaca,7377
+Çankaya,Çayyolu,6925
+Çankaya,Umut,6797
+Çankaya,Hilal,6721
+Çankaya,Seyranbağları,6350
+Çankaya,Kızılırmak,6304
+Çankaya,Malazgirt,6273
+Çankaya,Kavaklıdere,6203
+Çankaya,Ertuğrulgazi,6181
+Çankaya,Çamlıtepe,6038
+Çankaya,Güzeltepe,5932
+Çankaya,Aydınlar,5544
+Çankaya,Söğütözü,5458
+Çankaya,Fakülteler,5365
+Çankaya,100.Yıl,5273
+Çankaya,Tınaztepe,5262
+Çankaya,Barbaros,5151
+Çankaya,Kazım Özalp,5104
+Çankaya,Metin Oktay,5081
+Çankaya,Yücetepe,4864
+Çankaya,Remzi Oğuz Arık,4746
+Çankaya,Anıttepe,4688
+Çankaya,Bayraktar,4436
+Çankaya,Cebeci,4375
+Çankaya,Kültür,4358
+Çankaya,Mebusevleri,4312
+Çankaya,Ön Cebeci,4117
+Çankaya,Yukarı Öveçler,3927
+Çankaya,İleri,3906
+Çankaya,Yakupabdal,3718
+Çankaya,Bağcılar,3716
+Çankaya,Göktürk,3689
+Çankaya,Nasuh Akar,3683
+Çankaya,Gaziosmanpaşa,3605
+Çankaya,Mimar Sinan,3347
+Çankaya,Murat,3300
+Çankaya,Balgat,3285
+Çankaya,Esatoğlu,3174
+Çankaya,İlker,2880
+Çankaya,İncesu,2878
+Çankaya,Muhsin Ertuğrul,2868
+Çankaya,Ehlibeyt,2804
+Çankaya,Metin Akkuş,2772
+Çankaya,Erzurum,2702
+Çankaya,Bademlidere,2568
+Çankaya,Doğuş,2465
+Çankaya,Küçükesat,2362
+Çankaya,Eti,2333
+Çankaya,Arka Topraklık,2228
+Çankaya,Zafertepe,2169
+Çankaya,Topraklık,1643
+Çankaya,Kızılay,1533
+Çankaya,Fidanlık,1395
+Çankaya,Korkutreis,1251
+Çankaya,Boztepe,843
+Çankaya,Meşrutiyet,726
+Çankaya,Karataş,682
+Çankaya,Kocatepe,670
+Çankaya,Sağlık,601
+Çankaya,Yeşilkent,568
+Çankaya,50.Yıl,415
+Çankaya,Çavuşlu,313
+Çankaya,Tohumlar,304
+Çankaya,Cumhuriyet,295
+Çankaya,Dilekler,292
+Çankaya,Karahasanlı,277
+Çankaya,Orta İmrahor,258
+Çankaya,Yayla,208
+Çankaya,Evciler,144
+Çankaya,Aşağı İmrahor,136
+Çankaya,Kömürcü,116
+Çankaya,Akarlar,92
+Çankaya,Namık Kemal,57
+Keçiören,Atapark,52630
+Keçiören,Yayla,47380
+Keçiören,Kuşcağız,45044
+Keçiören,Ayvalı,38411
+Keçiören,Şehit Kubilay,33882
+Keçiören,Esertepe,33859
+Keçiören,Bağlarbaşı,32759
+Keçiören,Kanuni,32259
+Keçiören,Etlik,30910
+Keçiören,Pınarbaşı,30464
+Keçiören,İncirli,29485
+Keçiören,Yükseltepe,29134
+Keçiören,19 Mayıs,25357
+Keçiören,Şenlik,24387
+Keçiören,Bademlik,23735
+Keçiören,Aşağı Eğlence,23348
+Keçiören,Karakaya,23231
+Keçiören,Osmangazi,22210
+Keçiören,Tepebaşı,21169
+Keçiören,Sancaktepe,20367
+Keçiören,Uyanış,18047
+Keçiören,Güçlükaya,17521
+Keçiören,Ufuktepe,17520
+Keçiören,Şefkat,16686
+Keçiören,Kavacık Subayevleri,16448
+Keçiören,Basınevleri,15182
+Keçiören,Hisar,14920
+Keçiören,Adnan Menderes,14590
+Keçiören,Yeşiltepe,14462
+Keçiören,Kamil Ocak,13752
+Keçiören,Çaldıran,13713
+Keçiören,Kafkas,13101
+Keçiören,Yakacık,12794
+Keçiören,Karargahtepe,12462
+Keçiören,Kalaba,10852
+Keçiören,Çiçekli,10688
+Keçiören,Aktepe,10279
+Keçiören,Köşk,10078
+Keçiören,Emrah,9878
+Keçiören,Şenyuva,8923
+Keçiören,Karşıyaka,8609
+Keçiören,23 Nisan,8590
+Keçiören,Ovacık,8316
+Keçiören,Güzelyurt,4743
+Keçiören,Hasköy,4465
+Keçiören,Gümüşdere,2393
+Keçiören,Yeşilöz,2010
+Keçiören,Kösrelik,238
+Keçiören,Bağlum Güzelyurt,213
+Keçiören,Sarıbeyler,164
+Keçiören,Çalseki,64
+Yenimahalle,Kardelen,36486
+Yenimahalle,Turgut Özal,32220
+Yenimahalle,Ata,29506
+Yenimahalle,Kentkoop,27452
+Yenimahalle,Çakırlar,27191
+Yenimahalle,Demetevler,27139
+Yenimahalle,Serhat,24443
+Yenimahalle,Cumhuriyet,23063
+Yenimahalle,Demetgül,20671
+Yenimahalle,Mehmet Akif Ersoy,19218
+Yenimahalle,Uğur Mumcu,18495
+Yenimahalle,Pamuklar,18198
+Yenimahalle,İlkyerleşim,18096
+Yenimahalle,İnönü,18094
+Yenimahalle,Ergazi,17743
+Yenimahalle,Çiğdemtepe,17209
+Yenimahalle,Yeni Batı,17184
+Yenimahalle,Yeşilevler,16587
+Yenimahalle,Demetlale,16443
+Yenimahalle,Ergenekon,14620
+Yenimahalle,Batı Sitesi,14235
+Yenimahalle,Beştepe,11871
+Yenimahalle,Özevler,11836
+Yenimahalle,Güventepe,11798
+Yenimahalle,Barıştepe,11742
+Yenimahalle,Yakacık,11689
+Yenimahalle,Emniyet,10991
+Yenimahalle,Susuz,10788
+Yenimahalle,Kaletepe,10459
+Yenimahalle,Karşıyaka,10235
+Yenimahalle,Avcılar,10003
+Yenimahalle,Burç,9952
+Yenimahalle,Gayret,9589
+Yenimahalle,Kuzey Yıldızı,9370
+Yenimahalle,Yuvaköy,9165
+Yenimahalle,Kayalar,9160
+Yenimahalle,Yunus Emre,8949
+Yenimahalle,Işınlar,8582
+Yenimahalle,Aşağı Yahyalar,8520
+Yenimahalle,Güzelyaka,8021
+Yenimahalle,Esentepe,7284
+Yenimahalle,Çamlıca,7253
+Yenimahalle,Anadolu,6062
+Yenimahalle,25 Mart,6042
+Yenimahalle,Gazi,5481
+Yenimahalle,Tepealtı,5379
+Yenimahalle,Varlık,5182
+Yenimahalle,Yukarı Yahyalar,4400
+Yenimahalle,Yeniçağ,4235
+Yenimahalle,Çarşı,4088
+Yenimahalle,Ostim,3630
+Yenimahalle,Ragıp Tüzün,3554
+Yenimahalle,Karacakaya,2751
+Yenimahalle,Barış,2689
+Yenimahalle,Macun,2579
+Yenimahalle,Memlik,943
+Yenimahalle,İvedikköy,546
+Yenimahalle,Ostim Osb,0
+Yenimahalle,İvedik Osb,0
+Mamak,Durali Alıç,39906
+Mamak,Başak,35618
+Mamak,General Zeki Doğan,31929
+Mamak,Yeşilbayır,28885
+Mamak,Şahintepe,27844
+Mamak,Cengizhan,27584
+Mamak,Mutlu,27160
+Mamak,Kutlu,21448
+Mamak,Küçük Kayaş,19580
+Mamak,Akşemsettin,18574
+Mamak,Peyami Safa,17433
+Mamak,Fahri Korutürk,17315
+Mamak,Yeni Bayındır,15755
+Mamak,Ege,15407
+Mamak,Ekin,15257
+Mamak,Türközü,13883
+Mamak,Aşık Veysel,13542
+Mamak,Demirlibahçe,13149
+Mamak,Misket,12278
+Mamak,Bahçelerüstü,12240
+Mamak,Tuzluçayır,12176
+Mamak,Abidinpaşa,11289
+Mamak,Diriliş,11242
+Mamak,Kazım Orbay,11012
+Mamak,Şafaktepe,10445
+Mamak,Şahap Gürler,10267
+Mamak,Hürel,10156
+Mamak,Akdere,10096
+Mamak,Altıağaç,9696
+Mamak,Balkiraz,9508
+Mamak,Gülveren,9439
+Mamak,Kıbrısköy,9353
+Mamak,Şirintepe,9050
+Mamak,Hüseyingazi,8625
+Mamak,Harman,8399
+Mamak,Saimekadın,8301
+Mamak,Çağlayan,7903
+Mamak,Bahçeleriçi,7841
+Mamak,Altınevler,7233
+Mamak,Mehtap,7209
+Mamak,Karaağaç,7121
+Mamak,Üreğil,7118
+Mamak,Zirvekent,6853
+Mamak,Kartaltepe,6629
+Mamak,Kayaş,6396
+Mamak,Boğaziçi,6377
+Mamak,Kutludüğün,4743
+Mamak,Derbent,4554
+Mamak,Araplar,4409
+Mamak,Çiğiltepe,3917
+Mamak,Bostancık,3891
+Mamak,Lalahan,2969
+Mamak,Karşıyaka,2796
+Mamak,Şehit Cengiz Topel,2085
+Mamak,Dutluk,1384
+Mamak,Gökçeyurt,968
+Mamak,Kızılca,709
+Mamak,Ortaköy,671
+Mamak,Dostlar,651
+Mamak,Tepecik,629
+Mamak,Kusunlar,590
+Mamak,Bayındır,369
+Mamak,Köstence,283
+Mamak,Yukarı İmrohor,190
+Etimesgut,Süvari,34425
+Etimesgut,Ahi Mesut,34226
+Etimesgut,Göksu,34124
+Etimesgut,Piyade,32102
+Etimesgut,Topçu,30675
+Etimesgut,Eryaman,30240
+Etimesgut,Alsancak,28158
+Etimesgut,Yeni Bağlıca,28015
+Etimesgut,Elvan,24873
+Etimesgut,İstasyon,24715
+Etimesgut,Şehit Osman Avcı,24687
+Etimesgut,30 Ağustos,23280
+Etimesgut,Bağlıca,23197
+Etimesgut,Tunahan,22686
+Etimesgut,Şeyh Şamil,18565
+Etimesgut,Atayurt,18515
+Etimesgut,Kazım Karabekir,18011
+Etimesgut,Atakent,17341
+Etimesgut,Ayyıldız,17178
+Etimesgut,Devlet,16044
+Etimesgut,Oğuzlar,15690
+Etimesgut,Güzelkent,15426
+Etimesgut,Altay,14525
+Etimesgut,Yeşilova,14038
+Etimesgut,Yavuz Selim,11127
+Etimesgut,Turkuaz,10739
+Etimesgut,Şeker,10708
+Etimesgut,Etiler,8784
+Etimesgut,Erler,8444
+Etimesgut,Yapracık,7440
+Etimesgut,Bahçekapı,4685
+Etimesgut,Fatih Sultan,4313
+Etimesgut,Yukarıyurtçu,2071
+Etimesgut,Aşağıyurtçu,1101
+Etimesgut,Şehitali,784
+Etimesgut,Balıkuyumcu,574
+Etimesgut,Orhun,525
+Etimesgut,Fevziye,427
+Sincan,Mustafa Kemal,45079
+Sincan,Pınarbaşı,43428
+Sincan,Malazgirt,33702
+Sincan,Maraşal Çakmak,33599
+Sincan,Tandoğan,30883
+Sincan,Selçuklu,29678
+Sincan,Plevne,28692
+Sincan,Saraycık,26129
+Sincan,Menderes,25897
+Sincan,Fevzi Çakmak,25669
+Sincan,29 Ekim,25122
+Sincan,Akşemsettin,22439
+Sincan,Atatürk,21845
+Sincan,Osmanlı,20385
+Sincan,Andiçen,19686
+Sincan,Adalet,18857
+Sincan,Gazi Osmanpaşa,16254
+Sincan,Törekent,16144
+Sincan,Ertuğrulgazi,15552
+Sincan,Gökçek,14564
+Sincan,Ulubatlı Hasan,14073
+Sincan,İstasyon,12714
+Sincan,Fatih,12303
+Sincan,Ahi Evran,11328
+Sincan,Mevlana,8546
+Sincan,Yunus Emre,8129
+Sincan,Alcı,6076
+Sincan,Çoğlu,2727
+Sincan,Hürriyet,2391
+Sincan,Cumhuriyet,1754
+Sincan,Yeniçimşit,1291
+Sincan,Gazi,1286
+Sincan,Osmaniye,927
+Sincan,İstiklal,916
+Sincan,Malıköy,772
+Sincan,Beyobası,705
+Sincan,Çokören,550
+Sincan,Türkobası,435
+Sincan,Hisarlıkaya,417
+Sincan,Ücret,399
+Sincan,Mülk,331
+Sincan,Yenihisar,326
+Sincan,İlyakut,267
+Sincan,Yenipeçenek,259
+Sincan,Anayurt,257
+Sincan,Yenikayı,212
+Sincan,Bacı,209
+Sincan,Alagöz,203
+Sincan,Akçaören,190
+Sincan,Tatlar,152
+Sincan,Çiçektepe,145
+Sincan,Polatlar,141
+Sincan,Girmeç,119
+Sincan,Esenler,112
+Sincan,Erkeksu,102
+Sincan,Kesiktaş,77
+Sincan,İncirlik,63
+Sincan,Ahi Evran Osb,0
+Sincan,Malıköy Başkent Osb,0
+Sincan,Alcı Osb,0
+Sincan,Malıköy Anadolu Osb,0
+Sincan,Malıköy Dökümcüler Osb,0
+Altındağ,Karapürçek,85305
+Altındağ,Beşikkaya,38916
+Altındağ,Güneşevler,35757
+Altındağ,Battalgazi,35293
+Altındağ,Yıldıztepe,29845
+Altındağ,Başpınar,23866
+Altındağ,Aydınlıkevler,23471
+Altındağ,Gültepe,21675
+Altındağ,Baraj,21078
+Altındağ,Örnek,20058
+Altındağ,Feridun Çelik,15625
+Altındağ,Zübeyde Hanım,15007
+Altındağ,Doğantepe,13253
+Altındağ,Karacaören,8910
+Altındağ,Hacettepe,8097
+Altındağ,Hacı Bayram,6039
+Altındağ,Ulubey,5177
+Altındağ,Kale,3320
+Altındağ,Önder,2047
+Altındağ,Atıfbey,1538
+Altındağ,Solfasol,1311
+Altındağ,Kavaklı,990
+Altındağ,Peçenek,570
+Altındağ,Gicik,373
+Altındağ,Tatlar,328
+Altındağ,Aydıncık,223
+Gölbaşı,Bahçelievler,29306
+Gölbaşı,Eymir,24586
+Gölbaşı,Seğmenler,23777
+Gölbaşı,Karşıyaka,16290
+Gölbaşı,Şafak,10908
+Gölbaşı,Kızılcaşar,10749
+Gölbaşı,İncek,8700
+Gölbaşı,Gaziosmanpaşa,8133
+Gölbaşı,Taşpınar,6148
+Gölbaşı,Hacılar,4811
+Gölbaşı,Örencik,4219
+Gölbaşı,Tulumtaş,3592
+Gölbaşı,Ballıkpınar,1692
+Gölbaşı,Oğulbey,1217
+Gölbaşı,Karagedik Aydın,1210
+Gölbaşı,Oyaca Akarsu,1079
+Gölbaşı,Karagedik Ercan,1039
+Gölbaşı,Gökçehüyük,972
+Gölbaşı,Yurtbeyi,904
+Gölbaşı,Selametli Şehit Emrah,853
+Gölbaşı,Oyaca Yeşilçam,774
+Gölbaşı,Karaoğlan,770
+Gölbaşı,Emirler,730
+Gölbaşı,Hacıhasan,649
+Gölbaşı,Bezirhane,638
+Gölbaşı,Koparan,594
+Gölbaşı,Velihimmetli,593
+Gölbaşı,Topaklı,524
+Gölbaşı,Yaylabağ,518
+Gölbaşı,Dikilitaş,417
+Gölbaşı,Yağlıpınar,396
+Gölbaşı,İkizce,387
+Gölbaşı,Yavrucuk,386
+Gölbaşı,Boyalık,380
+Gölbaşı,Çimşit,380
+Gölbaşı,Bağiçi,360
+Gölbaşı,Mahmatlı,360
+Gölbaşı,Hacımuratlı,353
+Gölbaşı,Akörençarşak,347
+Gölbaşı,Halaçlı,333
+Gölbaşı,Karaali Merkez,308
+Gölbaşı,Karaali Yazlık,295
+Gölbaşı,Karacaören,273
+Gölbaşı,Gölbek,260
+Gölbaşı,Subaşı,255
+Gölbaşı,Ahiboz,226
+Gölbaşı,Çayırlı,199
+Gölbaşı,Soğulcak,188
+Gölbaşı,Tepeyurt,155
+Gölbaşı,Günalan,145
+Gölbaşı,Mahmatlıbahçe,144
+Gölbaşı,Altunçanak,109
+Gölbaşı,Kırıklı,108
+Gölbaşı,Çeltek,71
+Pursaklar,Merkez,36616
+Pursaklar,Mimar Sinan,29232
+Pursaklar,Fatih,26657
+Pursaklar,Saray Fatih,21455
+Pursaklar,Yunus Emre,18325
+Pursaklar,Saray Cumhuriyet,16116
+Pursaklar,Tevfik İleri,6018
+Pursaklar,Altınova,4181
+Pursaklar,Saray Osmangazi,2309
+Pursaklar,Ayyıldız,2060
+Pursaklar,Yıldırım Beyazıt,1343
+Pursaklar,Saray Gümüşoluk,1261
+Pursaklar,Sirkeli Yeşilova,877
+Pursaklar,Peçenek,613
+Pursaklar,Sirkeli Yeşilyurt,607
+Pursaklar,Kösrelikkızığı,377
+Pursaklar,Karşıyaka,307
+Pursaklar,Yeni Karaköy,201
+Pursaklar,Abadan,143
+Pursaklar,Yuva,115
+Pursaklar,Karaköy,68
+Polatlı,Şehitlik,27789
+Polatlı,Şentepe,18136
+Polatlı,Fatih,11341
+Polatlı,Zafer,10183
+Polatlı,Cumhuriyet,9484
+Polatlı,Mehmetakif,8357
+Polatlı,İstiklal,7306
+Polatlı,Gazi,6233
+Polatlı,Kurtuluş,5969
+Polatlı,Yeni,3097
+Polatlı,Basrı,2480
+Polatlı,Esentepe,1905
+Polatlı,Gülveren,1663
+Polatlı,Çamlıca,1089
+Polatlı,Beylikköprü,886
+Polatlı,Karahamzalı,703
+Polatlı,Sarıoba,616
+Polatlı,İğciler,493
+Polatlı,Şabanözü,440
+Polatlı,Ömerler,408
+Polatlı,Uzunbey,406
+Polatlı,Karapınar,402
+Polatlı,Yeniköseler,386
+Polatlı,Kargalı,385
+Polatlı,Karailyas,352
+Polatlı,İnler,351
+Polatlı,Kuşcu,343
+Polatlı,Şıhahmetli,307
+Polatlı,Karaahmet,288
+Polatlı,Müslüm,276
+Polatlı,Poyraz,272
+Polatlı,Yağcıoğlu,251
+Polatlı,Macun,249
+Polatlı,Eskiköseler,246
+Polatlı,Beyceğiz,244
+Polatlı,Türktaciri,244
+Polatlı,Sazlar,232
+Polatlı,Yeşilöz,227
+Polatlı,Ilıca,224
+Polatlı,Karacaahmet,221
+Polatlı,Türkkarsak,221
+Polatlı,Güreş,217
+Polatlı,Özyurt,202
+Polatlı,Babayakup,200
+Polatlı,Yenimehmetli,199
+Polatlı,Yassıhüyük,198
+Polatlı,Üçpınar,190
+Polatlı,Yüzükbaşı,187
+Polatlı,Çekirdeksiz,186
+Polatlı,Hacıosmanoğlu,181
+Polatlı,Hacıtuğrul,179
+Polatlı,Kıranharmanı,176
+Polatlı,Şeyhali,173
+Polatlı,Tatlıkuyu,173
+Polatlı,Çanakçı,172
+Polatlı,Sakarya,171
+Polatlı,Sivri,166
+Polatlı,Hacımusa,165
+Polatlı,Kabak,165
+Polatlı,Sarıhalil,165
+Polatlı,Adatoprakpınar,162
+Polatlı,Eskipolatlı,159
+Polatlı,Eskikarsak,150
+Polatlı,Gençali,149
+Polatlı,Olukpınar,149
+Polatlı,Gülpınar,147
+Polatlı,Yaralı,141
+Polatlı,Beşköprü,136
+Polatlı,Yıldızlı,129
+Polatlı,Ördekgölü,128
+Polatlı,Kayabaşı,121
+Polatlı,Oğuzlar,117
+Polatlı,Tüfekçioğlu,115
+Polatlı,Hacımuslu,114
+Polatlı,Yenice,114
+Polatlı,Karabenli,107
+Polatlı,Sincik,105
+Polatlı,Yenidoğan,103
+Polatlı,Gümüşyaka,102
+Polatlı,Gündoğan,98
+Polatlı,Sinanlı,96
+Polatlı,Hıdırşeyh,92
+Polatlı,Kocahacılı,92
+Polatlı,Avdanlı,91
+Polatlı,Taşpınar,91
+Polatlı,Sabanca,90
+Polatlı,Karayavşan,83
+Polatlı,Karakaya,81
+Polatlı,Çimenceğiz,79
+Polatlı,Kızılcakışla,79
+Polatlı,Karakuyu,78
+Polatlı,Gedikli,75
+Polatlı,Yağmurbaba,68
+Polatlı,Avşar,44
+Polatlı,Toydemir,38
+Polatlı,Çekirdeksiz Osb,0
+Çubuk,Yıldırım Beyazıt,21303
+Çubuk,Cumhuriyet,19603
+Çubuk,Yavuzselim,17161
+Çubuk,Atatürk,9508
+Çubuk,Barbaros,6871
+Çubuk,Dumlupınar,6284
+Çubuk,Esenboğa Merkez,3080
+Çubuk,Akkuzulu,2978
+Çubuk,Aşağıçavundur,1566
+Çubuk,Muhsin Yazıcıoğlu,1435
+Çubuk,Yenice,995
+Çubuk,Melikşah,645
+Çubuk,Fatih,637
+Çubuk,Güldarpı,632
+Çubuk,Sünlü,550
+Çubuk,Yukarı Çavundur,446
+Çubuk,Taşpınar,408
+Çubuk,Kızılca,392
+Çubuk,Ağılcık,352
+Çubuk,Tahtayazı,292
+Çubuk,Yazır,245
+Çubuk,Kuruçay,237
+Çubuk,Susuz,209
+Çubuk,Kösrelik,205
+Çubuk,Gökçedere,192
+Çubuk,Kargın,187
+Çubuk,İkipınar,173
+Çubuk,Camili,160
+Çubuk,Kışlacık,155
+Çubuk,Kutuören,155
+Çubuk,Kapaklı,151
+Çubuk,Aşağıemirler,148
+Çubuk,Yıldırımelören,142
+Çubuk,Sarısu,140
+Çubuk,Yakuphasan,138
+Çubuk,Demirci,131
+Çubuk,Meşeli,127
+Çubuk,Sığırlıhacı,120
+Çubuk,Karadana,118
+Çubuk,Gümüşyayla,117
+Çubuk,Ovacık,115
+Çubuk,Mutlu,109
+Çubuk,Oyumiğde,108
+Çubuk,Çatokcular,106
+Çubuk,Durhasan,106
+Çubuk,Eskiçöte,106
+Çubuk,Mahmutoğlan,105
+Çubuk,Yukarıemirler,105
+Çubuk,Yılmazköy,103
+Çubuk,Eğriekin,102
+Çubuk,Ömercik,96
+Çubuk,Yiğitli,86
+Çubuk,Kuyumcu,83
+Çubuk,Uluağaç,80
+Çubuk,Dağkalafat,79
+Çubuk,Yeşilkent,79
+Çubuk,Nusratlar,78
+Çubuk,Hacılar,76
+Çubuk,Akbayır,70
+Çubuk,Çitköy,69
+Çubuk,Dedeler,67
+Çubuk,İmamhüseyin,67
+Çubuk,Küçükali,67
+Çubuk,Dalyasan,67
+Çubuk,Karaağaç,65
+Çubuk,Kavaklı,64
+Çubuk,Tuğla,61
+Çubuk,Saraycık,61
+Çubuk,Kızılöz,55
+Çubuk,Özlüce,52
+Çubuk,Yıldırımaydoğan,52
+Çubuk,Okçular,50
+Çubuk,Sarıkoz,50
+Çubuk,Karataş,48
+Çubuk,Kızılören,48
+Çubuk,Yıldırımevci,47
+Çubuk,Yukarıobruk,40
+Çubuk,Karaman,39
+Çubuk,Yaylak,39
+Çubuk,Avcıova,36
+Çubuk,Aşağıobruk,29
+Çubuk,Sele,29
+Çubuk,Karaçam,24
+Çubuk,Yazlıca,17
+Çubuk,Mutlu Osb,0
+Kahramankazan,Atatürk,34537
+Kahramankazan,Satıkadın,6309
+Kahramankazan,Akıncı,4654
+Kahramankazan,Fatih,3710
+Kahramankazan,Kayı,3541
+Kahramankazan,Yıldırımbeyazıt,1294
+Kahramankazan,İmrendi,837
+Kahramankazan,Saray,758
+Kahramankazan,Yavuz Sultan Selim,633
+Kahramankazan,Orhaniye,492
+Kahramankazan,Kanuni Sultan Süleyman,411
+Kahramankazan,Fethiye,371
+Kahramankazan,Güvenç,314
+Kahramankazan,Soğucak,297
+Kahramankazan,İçören,278
+Kahramankazan,Ciğir,265
+Kahramankazan,Emirgazi,262
+Kahramankazan,Kılıçlar,232
+Kahramankazan,Karalar,226
+Kahramankazan,Bitik,223
+Kahramankazan,Yazıbeyli,214
+Kahramankazan,Aydın,210
+Kahramankazan,Örencik,192
+Kahramankazan,Kışla,191
+Kahramankazan,Ahi,171
+Kahramankazan,Yassıören,164
+Kahramankazan,Çimşit,160
+Kahramankazan,Kınık,157
+Kahramankazan,Tekke,153
+Kahramankazan,Aşağıkaraören,144
+Kahramankazan,Uçarı,141
+Kahramankazan,Sancar,139
+Kahramankazan,Yakupderviş,137
+Kahramankazan,Alpagut,133
+Kahramankazan,Sarılar,131
+Kahramankazan,Kumpınar,126
+Kahramankazan,Dağyaka,121
+Kahramankazan,Peçenek,121
+Kahramankazan,İymir,103
+Kahramankazan,Günbaşı,97
+Kahramankazan,Akçaören,96
+Kahramankazan,Çalta,89
+Kahramankazan,Saraç,75
+Kahramankazan,Sarıayak,57
+Kahramankazan,İne,53
+Kahramankazan,İnceğiz,52
+Kahramankazan,Dutözü,43
+Kahramankazan,Yayalar,28
+Kahramankazan,Hab Osb,0
+Akyurt,Yıldırım,21487
+Akyurt,Yeşiltepe,7955
+Akyurt,Beyazıt,6023
+Akyurt,Atatürk,1709
+Akyurt,Saracalar,1172
+Akyurt,Balıkhisar,1125
+Akyurt,Güzelhisar,1116
+Akyurt,Büğdüz,1083
+Akyurt,Kalaba,954
+Akyurt,Kızık,886
+Akyurt,Timurhan,553
+Akyurt,Cücük,438
+Akyurt,Elecik,384
+Akyurt,Çınar,308
+Akyurt,Ahmetadil,274
+Akyurt,Kozayağı,206
+Akyurt,Karacakaya,199
+Akyurt,Karacalar,183
+Akyurt,Teberik,181
+Akyurt,Samut,149
+Akyurt,Çardakbağı,116
+Akyurt,Haydar,110
+Akyurt,Şeyhler,109
+Akyurt,Çam,84
+Akyurt,Karayatak,78
+Akyurt,Uzunlar,74
+Elmadağ,Hasanoğlan Bahçelievler,10013
+Elmadağ,İsmetpaşa,5172
+Elmadağ,Tatlıca,3987
+Elmadağ,Kemalpaşa,3932
+Elmadağ,Kurtuluş,3833
+Elmadağ,Gümüşpala,3015
+Elmadağ,Yenice,1673
+Elmadağ,Hasanoğlan Havuzbaşı,1545
+Elmadağ,Muzaffer Ekşi,1504
+Elmadağ,Yenipınar,1350
+Elmadağ,Hasanoğlan Fatih,1231
+Elmadağ,Lalabel,1193
+Elmadağ,Seyitcemali,939
+Elmadağ,Yeşildere Fatih,931
+Elmadağ,Yenidoğan,894
+Elmadağ,Şehitlik,713
+Elmadağ,Yenimahalle,579
+Elmadağ,Üçevler,506
+Elmadağ,İstasyon,502
+Elmadağ,Karacahasan,404
+Elmadağ,Kayadibi,342
+Elmadağ,Akçaali,219
+Elmadağ,Deliler,198
+Elmadağ,Süleymanlı,186
+Elmadağ,Aşağıkamışlı,183
+Elmadağ,Kuşçuali,145
+Elmadağ,Tekke,136
+Elmadağ,Taburlar,126
+Elmadağ,Ediğe,107
+Elmadağ,Yukarıkamışlı,86
