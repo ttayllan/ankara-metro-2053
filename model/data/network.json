@@ -1065,6 +1065,11 @@
 "lat": 39.9102,
 "lon": 32.7964
 },
+"muradiye9": {
+"name": "Muradiye",
+"lat": 39.9716,
+"lon": 32.9633
+},
 "mutlukent": {
 "name": "Beysukent",
 "lat": 39.8806,
@@ -1979,7 +1984,7 @@
 },
 "M3": {
 "kmh": 68,
-"peak_headway_min": 6,
+"peak_headway_min": 4.5,
 "stops": [
 [
 "gar",
@@ -2938,36 +2943,6 @@
 ]
 },
 "T1": {
-"kmh": 58,
-"peak_headway_min": 6,
-"stops": [
-[
-"ybu",
-0
-],
-[
-"esenbogamerkez",
-3.943
-],
-[
-"guldarpi",
-6.803
-],
-[
-"sunlu",
-9.728
-],
-[
-"cubuksanayi",
-12.963
-],
-[
-"cubukmerkez",
-15.84
-]
-]
-},
-"T2": {
 "kmh": 24,
 "peak_headway_min": 4,
 "stops": [
@@ -3033,8 +3008,8 @@
 ]
 ]
 },
-"T3": {
-"kmh": 39,
+"T2": {
+"kmh": 38,
 "peak_headway_min": 2,
 "stops": [
 [
@@ -3060,6 +3035,10 @@
 [
 "karapurcek9",
 7.257
+],
+[
+"muradiye9",
+8.147
 ],
 [
 "altinkoy9",
@@ -3095,49 +3074,7 @@
 ]
 ]
 },
-"T4": {
-"kmh": 37,
-"peak_headway_min": 4,
-"stops": [
-[
-"umitkoy",
-0
-],
-[
-"galleria2",
-1.288
-],
-[
-"cayyolumh2",
-2.483
-],
-[
-"bangabandhu2",
-3.279
-],
-[
-"kislali1",
-4.245
-],
-[
-"dorapark1",
-5.179
-],
-[
-"alacaatli2",
-6.385
-],
-[
-"alacaatli1",
-8.111
-],
-[
-"dodurga1",
-9.92
-]
-]
-},
-"T5": {
+"T3": {
 "kmh": 41,
 "peak_headway_min": 2,
 "stops": [
@@ -3195,47 +3132,51 @@
 ]
 ]
 },
-"T6": {
-"kmh": 50,
-"peak_headway_min": 5,
+"T4": {
+"kmh": 37,
+"peak_headway_min": 4,
 "stops": [
 [
-"baglica",
+"umitkoy",
 0
 ],
 [
-"yenibaglica",
-1.722
+"galleria2",
+1.288
 ],
 [
-"yapoyak",
-6.7
+"cayyolumh2",
+2.483
 ],
 [
-"yapracik",
-8.674
+"bangabandhu2",
+3.279
 ],
 [
-"atayurt",
-14.967
+"kislali1",
+4.245
 ],
 [
-"yukyurtcu",
-17.762
+"dorapark1",
+5.179
 ],
 [
-"cankayau",
-19.125
+"alacaatli2",
+6.385
 ],
 [
-"turkuaz",
-20.08
+"alacaatli1",
+8.111
+],
+[
+"dodurga1",
+9.92
 ]
 ]
 },
-"T7": {
+"T5": {
 "kmh": 24,
-"peak_headway_min": 3,
+"peak_headway_min": 2.5,
 "stops": [
 [
 "millikut",
@@ -3324,6 +3265,74 @@
 [
 "kuyubasi",
 14.38
+]
+]
+},
+"T6": {
+"kmh": 58,
+"peak_headway_min": 6,
+"stops": [
+[
+"ybu",
+0
+],
+[
+"esenbogamerkez",
+3.943
+],
+[
+"guldarpi",
+6.803
+],
+[
+"sunlu",
+9.728
+],
+[
+"cubuksanayi",
+12.963
+],
+[
+"cubukmerkez",
+15.84
+]
+]
+},
+"T7": {
+"kmh": 50,
+"peak_headway_min": 5,
+"stops": [
+[
+"baglica",
+0
+],
+[
+"yenibaglica",
+1.722
+],
+[
+"yapoyak",
+6.7
+],
+[
+"yapracik",
+8.674
+],
+[
+"atayurt",
+14.967
+],
+[
+"yukyurtcu",
+17.762
+],
+[
+"cankayau",
+19.125
+],
+[
+"turkuaz",
+20.08
 ]
 ]
 },

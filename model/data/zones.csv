@@ -1,17 +1,19 @@
 zone,kind,lat,lon,people_2025,note
 Ostim OSB,industry,39.972,32.745,60000,assumed
 İvedik OSB,industry,40.003,32.757,55000,assumed
-"Ankara Sanayi Odası 1. OSB, Sincan",industry,39.978,32.558,45000,assumed
+"Ankara Sanayi Odası 1. OSB, Sincan OSB side",industry,39.9788,32.5429,30000,assumed; placed at the station that serves the zone
+"Ankara Sanayi Odası 1. OSB, Törekent side",industry,39.9878,32.5587,15000,assumed; placed at the station that serves the zone
 Siteler,industry,39.957,32.897,30000,assumed
 Şaşmaz and Başkent Oto Sanayi,industry,39.945,32.715,15000,assumed
-Saray,industry,40.062,32.608,12000,assumed
-TUSAŞ,industry,40.08,32.583,15000,assumed
+"Saray OSB, south",industry,40.0618,32.6072,6000,assumed; placed at the station that serves the zone
+"Saray OSB, north",industry,40.0365,32.6105,6000,assumed; placed at the station that serves the zone
+TUSAŞ,industry,40.0753,32.5942,15000,assumed; placed at the station that serves the zone
 ASELSAN Gölbaşı,industry,39.716,32.812,8000,assumed
 ASELSAN Macunköy,industry,39.968,32.778,6000,assumed
 ODTÜ Teknokent,industry,39.9,32.775,10000,assumed
 Bilkent Cyberpark,industry,39.868,32.744,7000,assumed
-Akyurt industry,industry,40.09,33.02,12000,assumed
-Çubuk industry,industry,40.17,33.015,8000,assumed
+Akyurt industry,industry,40.0838,33.02,12000,assumed; placed at the station that serves the zone
+Çubuk industry,industry,40.2113,33.0335,8000,assumed; placed at the station that serves the zone
 İskitler,industry,39.95,32.842,10000,assumed
 Etlik Şehir Hastanesi,hospital,39.965,32.829,22000,"staff and visitors, assumed"
 Bilkent Şehir Hastanesi,hospital,39.9,32.759,25000,"staff and visitors, assumed"
@@ -40,3 +42,5 @@ YHT Gar (high-speed trains),hub,39.9355,32.8435,18000,"passengers a day, assumed
 AŞTİ bus station,hub,39.918,32.813,15000,"passengers a day, assumed"
 Kızılay shops and offices,hub,39.9205,32.8541,60000,"added to mapped workplaces, assumed"
 Ulus,hub,39.9415,32.8545,20000,"added to mapped workplaces, assumed"
+"Roketsan, Elmadağ",industry,39.9345,33.2086,4000,assumed; placed at the station that serves the zone
+Kazan Soda,industry,40.103,32.5041,1500,assumed; placed at the station that serves the zone

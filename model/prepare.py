@@ -49,7 +49,10 @@ for w in lu:
 print("res km2",sum(p.area for p in res),"nonres",sum(p.area for p in non))
 S=.1; C=.2
 rt=STRtree(res); nt=STRtree(non)
-cells=collections.defaultdict(float); full=0
+cells=collections.defaultdict(float); full=0; byclass=0
+_d=np.array([[float(z) for z in r] for r in list(csv.reader(gzip.open(f"{HERE}/data/raw/density_classes.csv.gz","rt")))[1:]])
+CLASS={1:160,2:541,3:1195,4:2409}      # residents per 200 m cell, fitted to the station directory of the first model
+dx,dy=(_d[:,1]-LON0)*KX,(_d[:,0]-LAT0)*KY; dv=np.array([CLASS[int(c)] for c in _d[:,2]],float); dt=STRtree(shapely.points(dx,dy))
 for d,m,n,P in OUT:
     x0,y0,x1,y1=P.bounds
     gx,gy=np.meshgrid(np.arange(math.floor(x0/S)*S+S/2,x1,S),np.arange(math.floor(y0/S)*S+S/2,y1,S)); pts=shapely.points(gx.ravel(),gy.ravel())
@@ -58,15 +61,20 @@ for d,m,n,P in OUT:
     r=np.zeros(len(pts),bool); r[rt.query(pts,predicate="within")[0]]=True
     q=np.zeros(len(pts),bool); q[nt.query(pts,predicate="within")[0]]=True
     a=r&~q; ar=a.sum()*S*S
-    if ar<.02 or n/max(ar,1e-6)>45000:      # little or no mapped housing: use everything except industry and barracks
+    if ar<.02 or n/max(ar,1e-6)>70000:      # little or no mapped housing: use everything except industry and barracks
         a=~q if (~q).any() else np.ones(len(pts),bool); full+=n
+    # inside the first model's density map, its four classes say where in the neighbourhood people live
+    j=dt.query(P,predicate="contains"); v=dv[j]
+    if v.sum()*1.0>=.35*n and len(j)>=3:
+        for q,k in zip(j,v): cells[d,round(float(dx[q]),3),round(float(dy[q]),3)]+=n*k/v.sum()
+        byclass+=n; continue
     w=n/a.sum()
     for p in pts[a]: cells[d,round(math.floor(p.x/C)*C+C/2,3),round(math.floor(p.y/C)*C+C/2,3)]+=w
 manual={"Yukarı Dikmen":(39.878,32.838),"Akıncı":(40.085,32.565),"Esenboğa Merkez":(40.165,32.975),"Arka Topraklık":(39.921,32.876),"Oğulbey":(39.70,32.80),"Karaoğlan":(39.745,32.815),"Lalabel":(39.945,33.09),"Saray":(40.06,32.62)}
 for d,m,n in miss:
     if m in manual and d!="Polatlı":
         x,y=xy(*manual[m]); cells[d,round(math.floor(x/C)*C+C/2,3),round(math.floor(y/C)*C+C/2,3)]+=n
-print("cells",len(cells),"people",round(sum(cells.values())),"spread over whole area",full)
+print("cells",len(cells),"people",round(sum(cells.values())),"spread by density class",round(byclass),"spread over whole area",full)
 with open(f"{HERE}/data/cells.csv","w",newline="") as f:
     w=csv.writer(f); w.writerow(["district","lat","lon","residents_2025"])
     for (d,x,y),v in sorted(cells.items()): w.writerow([d,round(LAT0+y/KY,5),round(LON0+x/KX,5),round(v,1)])
