@@ -44,12 +44,12 @@ class Lazy:
 def scenarios(m, k53):
     sv = Lazy(2053); nt = []; X = {}
     def night_(): nt or nt.append(night.Night(sv())); return nt[0]
-    tests = dict(level_low=dict(level="average"), level_high=dict(level="M1"), time_low=dict(theta=.025), time_high=dict(theta=.05), cars_low=dict(cars=1.3), cars_high=dict(cars=1.), feeder_low=dict(feeder=.1, airport=.2, branch=18.8 / 26.3), feeder_high=dict(feeder=.25, airport=.3, branch=35.7 / 26.3), all_high=choose.high(2053), frequency=dict(feeder="today", parkride=0))
+    tests = dict(level_low=dict(level="average"), level_high=dict(level="M1"), time_low=dict(theta=.025), time_high=dict(theta=.05), cars_low=dict(cars=1.3), cars_high=dict(cars=1.), feeder_low=dict(feeder=.1, parallel=0., airport=.2, branch=18.8 / 26.3), feeder_high=dict(feeder=.25, parallel=20., airport=.3, branch=35.7 / 26.3), all_high=choose.high(2053), frequency=dict(feeder="today", parallel=0., parkride=0))
     for k, v in tests.items():
         def make(): _, Q, _ = m.trips(2053, sv(), **v); return nights(day(sv(), Q, 1. if k == "all_high" else 2.), night_(), Q)
         X[k] = stage(f"case-{k}", key(k53, v), make)
     def base():
-        sl = S.Service(M.PHASES, 2053, slow=2.); full = m.fit_gondolas(2053, sl, feeder="today", parkride=0); _, Q, _ = m.trips(2053, sl, full=full, feeder="today", parkride=0); return day(sl, Q, 2.)
+        sl = S.Service(M.PHASES, 2053, slow=2.); full = m.fit_gondolas(2053, sl, feeder="today", parallel=0., parkride=0); _, Q, _ = m.trips(2053, sl, full=full, feeder="today", parallel=0., parkride=0); return day(sl, Q, 2.)
     X["base"] = stage("case-base", key(k53, "slow"), base); return X
 
 def saved():

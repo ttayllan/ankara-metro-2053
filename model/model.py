@@ -97,16 +97,16 @@ def opened(phases, ph):
         ids = [s for s, _ in NET["lines"][l]["stops"]]; i, j = (0, len(ids) - 1) if not a else sorted((ids.index(a), ids.index(b))); op[[IX[s] for s in ids[i:j + 1]]] = True
     return op
 
-def demand(year, op, T, RIDE, cars=None, changing=0.):
-    """Trips by station pair before the performance factor. T: average minutes station to station with the wait, RIDE: without it, from the timetable. cars: growth in car ownership since 2025. changing: extra minutes riders count for their changes."""
+def demand(year, op, T, RIDE, cars=None, changing=0., parallel=None):
+    """Trips by station pair before the performance factor. T: average minutes station to station with the wait, RIDE: without it, from the timetable. cars: growth in car ownership since 2025. changing: extra minutes riders count for their changes. parallel: minutes the bus reform adds where buses duplicate rail."""
     import compete as C
     xy, res, jx, opp, dn = landuse(year); o = np.where(op)[0]; S = XY[o]; n = len(o); gx, cell = C.grid(year, xy, jx, opp); theta, wait = C.A["theta"], C.A["wait"]
     T = np.where(op[:, None] & op[None, :], T, np.inf); np.fill_diagonal(T, 0); To = T[np.ix_(o, o)]; ok = np.isfinite(To); t0 = np.where(ok, To, 0)
     rail = np.where(ok, t0 + (wait - 1) * np.maximum(t0 - np.where(ok, RIDE[np.ix_(o, o)], 0), 0) + (changing * np.ones((NS, NS)))[np.ix_(o, o)] + C.A["walk"], np.inf); np.fill_diagonal(rail, np.inf)       # waiting counts double
     drive, km = C.between("stations", XY, XY); door = rail - (changing * np.ones((NS, NS)))[np.ix_(o, o)] if np.ndim(changing) else rail; drive, km = drive[np.ix_(o, o)], km[np.ix_(o, o)]; own = C.owners(year, CD, CXY, CR, xy, P["housing"], cars)
     a, b, q = pairs(xy, S, P["walk_km"]); w = res[a] * np.exp(-P["walk_cost"] * q); ow = (np.bincount(b, w * own[a], n) / np.maximum(np.bincount(b, w, n), 1e-9))[:, None]
-    aj, bj, qj = pairs(jx, S, P["walk_km"]); dens = np.bincount(bj, dn[aj], n); car = drive + C.A["start"] + C.park(dens)[None]; bus = C.bus(km)
-    sr, sc, sb, cost = C.choice(rail, car, bus, ow); f = np.exp(-C.A["beta"] * cost); use = np.minimum(1., P["walk_decay"][0] - P["walk_decay"][1] * qj); app = APPEAL[o]; r = np.ones(n)
+    aj, bj, qj = pairs(jx, S, P["walk_km"]); dens = np.bincount(bj, dn[aj], n); car = drive + C.A["start"] + C.park(dens)[None]; bus = C.bus(km); now = C.reform(door, bus, (C.A["parallel"] if parallel is None else parallel) * P["level_path"].get(year, 0.))        # bus: today's buses, now: after the reform
+    sr, sc, sb, cost = C.choice(rail, car, now, ow); f = np.exp(-C.A["beta"] * cost); use = np.minimum(1., P["walk_decay"][0] - P["walk_decay"][1] * qj); app = APPEAL[o]; r = np.ones(n)
     du, ku = C.between(("city", year), XY, gx); du, ku = du[o], ku[o]; far = np.exp(-C.A["beta"] * C.choice(np.full_like(du, 1e4), du + C.A["start"] + C.park(0.) + .5, C.bus(ku), ow)[3])
     for _ in range(3):                                           # destinations within 1 km of a station are shared between stations like homes are; the rest of the city is out of rail's reach
         u = app[bj] * r[bj] * np.exp(-P["walk_cost"] * qj); sh = u / np.bincount(aj, u, len(jx))[aj] * opp[aj] * use; O = np.bincount(bj, sh, n)

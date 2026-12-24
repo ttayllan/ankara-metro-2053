@@ -63,10 +63,10 @@ class Plan:
         for t in THETA: C.A["theta"] = t; p = match(sv)[2]; perf[t] = (tuple(C.K), P["feeder_rate"], p)                       # the same calibration if people react less or more to time
         C.A["theta"] = base; return dict({k: c[k] for k in ("city", "m1rate", "avg", "peak", "share", "its")}, k={M.SID[i]: float(v) for i, v in enumerate(c["k"]) if v > 0}, perf=perf)
     def use(m, theta): C.A["theta"] = theta; C.K[:], P["feeder_rate"], m.now = m.perf[theta]
-    def trips(m, y, sv, level="metro", theta=None, cars=None, branch=None, full=None, **kw):
+    def trips(m, y, sv, level="metro", theta=None, cars=None, branch=None, full=None, parallel=None, **kw):
         """level: whose performance the network reaches in 2053: metro (metro and Ankaray today), average (all rail today) or M1."""
         base = C.A["theta"]; m.use(theta or base); full = m.full.get(y, {}) if full is None else full
-        M.set_appeal(full); s = M.demand(y, sv.op, sv.T, sv.R, cars, sv.N * S.PENALTY); M.set_appeal(); s["branch_T"] = sv.T; g = P["level_path"][y]; kn = np.where(m.k25 > 0, m.k25, 1.); to = 1. if level == "average" else m.now[level]
+        M.set_appeal(full); s = M.demand(y, sv.op, sv.T, sv.R, cars, sv.N * S.PENALTY, parallel); M.set_appeal(); s["branch_T"] = sv.T; g = P["level_path"][y]; kn = np.where(m.k25 > 0, m.k25, 1.); to = 1. if level == "average" else m.now[level]
         if branch is None: branch = {2046: 22.3 / 26.3, 2053: 1.}.get(y, 0) if any(p["stops"][0] == "polatli" for p, _ in sv.trains["weekday"]) else 0
         Q, parts = M.trips(s, (kn + g * (to - kn)) * M.room(full), branch=branch, **kw); m.use(base); return s, Q, parts
 

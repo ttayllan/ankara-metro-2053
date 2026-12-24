@@ -5,7 +5,7 @@ import model as M, timetable as TB, simulate as S, choose
 from run import OUT, take, jobs, CAP, CARS, TERM
 from model import IX, SID
 d = take("main.pkl"); R, X, SUP, D, G = (d[k] for k in ("R", "X", "SUP", "D", "model")); C = R[2053]; Y = M.YEARS
-ORDER = "A M1 M2 M3 AX M4 M5 M6 M7 R M8 M9 B1 T1 T2 T3 T4 T5 T6 T7 T8 T9 T10 T11 F1 G1 G2".split()
+ORDER = "A M1 M2 M3 AX M4 M5 M6 M7 R M8 M9 B1 T1 T2 T3 T4 T5 T6 T7 T8 T9 T10 T11 T12 T13 T14 F1 G1 G2".split()
 KEYS = ("level", "time", "cars", "feeder")
 def rng(f): c = f(C); return c - sum((c - f(X[k + "_low"])) ** 2 for k in KEYS) ** .5, c + sum((f(X[k + "_high"]) - c) ** 2 for k in KEYS) ** .5
 def row(f): return [f(R[y]) for y in Y[:4]] + [f(X["base"]), f(X["frequency"]), f(C), *rng(f)]

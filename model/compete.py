@@ -8,6 +8,7 @@ A = dict(theta=.035,                       # how strongly people react to a minu
          beta=.055,                        # how fast trips fall off with the cost of getting there; gives car trips of 32 minutes on average, as in the household survey (31.6)
          trips=1.25, car_share=.45,        # motorised trips a resident a day; share of them by car today
          bus=(23.9, 1.93, 5.0),            # bus or dolmuş: minutes door to door, minutes a straight-line km, minutes waiting
+         parallel=10.,                     # minutes added to a bus trip once direct buses that duplicate rail feed it instead; a change to another bus would cost 20, but some direct buses and dolmuş stay
          start=2.0, park=(1.0, 8.0),       # minutes to reach the car, and to park and walk where few or many people are around
          use=.75, hh=2.9,                  # chance that a household's car is free for a trip; people in a household
          growth={2025: 1., 2032: 1.05, 2038: 1.09, 2046: 1.12, 2053: 1.15})          # cars per person against 2025
@@ -32,7 +33,7 @@ def fit():
     global _fit
     if _fit is not None: return _fit
     from scipy.optimize import lsq_linear
-    st = json.load(open(os.path.join(HERE, "data/network.json"), encoding="utf-8"))["stations"]; q = lambda s: np.array([[st[s]["lon"] * KX, st[s]["lat"] * KY]])
+    st = json.load(open(os.path.join(HERE, "data/network.json"), encoding="utf-8"))["stations"]; st.setdefault("pursaklar", dict(lat=40.039, lon=32.8998)); q = lambda s: np.array([[st[s]["lon"] * KX, st[s]["lat"] * KY]])
     r = list(csv.DictReader(open(os.path.join(HERE, "data/sampled_trips.csv"), encoding="utf-8"))); X = np.array([lengths(q(x["origin"]), q(x["destination"]), 60)[0][0, 0] for x in r]); o = []
     for c, pr in (("car_peak_min", 2.5), ("car_free_min", 1.7)):
         t = np.array([float(x[c]) for x in r]); o.append(lsq_linear(np.vstack([X / np.sqrt(t)[:, None], np.eye(7) * .3]), np.r_[np.sqrt(t), .3 * np.array([pr] * 6 + [4.])], bounds=(.8, 15)).x)
@@ -59,6 +60,9 @@ def owners(year, district, cxy, cres, xy, housing, growth=None):
     return A["use"] * (1 - np.exp(-c / 1000 * A["hh"]))
 def park(dens): a, b = A["park"]; return a + b * np.clip(np.asarray(dens) / 150000, 0, 1)
 def bus(km): a, b, w = A["bus"]; return a + b * km + w * A["wait"]
+def reform(rail, bus, minutes):
+    """Bus minutes after the reform: the whole addition where rail is at least 5 minutes quicker than the bus, none where it is 5 or more slower."""
+    return bus + minutes * np.clip(np.where(np.isfinite(rail), bus - rail, -99) / 10 + .5, 0, 1)
 def choice(rail, car, bus, own):
     """Shares of rail, car and bus, and the combined cost in minutes, for people who have a car at hand with chance own."""
     t = A["theta"]; r, c, b = np.exp(-t * rail - K[0]), np.exp(-t * car - K[1]), np.exp(-t * bus); s1, s0 = r + c + b, r + b

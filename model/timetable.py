@@ -13,7 +13,7 @@ OPEN, CLOSE = P(6), P(24)
 WEEKDAY = [(P(4), P(7), "evening"), (P(7), P(9, 30), "peak"), (P(9, 30), P(16), "day"), (P(16), P(19, 30), "peak"), (P(19, 30), P(22), "day"), (P(22), P(27), "evening")]
 WEEKEND = [(P(4), P(8), "evening"), (P(8), P(22), "weekend"), (P(22), P(27), "evening")]
 PERIODS = ("peak", "day", "evening", "weekend")
-LAYOVER = dict(B1=5, A=2, F1=2, T1=3, T2=3, T3=2, T4=2, T5=3, T6=3, T7=3, T8=3, T9=3, T10=2, T11=3)       # shortest turn at each end in minutes, 4 for other lines, none for cabins
+LAYOVER = dict(B1=5, A=2, F1=2, T1=3, T2=3, T3=2, T4=2, T5=3, T6=3, T7=3, T8=3, T9=3, T10=2, T11=3, T12=3, T13=3, T14=3)       # shortest turn at each end in minutes, 4 for other lines, none for cabins
 
 ALL_TO_ELMADAG = False                                          # test: every train goes through, as if the line had two tracks
 
@@ -264,9 +264,10 @@ def held(m, t, ex, pa, pd, memo=None, gap=1.25, hold=1.0):
     return p
 
 from functools import lru_cache
+PASSING = {"demirb", "gunesevler9", "pursakk", "saraykoy"}         # M3 stations with passing tracks: the smallest set that serves every pair of intervals M3 and the express run from 2038 to 2053
 @lru_cache(None)
 def overtaking(h3, hx):
-    """Best offset of the express behind M3 at Kuyubaşı for each direction, and where M3 is overtaken."""
+    """Best offset of the express behind M3 at Kuyubaşı for each direction, and where M3 is overtaken: at the stations in PASSING if it can be done."""
     out = []
     for d in (0, 1):
         m = pattern("M3", list(map(tuple, NET["lines"]["M3"]["stops"]))[::1 - 2 * d]); x = pattern("AX", list(map(tuple, NET["lines"]["AX"]["stops"]))[::1 - 2 * d]); m["dir"] = d
@@ -277,7 +278,7 @@ def overtaking(h3, hx):
             pl = {}
             for v in W:
                 for s, t in v.get("holds", {}).items(): pl[s] = max(pl.get(s, 0), t)
-            c = (len(pl), sum(sum(v.get("holds", {}).values()) for v in W), off)
+            c = (len(set(pl) - PASSING), len(pl), sum(sum(v.get("holds", {}).values()) for v in W), off)
             if best is None or c < best[0]: best = (c, float(off), {k: round(float(v), 1) for k, v in pl.items()})
         out.append(best)
     return out

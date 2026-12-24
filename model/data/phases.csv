@@ -36,7 +36,8 @@ B1P,,,3
 T1,,,2
 T2,,,2
 T3,,,2
-T4,,,2
+T4,etimesgut,ahimesut,2
+T4,ahimesut,torekent,2
 T5,,,3
 T6,ehlibeyt,millikut,3
 T6,millikut,kuyubasi,3
@@ -46,9 +47,13 @@ T9,,,4
 T10,,,2
 F1,kugulu,yildizF,2
 F1,yildizF,sancak,4
-G1,,,1
+G1,yenimahalle,sentepeG,1
+G1,sentepeG,yukseltepe9,3
 G2,,,1
 M6,karakaya7,baglum,4
 M7,natoyolu,yenibayindir,3
 T11,,,3
 M5,seyhsamil,turgutozal,4
+T12,,,4
+T13,,,4
+T14,,,4

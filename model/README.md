@@ -29,10 +29,12 @@ python3 check.py                   # gaps between trains and meets on single tra
 | `choose.py` | intervals |
 | `measure.py`, `run.py`, `report.py`, `low.py` | a day's figures, the full run and its tables |
 | `upgrade.py` | tests one upgrade |
+| `alternatives.py` | tests of alternatives named on the plan page |
+| `buses.py` | car and bus trips today and in 2053, and the buses the feeders need |
 
 `prepare.py` rebuilds `data/cells.csv` and `data/workplaces.csv` from `data/raw`, and also needs `shapely`.
 
-`results/alternatives.json` holds four alternatives tested with `upgrade.py`: M9 ending at Başpınar, T11 starting at Ayyıldız, M1 on through Yenikent in place of T10, and M5 on to Fatih.
+`results/alternatives.json` holds alternatives tested with `alternatives.py`: M9 ending at Başpınar, T11 starting at Ayyıldız, M1 on through Yenikent in place of T10, M5 on to Fatih, and the network without the stops at Pursaklar Kuzey, Pınarbaşı, Satıkadın and Peyami Safa.
 
 ## Method
 
@@ -40,11 +42,12 @@ python3 check.py                   # gaps between trains and meets on single tra
 2. **Destinations.** Residents, jobs and students. A third of jobs are spread like residents; the rest follow mapped workplaces and the zones in `data/zones.csv`.
 3. **Trips.** A resident makes 1.25 motorised trips a day. They go all over the city, fewer the longer they take.
 4. **Choice** (`compete.py`). Each trip goes by rail, car, or bus or dolmuş, by a logit on door-to-door minutes, for people with and without a car at hand. Waiting for trains counts double and every change counts as 10 extra minutes (`PENALTY` in `simulate.py`). A London Underground study puts a change at about 5 minutes, another study at 15–18. With 10 the 2053 network has 1.83 boardings a trip, like the 1.77–1.84 of China's five busiest metro networks in 2025; without it, 2.12.
-5. **Roads.** Minutes per km in six areas, fitted to 40 trips at 08:00 on a weekday (`data/sampled_trips.csv`) and eased to a whole day with TomTom's hourly profile. The mean error on a trip left out of the fit is about 7 minutes.
-6. **Catchments.** People within 1 km choose between stations by the walk and by how well each one serves them. 80% of residents 1–5 km away can use feeder buses.
-7. **Calibration.** The car constant gives the car 45% of today's motorised trips. The rail constant gives today's rail total, with 20% of riders assumed to arrive by bus or car.
-8. **2053 level.** Every station moves in a straight line from its own performance in 2025 to that of today's metro and Ankaray together. The low end uses today's average, the high end M1's.
-9. **Trains.** `timetable.py` builds every train, `simulate.py` and `sim.c` put every trip on the trains that arrive first once changes are counted (a backward scan of the timetable for each destination), `night.py` adds the nights. Travel times and riders are repeated until the intervals stop changing. Başkentray's pattern is set by hand: from 2046 a 12-minute cycle of four slots gives a train every 3 minutes between Sincan and Kayaş. Distances between stations are measured on the routes of the street map.
+5. **Buses.** Direct buses that duplicate rail become feeders as lines open. Where rail is as quick door to door, a trip by bus then takes 10 minutes more (`parallel` in `compete.py`), half the weight of a change, because some direct buses and dolmuş stay. It phases in like the feeders. The low end keeps today's direct buses, the high end turns all of them into feeders.
+6. **Roads.** Minutes per km in six areas, fitted to 40 trips at 08:00 on a weekday (`data/sampled_trips.csv`) and eased to a whole day with TomTom's hourly profile. The mean error on a trip left out of the fit is about 7 minutes.
+7. **Catchments.** People within 1 km choose between stations by the walk and by how well each one serves them. 80% of residents 1–5 km away can use feeder buses.
+8. **Calibration.** The car constant gives the car 45% of today's motorised trips. The rail constant gives today's rail total, with 20% of riders assumed to arrive by bus or car.
+9. **2053 level.** Every station moves in a straight line from its own performance in 2025 to that of today's metro and Ankaray together. The low end uses today's average, the high end M1's.
+10. **Trains.** `timetable.py` builds every train, `simulate.py` and `sim.c` put every trip on the trains that arrive first once changes are counted (a backward scan of the timetable for each destination), `night.py` adds the nights. Travel times and riders are repeated until the intervals stop changing. Başkentray's pattern is set by hand: from 2046 a 12-minute cycle of four slots gives a train every 3 minutes between Sincan and Kayaş. Distances between stations are measured on the routes of the street map.
 
 ## Limits
 
@@ -59,6 +62,7 @@ python3 check.py                   # gaps between trains and meets on single tra
 
 ## Sources
 
+- EGO's buses, routes, riders and km in 2026: [EGO, buses 2013–2026](https://s.ankara.bel.tr/s3/abb/2026/08/24/3a216467-e44e-414f-b3f1-498cdef4f486.pdf).
 - Neighbourhood populations by year: [Nüfusune](https://www.nufusune.com/), from TÜİK.
 - Changes: [Guo and Wilson, 2011](https://brt.cl/wp-content/uploads/2011/05/Guo-y-Wilson-2011-Londres.pdf), [Transfer penalties in multimodal public transport networks](https://www.researchgate.net/publication/322598299_Transfer_penalties_in_multimodal_public_transport_networks), [China Association of Metros, 2025](https://infosharingp2-oss.camet.org.cn/resources/manual/2026/03/31/789660015317061.pdf).
 - Neighbourhood populations, 2025: TÜİK address-based counts, as listed by [Emlakjet / Endeksa](https://www.emlakjet.com/emlak-piyasasi/demografi/ankara), collected on 23 December 2026.

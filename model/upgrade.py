@@ -17,8 +17,10 @@ def measure(out, year):
     m = plan.Plan(); k = key(m.key, net.open_in(year), code=CORE + ("measure.py", "night.py", "timetable.py", "choose.py"), data=LAND)
     def make():
         sv = S.Service(M.PHASES, year); f = os.path.join(STORE, f"gondolas-{year}.pkl")
-        if os.environ.get("UPGRADE") and os.path.exists(f): full = m.full[year] = pickle.load(open(f, "rb"))             # the same limits as in the plan
-        else: full = m.fit_gondolas(year, sv); pickle.dump(full, open(f, "wb"))
+        u = json.load(open(os.environ["UPGRADE"], encoding="utf-8")) if os.environ.get("UPGRADE") else {}
+        gondola = any(k.split("|")[0] in M.GONDOLA_CAP for w in ("extend", "insert", "lines", "remove", "every") for k in u.get(w, []))
+        if u and not gondola and os.path.exists(f): full = m.full[year] = pickle.load(open(f, "rb"))             # the same limits as in the plan, unless a gondola itself changes
+        else: full = m.fit_gondolas(year, sv); u or pickle.dump(full, open(f, "wb"))
         Q = m.trips(year, sv)[1]; r = D.day(sv, Q, 3.); h = D.day(sv, m.trips(year, sv, **choose.high(year))[1], 3.); s = D.supply(sv, year)
         return dict(trips=float(Q.sum()), change=float(r["tot"][5]), lines={l: float(v) for l, v in r["B"].items()}, stations={x: float(r["entries"][i]) for x, i in M.IX.items()}, peak={l: (v["load"], v["capacity"], v["at"]) for l, v in r["peak"].items()}, high={l: v["load"] / v["capacity"] for l, v in h["peak"].items()}, trains=s["trains"], run=s["run"], fleet=s["fleet"])
     pickle.dump(stage(f"base-{year}", k, make, quiet=True) if not os.environ.get("UPGRADE") else make(), open(out, "wb"))
