@@ -36,6 +36,13 @@ input[type=search]{width:100%;font:inherit;font-size:16px;padding:8px 10px;borde
 .leaflet-container .leaflet-control-attribution{background:var(--card);color:var(--mute);font-size:11px;opacity:.9}.leaflet-control-attribution a{color:inherit;text-decoration:underline}
 .leaflet-control-scale-line{background:none;border-color:var(--ink);color:var(--ink);text-shadow:none;font-size:12px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.lbtn button{display:flex;align-items:center;justify-content:center;width:30px;height:30px;padding:0;border:0;border-radius:3px;background:var(--card);color:var(--ink);cursor:pointer}.lbtn button[aria-expanded=true]{background:var(--ink);color:var(--card)}
+#lays{position:absolute;z-index:1002;top:92px;right:54px;width:236px;max-height:calc(100% - 110px);overflow:auto;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:12px 14px}#lays[hidden],#leg[hidden],#lays [hidden]{display:none}
+#lays h2{font-size:13px;font-weight:700;margin:0 0 4px}#lays h2+div+h2{margin-top:12px}#lays label{display:flex;align-items:center;gap:9px;padding:5px 0;font-size:13px;cursor:pointer}#lays input{margin:0;width:16px;height:16px;accent-color:var(--ink)}#lmsg{margin:6px 0 0;font-size:12px;color:var(--mute)}#lmsg:empty{display:none}
+#leg{position:absolute;z-index:999;left:340px;bottom:12px;width:248px;background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:10px 12px;font-size:12px;line-height:1.35}#leg b,#leg span{display:block}#leg b{margin-bottom:5px}#leg>span{color:var(--mute)}
+.sw{display:flex;height:12px;margin:2px 0 5px;border-radius:2px;overflow:hidden}.sw i{flex:1}.tk{position:relative;height:16px;margin-top:-2px;font-variant-numeric:tabular-nums;font-size:11px}#leg .tk span{position:absolute;transform:translateX(-50%);white-space:nowrap}#leg .sum{margin:6px 0 3px}
+.dark-tiles{filter:invert(1) hue-rotate(180deg) brightness(.9) contrast(.9) saturate(.6)}
+@media(max-width:640px){.lbtn button{width:44px;height:44px}#lays{top:92px;right:64px}#lays label{padding:9px 0}#leg{left:8px;bottom:30px;width:236px}}
 </style>
 </head>
 <body>
@@ -52,7 +59,10 @@ input[type=search]{width:100%;font:inherit;font-size:16px;padding:8px 10px;borde
   <h2><span data-t="lines"></span><span><button id="all" data-t="all"></button><button id="none" data-t="none"></button></span></h2><div class="ll" id="ll"></div>
   <p id="cnt"></p>
 </div>
+<div id="lays" role="group" aria-labelledby="lh1" hidden><h2 id="lh1" data-t="over"></h2><div id="lo"></div><h2 id="lbh" data-t="bgs"></h2><div id="lb"></div><p id="lmsg" role="status"></p></div>
+<div id="leg" hidden></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>window.MAP_DIR = "map/"; window.MAP_TILES = true</script>
 <script src="map/map.js"></script>
 <script>
 // the link back to the plan follows the map's language

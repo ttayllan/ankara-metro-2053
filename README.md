@@ -9,3 +9,5 @@ A hobby plan for Ankara's rail network in 2053. It is not an official plan.
 - `model/`: the ridership model, its data and results
 
 The street map's streets, land use and water, and the existing tracks, come from © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors under the Open Database License (ODbL).
+
+The hills layer uses ground heights from the [GMRT](https://www.gmrt.org) grid. The residents layer is this project's own estimate from neighbourhood counts.
