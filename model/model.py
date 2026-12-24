@@ -1,22 +1,18 @@
 """Ankara Metro 2053: station-to-station ridership model.
 
-Rebuilt in December 2026 from the method described on the plan page, after the original code was lost.
-Run `python3 run.py`. See README.md for the method, sources and limits.
+Every resident near a station makes a fixed number of motorised trips a day; the model decides where they go and whether they take rail, the car or a bus.
+Road, bus and car ownership data are in compete.py. See README.md for the method, sources and limits.
 """
 import csv, json, math, os
 import numpy as np
-from scipy.sparse import csr_matrix
-from scipy.sparse.csgraph import dijkstra
 from scipy.spatial import cKDTree
 
-HERE = os.path.dirname(os.path.abspath(__file__)); DATA = os.path.join(HERE, "data")
+HERE = os.path.dirname(os.path.abspath(__file__)); DATA = os.environ.get("MODEL_DATA", os.path.join(HERE, "data"))
 KX, KY = 111.32 * math.cos(math.radians(39.93)), 111.0
 rd = lambda f: list(csv.DictReader(open(os.path.join(DATA, f), encoding="utf-8")))
-NET = json.load(open(os.path.join(DATA, "network.json"), encoding="utf-8"))
+from net import NET, PHASES, YEARS
 SID = list(NET["stations"]); IX = {s: i for i, s in enumerate(SID)}; NS = len(SID)
 XY = np.array([[NET["stations"][s]["lon"] * KX, NET["stations"][s]["lat"] * KY] for s in SID])
-PHASES = [(r["line"], r["from"], r["to"], int(r["phase"])) for r in rd("phases.csv")]
-YEARS = [2025, 2032, 2038, 2046, 2053]
 
 # ---- assumptions -------------------------------------------------------------------------------
 P = dict(
@@ -31,13 +27,14 @@ P = dict(
     industry_growth=.35, industry_weight=.5, jobs_2025=2.1e6, jobs_local=.35,       # share of jobs spread like residents; the rest follows mapped workplaces
     opp=(.30, 1.0, 1.2),                                        # weight of a resident, a job and a student as a destination
     walk_km=1.0, walk_cost=2.4,                   # walking 1 km weighs as much as 27 minutes on trains (time doubled)
-    appeal=dict(T1=.6, T5=.6, F1=.6, G1=.35, G2=.35),   # people walk less far to a street tram, funicular or gondola than to a metro or light rail station
+    appeal=dict(T2=.6, T6=.6, T10=.6, F1=.6, G1=.35, G2=.35),   # people walk less far to a street tram, funicular or gondola than to a metro or light rail station
     walk_decay=(1.3, .7),                         # trip rate of a resident d km from the station: 1.3 - 0.7 d
-    feeder_km=5.0, feeder_share=.8, feeder_rate=(.11, .18),
+    feeder_km=5.0, feeder_share=.8, feeder_rate=(None, .18),      # trips a day by feeder bus of a resident 1-5 km away: today's rate (from fed_today) rising to .18 in 2053
+    fed_today=.20,                                                # share of today's rail riders who arrive by bus or car
     parkride_trips=27000, airport_share=.25, airport_pax={2025: 14e6, 2032: 19e6, 2038: 25e6, 2046: 32e6, 2053: 37e6}, airport_extra=1.55,
-    reach_power=.5, density_power=.25, clip=(.7, 1.4), change_min=5.0, walk_min=12.0,
-    total_2053=3.252e6, level_path={2032: .25, 2038: .47, 2046: .75, 2053: 1.0},                # 2053 total is the plan's assumption (182 trips a resident a year with the Polatlı branch); rates move there from today's
-    day_headway=1.3, headway_2025=dict(A=4, M1=5, M2=6, B1=15), beta=.09, spread=.10, draws=16, peak=.12 * 1.17 * 1.19)         # busiest hour, one way: 12% of a direction's riders on a term-time weekday (+17%, +19%)
+    level_path={2032: .25, 2038: .47, 2046: .75, 2053: 1.0},      # stations move in a straight line over time from their own performance today to that of today's metro and Ankaray together
+    polatli=dict(zones=16200, zones_from_branch=.25, residents=dict(polatli=8000, sazpinari=500, temelli=1600)),      # trips a day in 2053, plan page
+    beta=.09, term=1.17 * 1.19)                 # beta: how fast night and branch trips fall off with minutes on trains; term: a term-time weekday carries 17% x 19% more than the average day
 GONDOLA_CAP = dict(G1=3000, G2=2400)            # passengers an hour each way
 COUNTS_2025 = dict(A=104.1e3, M1=323e3, M2=49e3, B1=75.9e3)     # riders a day by service, plan page
 PARKRIDE = "koru millikut macunkoy torekent sosb yasm golbasim forum esenbogamerkez kayas natoyolu cubukmerkez beynam kahramankazan elmadag ilkbahar yassit1 dodurga1 karakaya7 alacaatli1 kislali1 akyurt4".split()
@@ -47,15 +44,16 @@ _c = rd("cells.csv"); CD = np.array([r["district"] for r in _c]); CXY = np.array
 _w = rd("workplaces.csv"); WXY = np.array([[float(r["lon"]) * KX, float(r["lat"]) * KY] for r in _w]); WW = np.array([float(r["weight"]) for r in _w])
 _z = rd("zones.csv")
 
+CASE = os.environ.get("GROWTH", "growth.csv")                                                # growth_low.csv: the city grows only as far as the official forecast
+_g = rd(CASE); CN = np.array([r["neighbourhood"] for r in _c])
+def _factors(year):
+    f = np.ones(len(CR)); y = str(year); k = {(r["district"], r["name"]): float(r[y]) / max(float(r["2025"]), 1) for r in _g if r["kind"] == "neighbourhood"}; o = {r["district"]: float(r[y]) / max(float(r["2025"]), 1) for r in _g if r["kind"] == "rest of district"}
+    return np.array([k.get((d, n), o.get(d, 1.)) for d, n in zip(CD, CN)])
+# each project is spread over seven points
+PROJECTS = [(r["district"], float(r["lon"]) * KX + a * float(r["radius_km"]), float(r["lat"]) * KY + b * float(r["radius_km"]), r) for r in _g if r["kind"] == "project" for a, b in [(0, 0)] + [(.65 * math.cos(q * math.pi / 3), .65 * math.sin(q * math.pi / 3)) for q in range(6)]]
+P["housing"] = [(d,) for d, *_ in PROJECTS]
 def landuse(year):
-    f = (P["city"][year] - 5.91) / .66
-    res, hx, hr = CR.copy(), [], []
-    for d in sorted(set(CD)):
-        m = CD == d; now = CR[m].sum(); target = now * (1 + P["growth"].get(d, 0) * f); new = 0
-        for dd, s, n, early in P["housing"]:
-            if dd == d:
-                k = n * ((1 if year > 2025 else 0) if early else f); new += k; hx.append(XY[IX[s]]); hr.append(k)
-        res[m] *= max(target - new, .5 * now) / now
+    f = (P["city"][year] - 5.91) / .66; res = CR * _factors(year); hx = [(x, y) for _, x, y, _ in PROJECTS]; hr = [float(r[str(year)]) / 7 for *_, r in PROJECTS]
     xy = np.vstack([CXY, np.array(hx)]); res = np.concatenate([res, hr]); g = res.sum() / CR.sum()
     zone = sum(float(z["people_2025"]) for z in _z if z["kind"] != "students"); poi = P["jobs_2025"] * (1 - P["jobs_local"]) - zone
     jx = np.vstack([xy, WXY, np.array([[float(z["lon"]) * KX, float(z["lat"]) * KY] for z in _z])])
@@ -86,145 +84,67 @@ def pairs(pts, S, rad):
     t = cKDTree(S); q = t.query_ball_point(pts, rad); n = np.array([len(x) for x in q]); a = np.repeat(np.arange(len(pts)), n)
     b = np.fromiter((y for x in q for y in x), int, n.sum()); return a, b, np.hypot(*(pts[a] - S[b]).T)
 
-def catchments(op, year, access=None, power=.5):
-    """Residents, trip-weighted residents, feeder residents, destinations and density at every open station.
-    People within 1 km choose between stations by walking time and by how much each station reaches (access)."""
-    xy, res, jx, opp, dn = landuse(year); o = np.where(op)[0]; S = XY[o]; acc = APPEAL[o] * (np.ones(len(o)) if access is None else np.maximum(access[o], 1e-9))
-    def split(pts):
-        a, b, d = pairs(pts, S, P["walk_km"]); u = acc[b] * np.exp(-P["walk_cost"] * d); t = np.bincount(a, u, len(pts)); return a, b, d, u / t[a], t > 0
-    W, E, F, O, dens = (np.zeros(NS) for _ in range(5))
-    a, b, d, sh, near = split(xy); np.add.at(W, o[b], res[a] * sh); 
-    # trips follow the best station near each person, whichever one they use: a second, slower line never lowers them
-    rate = (P["walk_decay"][0] - P["walk_decay"][1] * d) * (np.ones(len(d)) if access is None else (np.maximum(access[o], 1e-9)[b]) ** power); top = np.zeros(len(xy)); np.maximum.at(top, a, rate)
-    np.add.at(E, o[b], res[a] * sh * top[a] / (1. if access is None else np.maximum(access[o], 1e-9)[b] ** power))
-    dq, j = cKDTree(S).query(xy); m = ~near & (dq <= P["feeder_km"]); np.add.at(F, o[j[m]], res[m])
-    a, b, d, sh, _ = split(jx); np.add.at(O, o[b], opp[a] * sh * (P["walk_decay"][0] - P["walk_decay"][1] * d)); np.add.at(dens, o[b], dn[a])
-    return W, F, O, dens, E
-
 def nearest(op, year):
     """Residents within 1 km, all counted at their nearest station."""
     xy, res = landuse(year)[:2]; o = np.where(op)[0]; d, j = cKDTree(XY[o]).query(xy); W = np.zeros(NS); m = d <= P["walk_km"]; np.add.at(W, o[j[m]], res[m]); return W
 
-# ---- network -----------------------------------------------------------------------------------
-def edges(phases, ph):
-    out = []
-    for l, a, b, p in phases:
-        if p > ph: continue
-        st = NET["lines"][l]["stops"]; ids = [s for s, _ in st]
-        i, j = (0, len(st) - 1) if not a else sorted((ids.index(a), ids.index(b)))
-        out += [(l, st[k][0], st[k + 1][0], abs(st[k + 1][1] - st[k][1])) for k in range(i, j)]
-    return out
-
-class Net:
-    def __init__(s, ed, head, rng=None, wait=True):
-        s.plat = {}; r, c, v, km = [], [], [], []
-        def pf(l, q): return s.plat.setdefault((l, q), 2 * NS + len(s.plat))
-        def add(a, b, t, k=0.): r.append(a); c.append(b); v.append(max(t, 1e-3)); km.append(k)
-        j = {l: (1 + rng.uniform(-1, 1) * P["spread"] if rng is not None else 1) for l in sorted({e[0] for e in ed})}
-        for l, a, b, k in ed:
-            t = k / NET["lines"][l]["kmh"] * 60 * j[l]; add(pf(l, a), pf(l, b), t, k); add(pf(l, b), pf(l, a), t, k)
-        for (l, q), n in list(s.plat.items()):
-            w = min(head[l] / 2, 7.5) if wait else 0
-            add(IX[q], n, 2 * w * rng.random() if rng is not None else w); add(n, NS + IX[q], .01)
-        if ("B1K", "sosb") in s.plat and ("B1", "sosb") in s.plat:            # through trains
-            a, b = s.plat["B1K", "sosb"], s.plat["B1", "sosb"]; add(a, b, .01); add(b, a, .01)
-        for q in range(NS): add(NS + q, q, P["change_min"])
-        for a, b in NET["walk_links"]: add(NS + IX[a], IX[b], 7); add(NS + IX[b], IX[a], 7)
-        s.M = 2 * NS + len(s.plat); s.G = csr_matrix((v, (r, c)), shape=(s.M, s.M)); s.km = dict(((a, b), k) for a, b, k in zip(r, c, km) if k)
-        s.D, s.pred = dijkstra(s.G, indices=np.arange(NS), return_predecessors=True); s.T = s.D[:, NS:2 * NS]
-    def assign(s, Q):
-        """Load trips onto shortest paths. Returns boardings, first boardings, link loads, change volumes."""
-        inv = {n: k for k, n in s.plat.items()}; B, F1, L = {}, {}, {}; C = np.zeros(NS); pk = 0.
-        for i in range(NS):
-            if Q[i].sum() <= 0: continue
-            fl = np.zeros(s.M); fl[NS:2 * NS] = Q[i]; pr = s.pred[i]
-            for n in np.argsort(-np.where(np.isfinite(s.D[i]), s.D[i], -1)):
-                f = fl[n]
-                if f <= 0 or n == i: continue
-                p = pr[n]
-                if p < 0: continue
-                fl[p] += f
-                if n >= 2 * NS:
-                    l = inv[n][0]
-                    if p < NS:
-                        B[l] = B.get(l, 0) + f
-                        if p == i: F1[l] = F1.get(l, 0) + f
-                    elif p >= 2 * NS and (p, n) in s.km:
-                        L[l, inv[p][1], inv[n][1]] = L.get((l, inv[p][1], inv[n][1]), 0) + f; pk += f * s.km[p, n]
-                elif n < NS and p >= NS and p < 2 * NS: C[n] += f
-        return B, F1, L, C, pk
-
-def run(year, phases=PHASES, ph=None, base=None, power=None, slow=1.):
-    """Reach, catchments and unscaled trips for one year. slow = 2 doubles the time between trains."""
-    ph = YEARS.index(year) if ph is None else ph; ed = edges(phases, ph); pw = power or P["reach_power"]
-    head = P["headway_2025"] if year == 2025 else {l: v["peak_headway_min"] * P["day_headway"] * slow for l, v in NET["lines"].items()}
+# ---- demand on a timetable ---------------------------------------------------------------------
+def opened(phases, ph):
+    """Stations open in phase ph. The Polatlı branch is left out: its trips are added from the plan page's own estimate."""
     op = np.zeros(NS, bool)
-    for l, a, b, _ in ed: op[IX[a]] = op[IX[b]] = True
-    n0 = Net(ed, head); nw = Net(ed, head, wait=False)
-    f = np.where(np.isfinite(n0.T), np.exp(-P["beta"] * np.where(np.isfinite(n0.T), n0.T, 0)), 0); np.fill_diagonal(f, 0)
-    A = None
-    for _ in range(3): W, F, O, dens, E = catchments(op, year, A, pw); A = f @ O
-    pr = f * O[None, :] / np.maximum(A[:, None], 1e-9)
-    dkm = np.hypot(XY[:, None, 0] - XY[None, :, 0], XY[:, None, 1] - XY[None, :, 1]) * 1.32
-    park = 2 + 10 * np.clip(dens / 150000, 0, 1); car = 3 + dkm / np.clip(20 + dkm, 20, 45) * 60 + park[None, :]
-    T0 = np.where(np.isfinite(n0.T), n0.T, 0); rail = T0 + P["walk_min"]
-    ratio = (pr * car / rail).sum(1); nowait = (pr * (np.where(np.isfinite(nw.T), nw.T, 0) + P["walk_min"])).sum(1) / np.maximum((pr * rail).sum(1), 1e-9)
-    b = base or dict(A=(W * A).sum() / W.sum(), dens=(W * dens).sum() / W.sum(), ratio=(W * ratio).sum() / W.sum(), nowait=(W * nowait).sum() / W.sum())
-    lo, hi = P["clip"]; q = lambda x: np.clip(x, lo, hi)
-    raw = E * np.where(op, (A / b["A"]) ** pw * q((np.maximum(dens, 1) / b["dens"]) ** P["density_power"]) * q(ratio / b["ratio"]) * nowait / b["nowait"], 0)
-    return dict(year=year, ed=ed, op=op, W=W, F=F, O=O, dens=dens, A=A, pr=pr, raw=raw, base=b, head=head, f=f, net=n0, ratio=ratio)
+    for l, a, b, p in phases:
+        if p > ph or l == "B1P": continue
+        ids = [s for s, _ in NET["lines"][l]["stops"]]; i, j = (0, len(ids) - 1) if not a else sorted((ids.index(a), ids.index(b))); op[[IX[s] for s in ids[i:j + 1]]] = True
+    return op
 
-def finish(s, k, extras=True, seed=1, feeder=None, parkride=None, airport=None):
-    """Trips, matrix and loads for a run with rate factor k per station."""
-    P0 = s["raw"] * k; y = s["year"]; parts = dict(walk=P0.sum())
-    if extras and y > 2025:
-        fd = s["F"] * P["feeder_share"] * (feeder if feeder is not None else P["feeder_rate"][0] + (P["feeder_rate"][1] - P["feeder_rate"][0]) * P["level_path"][y]); pr_ = np.zeros(NS); o = [IX[x] for x in PARKRIDE if s["op"][IX[x]]]; pr_[o] = (P["parkride_trips"] if parkride is None else parkride) / len(PARKRIDE)
+def demand(year, op, T, RIDE, cars=None, changing=0.):
+    """Trips by station pair before the performance factor. T: average minutes station to station with the wait, RIDE: without it, from the timetable. cars: growth in car ownership since 2025. changing: extra minutes riders count for their changes."""
+    import compete as C
+    xy, res, jx, opp, dn = landuse(year); o = np.where(op)[0]; S = XY[o]; n = len(o); gx, cell = C.grid(year, xy, jx, opp); theta, wait = C.A["theta"], C.A["wait"]
+    T = np.where(op[:, None] & op[None, :], T, np.inf); np.fill_diagonal(T, 0); To = T[np.ix_(o, o)]; ok = np.isfinite(To); t0 = np.where(ok, To, 0)
+    rail = np.where(ok, t0 + (wait - 1) * np.maximum(t0 - np.where(ok, RIDE[np.ix_(o, o)], 0), 0) + (changing * np.ones((NS, NS)))[np.ix_(o, o)] + C.A["walk"], np.inf); np.fill_diagonal(rail, np.inf)       # waiting counts double
+    drive, km = C.between("stations", XY, XY); door = rail - (changing * np.ones((NS, NS)))[np.ix_(o, o)] if np.ndim(changing) else rail; drive, km = drive[np.ix_(o, o)], km[np.ix_(o, o)]; own = C.owners(year, CD, CXY, CR, xy, P["housing"], cars)
+    a, b, q = pairs(xy, S, P["walk_km"]); w = res[a] * np.exp(-P["walk_cost"] * q); ow = (np.bincount(b, w * own[a], n) / np.maximum(np.bincount(b, w, n), 1e-9))[:, None]
+    aj, bj, qj = pairs(jx, S, P["walk_km"]); dens = np.bincount(bj, dn[aj], n); car = drive + C.A["start"] + C.park(dens)[None]; bus = C.bus(km)
+    sr, sc, sb, cost = C.choice(rail, car, bus, ow); f = np.exp(-C.A["beta"] * cost); use = np.minimum(1., P["walk_decay"][0] - P["walk_decay"][1] * qj); app = APPEAL[o]; r = np.ones(n)
+    du, ku = C.between(("city", year), XY, gx); du, ku = du[o], ku[o]; far = np.exp(-C.A["beta"] * C.choice(np.full_like(du, 1e4), du + C.A["start"] + C.park(0.) + .5, C.bus(ku), ow)[3])
+    for _ in range(3):                                           # destinations within 1 km of a station are shared between stations like homes are; the rest of the city is out of rail's reach
+        u = app[bj] * r[bj] * np.exp(-P["walk_cost"] * qj); sh = u / np.bincount(aj, u, len(jx))[aj] * opp[aj] * use; O = np.bincount(bj, sh, n)
+        left = opp.copy(); np.subtract.at(left, aj, sh); den = f @ O + far @ np.bincount(cell, np.maximum(left, 0), len(gx)); r = (f * sr) @ O / den
+    acc = app * r; u = acc[b] * np.exp(-P["walk_cost"] * q); t = np.bincount(a, u, len(xy)); sh = u / t[a]; full = lambda v: np.bincount(o, v, NS); W = full(np.bincount(b, res[a] * sh, n))
+    rate = (P["walk_decay"][0] - P["walk_decay"][1] * q) * r[b]; top = np.zeros(len(xy)); np.maximum.at(top, a, rate); raw = full(np.bincount(b, res[a] * sh * top[a], n)) * C.A["trips"]      # a second, slower line never lowers a person's trips
+    dq, j = cKDTree(S).query(xy); m = (t == 0) & (dq <= P["feeder_km"]); F = full(np.bincount(j[m], res[m], n)); x = f * sr * O[None]; pr = np.zeros((NS, NS)); pr[np.ix_(o, o)] = x / np.maximum(x.sum(1, keepdims=True), 1e-300)
+    at = lambda v: full((x * np.where(np.isfinite(v), v, 0)).sum(1) / np.maximum(x.sum(1), 1e-300)); y = f * O[None]; mix = [full((y * s).sum(1) / y.sum(1)) for s in (sr, sc, sb)]
+    return dict(year=year, op=op, W=W, F=F, O=full(O), dens=full(dens), A=full(r), pr=pr, raw=raw, T=T, cover=full(y.sum(1) / den), mix=mix, own=full(ow[:, 0]), rail=at(door), car=at(np.broadcast_to(car, x.shape)), bus=at(bus), faster=at((door < car) * 1.), bycar=at(C.bycar(rail, car, bus, ow)))
+
+BRANCH = [s for s, _ in NET["lines"]["B1P"]["stops"]]
+class Trips(np.ndarray):
+    """A trip table that remembers which of its trips are commutes to the industrial zones on the Polatlı branch."""
+    zone = None
+    def sum(s, *a, **k): return np.asarray(s).sum(*a, **k)
+
+def polatli(s, k):
+    """The Polatlı branch's round trips from home, thousand a day of the plan page's estimate turned into station pairs."""
+    Q = np.zeros((NS, NS)); T = s["branch_T"]; z = P["polatli"]; near = np.exp(-P["beta"] * np.where(np.isfinite(T), T, 999))
+    zones = {"turkobasi": .5, "malikoy": .5}
+    homes = s["raw"] * s["op"]                                                                 # zone workers from the city side
+    for a, v in zones.items():
+        w = homes * near[:, IX[a]]; Q[:, IX[a]] += z["zones"] * v * (1 - z["zones_from_branch"]) * w / w.sum()
+        for h, u in (("polatli", .8), ("temelli", .2)): Q[IX[h], IX[a]] += z["zones"] * v * z["zones_from_branch"] * u
+    Z = Q.copy()
+    for h, v in z["residents"].items(): w = s["O"] * near[IX[h]] ** .5 * s["op"]; Q[IX[h]] += v * w / w.sum()
+    return Q * k, Z * k
+
+def trips(s, k, feeder=None, parkride=None, airport=None, branch=None):
+    """Trips from home (rows) to their destination (columns); half travel out, half back."""
+    y = s["year"]; P0 = (s["raw"] + (s["F"] * P["feeder_share"] * P["feeder_rate"][0] if y == 2025 else 0)) * k; parts = dict(walk=P0.sum())
+    if y > 2025:
+        lo, hi = P["feeder_rate"]; fd = s["F"] * P["feeder_share"] * (lo if feeder == "today" else lo + ((feeder or hi) - lo) * P["level_path"][y]); pr_ = np.zeros(NS); o = [IX[x] for x in PARKRIDE if s["op"][IX[x]]]; pr_[o] = (P["parkride_trips"] if parkride is None else parkride) / len(PARKRIDE)
         P0 = P0 + fd + pr_; parts.update(feeder=fd.sum(), parkride=pr_.sum())
-    Q = P0[:, None] * s["pr"]
-    e = IX["esenboga"]
+    Q = P0[:, None] * s["pr"]; e = IX["esenboga"]
     if s["op"][e] and y > 2025:
-        t = P["airport_pax"][y] / 365 * (airport or P["airport_share"]) * P["airport_extra"]; w = P0 * np.exp(-.01 * np.where(np.isfinite(s["net"].T[e]), s["net"].T[e], 0)) * s["op"]; w[e] = 0
+        t = P["airport_pax"][y] / 365 * (airport or P["airport_share"]) * P["airport_extra"]; w = P0 * np.exp(-.01 * np.where(np.isfinite(s["T"][e]), s["T"][e], 0)) * s["op"]; w[e] = 0
         Q[:, e] += t * w / w.sum(); parts["airport"] = t
-    Q = (Q + Q.T) / 2; rng = np.random.default_rng(seed); B, F1, L, C, pk = {}, {}, {}, np.zeros(NS), 0.
-    for _ in range(P["draws"]):
-        b, f1, l, c, p = Net(s["ed"], s["head"], rng).assign(Q)
-        for D, d in ((B, b), (F1, f1), (L, l)):
-            for q, v in d.items(): D[q] = D.get(q, 0) + v / P["draws"]
-        C += c / P["draws"]; pk += p / P["draws"]
-    if "B1K" in B: B["B1"] = B.get("B1", 0) + B.pop("B1K")
-    return dict(J=Q.sum(), Q=Q, entries=Q.sum(1), B=B, first=F1, load=L, change=C, km=pk / Q.sum(), parts=parts, reach=s["W"].sum(), feeder_people=s["F"])
-
-def calibrate():
-    """2025: one rate factor per service so first boardings match the counts. 2053: one level for every station."""
-    s = run(2025); grp = {}
-    for l in ("B1", "M2", "A", "M1"):
-        for a, b, _ in [(a, b, k) for q, a, b, k in s["ed"] if q == l]: grp.setdefault(IX[a], set()).add(l); grp.setdefault(IX[b], set()).add(l)
-    kl = dict(A=1., M1=1., M2=1., B1=1.); k = np.zeros(NS)
-    for it in range(40):
-        for i, g in grp.items(): k[i] = np.exp(np.mean([math.log(kl[x]) for x in g]))
-        if it == 0: k *= sum(COUNTS_2025.values()) / (s["raw"] * k).sum(); kl = {x: v * k.max() for x, v in kl.items()}
-        r = finish(s, k); d = {l: COUNTS_2025[l] / r["first"].get(l, 1) for l in kl}
-        kl = {l: kl[l] * d[l] ** .8 for l in kl}
-        if max(abs(v - 1) for v in d.values()) < .003: break
-    near = nearest(s["op"], 2025); m1 = [i for i, g in grp.items() if "M1" in g]
-    rate = COUNTS_2025["M1"] / near[m1].sum(); avg = sum(COUNTS_2025.values()) / near.sum()      # riders per resident whose nearest station is on M1; all stations
-    return s, r, k, kl, rate, avg
-
-class Model:
-    def __init__(m, phases=PHASES):
-        m.phases = phases; m.s25, m.r25, m.k25, m.kl, m.m1rate, m.avg25 = calibrate(); m.base = m.s25["base"]
-        s = run(2053, phases=PHASES, base=m.base); x = finish(s, np.zeros(NS))["J"]      # feeder, park-and-ride and airport trips
-        m.K = (P["total_2053"] - x) / s["raw"].sum(); m.level = m.K * s["raw"].sum() / s["W"].sum() / m.m1rate
-    def year(m, y, phases=None, ph=None, seed=1, power=None, level=1., slow=1., **kw):
-        """level scales the 2053 rate; kw goes to finish (feeder, parkride, airport)."""
-        if y == 2025: return m.r25
-        g = P["level_path"][y]; kn = np.where(m.k25 > 0, m.k25, m.new()); set_appeal(); full = {}
-        for _ in range(9):                                                  # riders a full gondola cannot take go elsewhere
-            s = run(y, phases=phases or m.phases, ph=ph, base=m.base, power=power, slow=slow); r = finish(s, (kn + g * (m.K * level - kn)) * room(full), seed=seed, **kw); over = False
-            for l, c in GONDOLA_CAP.items():
-                q = max([v for (a, _, _), v in r["load"].items() if a == l], default=0) * P["peak"] / c
-                if q > 1.01: full[l] = full.get(l, 1.) / q ** 1.1; over = True
-            if not over: break
-            set_appeal(full)
-        set_appeal(); return r
-    def new(m): return (m.s25["raw"] * m.k25).sum() / m.s25["raw"].sum()
+    Z = None
+    if branch: q, Z = polatli(s, branch); Q += q; parts["polatli"] = q.sum()
+    Q = Q.view(Trips); Q.zone = Z; return Q, parts

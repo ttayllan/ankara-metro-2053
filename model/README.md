@@ -1,59 +1,68 @@
 # Ridership model, Ankara Metro 2053
 
-A station-to-station model of trips on the plan's network in 2025, 2032, 2038, 2046 and 2053.
+A station-to-station model of trips on the plan's network in 2025, 2032, 2038, 2046 and 2053, with a detailed timetable and a train-by-train simulation. All ridership figures on the plan pages come from this model.
 
-All ridership figures on the plan pages come from this model.
-
-**This is a rebuild.** The first version was lost in November 2026, before it was saved anywhere. This one was written in December 2026 from the method described on the plan page. The population map of the first version survived inside the street map and is used here.
+The first version was lost in November 2026. It was rebuilt in December 2026 and then calibrated with sampled road and bus times and estimated car ownership. The first map of where people live came from the first model and was wrong in places, above all in the centre of Yenikent; it was replaced by one made from mapped buildings.
 
 ## Run it
 
 ```
-pip install numpy scipy
-python3 run.py        # about six minutes; writes results/
+pip install numpy scipy            # and gcc for sim.c
+python3 upgrade.py --ids           # lines, sections and station ids
+python3 upgrade.py --remove T5     # one upgrade against the plan; about 20 seconds
+python3 run.py                     # the whole network; about 10 minutes the first time
+python3 check.py                   # gaps between trains and meets on single track
 ```
 
-`prepare.py` rebuilds `data/cells.csv` and `data/workplaces.csv` from `data/raw`. It is only needed if the raw data changes, and also needs `shapely`.
+**One upgrade.** `upgrade.py` tests a single change without touching the data: leave a line or section out, extend a line, insert a stop, change an interval or a phase, or load a new line from a JSON file. It reports trips, riders by line, crowding in the central and high case, trains and costs. It uses the same calculation as the full run, so a section left out gives the same figure in both. It keeps the plan's intervals; a line that would need more trains shows up as over 100% full.
 
-To test a change, edit `data/phases.csv` (which phase each section opens in) or `data/network.json` (stops, distances in km, average speeds, peak intervals), then run again.
+**The whole network.** `run.py` works in saved stages: calibration on 2025, intervals, each year, each scenario and each section on its own. A stage is repeated only when something it depends on has changed, so a change that opens in 2053 leaves 2032–2046 as they are, and a run with nothing changed takes seconds. The saved stages are in `cache/`. Run it when an upgrade is adopted, because lines share riders and every section's value depends on the rest of the network.
+
+| File | What it does |
+|---|---|
+| `net.py` | network, phases and intervals, with an optional upgrade on top |
+| `stages.py` | saved stages |
+| `model.py`, `compete.py` | trips, and the choice between rail, car and bus |
+| `plan.py` | calibration to 2025 and the demand of any year |
+| `timetable.py`, `night.py` | every train of the day and night |
+| `simulate.py`, `sim.c` | puts riders on trains |
+| `choose.py` | intervals |
+| `measure.py`, `run.py`, `report.py`, `low.py` | a day's figures, the full run and its tables |
+| `upgrade.py` | tests one upgrade |
+
+`prepare.py` rebuilds `data/cells.csv` and `data/workplaces.csv` from `data/raw`, and also needs `shapely`.
+
+`results/alternatives.json` holds four alternatives tested with `upgrade.py`: M9 ending at Başpınar, T11 starting at Ayyıldız, M1 on through Yenikent in place of T10, and M5 on to Fatih.
 
 ## Method
 
-1. **Residents.** 2025 neighbourhood counts are spread inside each neighbourhood by the first model's four-class density map, or over mapped residential land where that map has no data. Districts grow to 2053 as on the plan page, with the named housing projects added at their stations.
+1. **Residents.** 2025 neighbourhood counts, spread inside each neighbourhood over its homes on OpenStreetMap (184,000 buildings, `data/raw/osm_homes.csv.gz`): a block of flats weighs 2, a house 0.3, other buildings 1, and 0.35 a floor where floors are mapped. Residential streets stand in where buildings are missing (6% of residents), and the first model's density map or mapped housing land where streets are missing too (under 1%). To 2053 (`data/growth.csv`) the 62 fastest-growing neighbourhoods keep their pace of 2020–2025, fading to 30% of it, housing projects are added at their sites, and the rest of each district follows its trend: 6.88 million people in all. `data/growth_low.csv` holds the total to TÜİK's projection, about 300,000 fewer.
 2. **Destinations.** Residents, jobs and students. A third of jobs are spread like residents; the rest follow mapped workplaces and the zones in `data/zones.csv`.
-3. **Catchments.** People within 1 km choose between stations by the walk and by how much each one reaches, and walk less far to a street tram, funicular or gondola. 80% of residents 1–5 km away can use feeder buses.
-4. **Trips per resident** rise with what can be reached by rail (power 0.5), with density (power 0.25) and with how rail compares with the car, and fall with the walk.
-5. **Rates.** In 2025 each service gets its own factor, so its riders match the counts. Every station then moves in a straight line to one common level in 2053.
-6. **Total in 2053.** The level is set so that the network carries 3.28 million trips a day, about 182 per resident a year, between Madrid's and Stockholm's metros. **This total is an assumption, not a result.** The model works out how it spreads over years, lines and stations.
-7. **Routes.** Trips take the quickest route, counting waits and 5 minutes for each change. Sixteen draws of waiting times spread riders over similar routes and shared tracks.
-8. **Gondolas** carry no more than their capacity; riders they cannot take are dropped or go elsewhere.
-
-All settings are at the top of `model.py`.
-
-## Checks
-
-| | This model | First model |
-|---|---|---|
-| Residents within 1 km, 2053 | 4.74 M | 4.67 M |
-| 2053 with today's buses and trains half as often | 2.27 M trips | 2.21 M |
-| Added by the plan's timetable | +0.90 M | +0.89 M |
-| Boardings per trip, 2053 | 1.71 | 1.68 |
-| Average trip, 2025 (used to set how fast trips fall off with time) | 7.4 km | 7.4 km |
-| Average trip, 2053 | 10.6 km | 12.0 km |
-
-Residents near each station correlate 0.97 with the first model, and entries per station 0.88. `results/lines.csv` and `results/stations.csv` show both side by side. The first model's line and station figures are in `data/first_model_*`.
+3. **Trips.** A resident makes 1.25 motorised trips a day. They go all over the city, fewer the longer they take.
+4. **Choice** (`compete.py`). Each trip goes by rail, car, or bus or dolmuş, by a logit on door-to-door minutes, for people with and without a car at hand. Waiting for trains counts double and every change counts as 10 extra minutes (`PENALTY` in `simulate.py`). A London Underground study puts a change at about 5 minutes, another study at 15–18. With 10 the 2053 network has 1.83 boardings a trip, like the 1.77–1.84 of China's five busiest metro networks in 2025; without it, 2.12.
+5. **Roads.** Minutes per km in six areas, fitted to 40 trips at 08:00 on a weekday (`data/sampled_trips.csv`) and eased to a whole day with TomTom's hourly profile. The mean error on a trip left out of the fit is about 7 minutes.
+6. **Catchments.** People within 1 km choose between stations by the walk and by how well each one serves them. 80% of residents 1–5 km away can use feeder buses.
+7. **Calibration.** The car constant gives the car 45% of today's motorised trips. The rail constant gives today's rail total, with 20% of riders assumed to arrive by bus or car.
+8. **2053 level.** Every station moves in a straight line from its own performance in 2025 to that of today's metro and Ankaray together. The low end uses today's average, the high end M1's.
+9. **Trains.** `timetable.py` builds every train, `simulate.py` and `sim.c` put every trip on the trains that arrive first once changes are counted (a backward scan of the timetable for each destination), `night.py` adds the nights. Travel times and riders are repeated until the intervals stop changing. Başkentray's pattern is set by hand: from 2046 a 12-minute cycle of four slots gives a train every 3 minutes between Sincan and Kayaş. Distances between stations are measured on the routes of the street map.
 
 ## Limits
 
-- Jobs at industrial zones, hospitals and hubs, and student numbers, in `data/zones.csv` are assumptions, not counts.
-- Single stations can be far off, above all at industrial zones.
-- The split between M5, M7 and the Ring is approximate, as they share tracks.
-- The Polatlı branch is not modelled. The plan page's separate estimate is added from 2046.
-- Only the gondolas are held to their capacity. For other lines, compare `results/peak_loads.csv` with the plan page's capacities.
-- What a section adds is measured by removing it from the full 2053 network, so lines that share an area can each look weak on their own. Values within about 3,000 trips of zero are noise.
+- Building sizes are mostly unmapped, so tower blocks next to small houses are understated.
+- Single lines fit 2025 poorly: see `perf` in `results/for_page.json`.
+- Car ownership by district is an estimate from TÜİK's household status data, not a count.
+- The sampled public transport times cover EGO's buses, not dolmuş.
+- The trips a resident makes, the car's share and the share of riders who arrive by bus or car are assumptions.
+- Jobs at industrial zones, hospitals and hubs, and student numbers, in `data/zones.csv` are assumptions.
+- The Polatlı branch is estimated from jobs and residents and then run through the simulation.
+- What a section adds is measured by removing it from the full 2053 network. Values within about 3,000 trips of zero are noise.
 
 ## Sources
 
+- Neighbourhood populations by year: [Nüfusune](https://www.nufusune.com/), from TÜİK.
+- Changes: [Guo and Wilson, 2011](https://brt.cl/wp-content/uploads/2011/05/Guo-y-Wilson-2011-Londres.pdf), [Transfer penalties in multimodal public transport networks](https://www.researchgate.net/publication/322598299_Transfer_penalties_in_multimodal_public_transport_networks), [China Association of Metros, 2025](https://infosharingp2-oss.camet.org.cn/resources/manual/2026/03/31/789660015317061.pdf).
 - Neighbourhood populations, 2025: TÜİK address-based counts, as listed by [Emlakjet / Endeksa](https://www.emlakjet.com/emlak-piyasasi/demografi/ankara), collected on 23 December 2026.
-- Neighbourhood boundaries, land use and workplaces: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, Open Database License (ODbL), from the Overpass API on 23 December 2026. `data/raw/osm_*`, `data/cells.csv` and `data/workplaces.csv` are derived from it and are under the same licence.
-- Riders in 2025, network, timetables and growth: the plan page, which lists its own sources.
+- Neighbourhood boundaries, homes, streets, land use, workplaces and the platforms being built for Başkentray at Sincan OSB, Yenikent-1 and Yenikent-2: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, Open Database License (ODbL). `data/raw/osm_*`, `data/cells.csv` and `data/workplaces.csv` are derived from it and are under the same licence.
+- Traffic by hour: [TomTom Traffic Index, Ankara 2025](https://www.tomtom.com/traffic-index/city/ankara).
+- Household status by district: TÜİK 2023, via [Bizim Ankara](https://www.bizimankara.com.tr/ilk-kez-aciklandi-en-yuksek-sosyo-ekonomik-seviye-cankayada).
+- Riders in 2025, network and growth: the plan page, which lists its own sources.

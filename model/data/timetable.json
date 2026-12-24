@@ -1,0 +1,520 @@
+{
+"2032": {
+"M1": {
+"peak": 5,
+"day": 5,
+"evening": 5,
+"weekend": 5
+},
+"A": {
+"peak": 2.5,
+"day": 4,
+"evening": 4,
+"weekend": 4
+},
+"M2": {
+"peak": 6,
+"day": 6,
+"evening": 6,
+"weekend": 6
+},
+"M4": {
+"peak": 7.5,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"M3": {
+"peak": 7.5,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"B1": {
+"peak": 12,
+"day": 12,
+"evening": 20,
+"weekend": 15
+},
+"B1K": {
+"peak": 12,
+"day": 12,
+"evening": 20,
+"weekend": 15
+},
+"B1P": {
+"peak": 24,
+"day": 24,
+"evening": 40,
+"weekend": 30
+},
+"G1": {
+"peak": 1,
+"day": 1,
+"evening": 1,
+"weekend": 1
+},
+"G2": {
+"peak": 1,
+"day": 1,
+"evening": 1,
+"weekend": 1
+}
+},
+"2038": {
+"M2": {
+"peak": 4,
+"day": 5,
+"evening": 6,
+"weekend": 6
+},
+"A": {
+"peak": 2.5,
+"day": 4,
+"evening": 4,
+"weekend": 4
+},
+"M1": {
+"peak": 4,
+"day": 5,
+"evening": 5,
+"weekend": 5
+},
+"M5": {
+"peak": 7.5,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"T2": {
+"peak": 6,
+"day": 6,
+"evening": 7.5,
+"weekend": 6
+},
+"T3": {
+"peak": 5,
+"day": 5,
+"evening": 7.5,
+"weekend": 5
+},
+"M3": {
+"peak": 6,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"T1": {
+"peak": 6,
+"day": 6,
+"evening": 10,
+"weekend": 7.5
+},
+"M4": {
+"peak": 7.5,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"T10": {
+"peak": 5,
+"day": 5,
+"evening": 7.5,
+"weekend": 5
+},
+"M7": {
+"peak": 7.5,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"F1": {
+"peak": 7.5,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"M6": {
+"peak": 7.5,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"T4": {
+"peak": 3,
+"day": 3,
+"evening": 7.5,
+"weekend": 4
+},
+"AX": {
+"peak": 12,
+"day": 15,
+"evening": 15,
+"weekend": 15
+},
+"B1": {
+"peak": 12,
+"day": 12,
+"evening": 20,
+"weekend": 15
+},
+"B1K": {
+"peak": 12,
+"day": 12,
+"evening": 20,
+"weekend": 15
+},
+"B1P": {
+"peak": 24,
+"day": 24,
+"evening": 40,
+"weekend": 30
+},
+"G1": {
+"peak": 1,
+"day": 1,
+"evening": 1,
+"weekend": 1
+},
+"G2": {
+"peak": 1,
+"day": 1,
+"evening": 1,
+"weekend": 1
+}
+},
+"2046": {
+"M5": {
+"peak": 7.5,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"M7": {
+"peak": 7.5,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"M2": {
+"peak": 4,
+"day": 5,
+"evening": 6,
+"weekend": 6
+},
+"A": {
+"peak": 2.5,
+"day": 4,
+"evening": 4,
+"weekend": 4
+},
+"M1": {
+"peak": 4,
+"day": 5,
+"evening": 5,
+"weekend": 5
+},
+"R": {
+"peak": 7.5,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"T2": {
+"peak": 6,
+"day": 6,
+"evening": 7.5,
+"weekend": 6
+},
+"T3": {
+"peak": 4,
+"day": 4,
+"evening": 7.5,
+"weekend": 5
+},
+"T6": {
+"peak": 2.5,
+"day": 2.5,
+"evening": 6,
+"weekend": 3
+},
+"M8": {
+"peak": 7.5,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"M3": {
+"peak": 6,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"T1": {
+"peak": 6,
+"day": 6,
+"evening": 10,
+"weekend": 7.5
+},
+"M9": {
+"peak": 6,
+"day": 6,
+"evening": 7.5,
+"weekend": 7.5
+},
+"M4": {
+"peak": 7.5,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"T10": {
+"peak": 4,
+"day": 4,
+"evening": 7.5,
+"weekend": 4
+},
+"F1": {
+"peak": 7.5,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"M6": {
+"peak": 7.5,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"T11": {
+"peak": 5,
+"day": 5,
+"evening": 7.5,
+"weekend": 5
+},
+"T5": {
+"peak": 5,
+"day": 5,
+"evening": 10,
+"weekend": 5
+},
+"T4": {
+"peak": 3,
+"day": 3,
+"evening": 7.5,
+"weekend": 4
+},
+"AX": {
+"peak": 12,
+"day": 15,
+"evening": 15,
+"weekend": 15
+},
+"B1": {
+"peak": 12,
+"day": 12,
+"evening": 20,
+"weekend": 15
+},
+"B1K": {
+"peak": 12,
+"day": 12,
+"evening": 20,
+"weekend": 15
+},
+"B1P": {
+"peak": 24,
+"day": 24,
+"evening": 40,
+"weekend": 30
+},
+"G1": {
+"peak": 1,
+"day": 1,
+"evening": 1,
+"weekend": 1
+},
+"G2": {
+"peak": 1,
+"day": 1,
+"evening": 1,
+"weekend": 1
+}
+},
+"2053": {
+"M5": {
+"peak": 6,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"M7": {
+"peak": 6,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"A": {
+"peak": 2.5,
+"day": 4,
+"evening": 4,
+"weekend": 4
+},
+"M1": {
+"peak": 4,
+"day": 5,
+"evening": 5,
+"weekend": 5
+},
+"M4": {
+"peak": 7.5,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"R": {
+"peak": 6,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"T2": {
+"peak": 5,
+"day": 5,
+"evening": 7.5,
+"weekend": 5
+},
+"T7": {
+"peak": 4,
+"day": 5,
+"evening": 10,
+"weekend": 6
+},
+"M2": {
+"peak": 4,
+"day": 5,
+"evening": 6,
+"weekend": 6
+},
+"T3": {
+"peak": 4,
+"day": 4,
+"evening": 7.5,
+"weekend": 5
+},
+"T6": {
+"peak": 2,
+"day": 2.5,
+"evening": 6,
+"weekend": 3
+},
+"M8": {
+"peak": 5,
+"day": 6,
+"evening": 7.5,
+"weekend": 7.5
+},
+"M3": {
+"peak": 5,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"T1": {
+"peak": 5,
+"day": 5,
+"evening": 10,
+"weekend": 7.5
+},
+"M9": {
+"peak": 5,
+"day": 6,
+"evening": 7.5,
+"weekend": 7.5
+},
+"T8": {
+"peak": 2.5,
+"day": 3,
+"evening": 10,
+"weekend": 5
+},
+"T10": {
+"peak": 4,
+"day": 4,
+"evening": 6,
+"weekend": 4
+},
+"M6": {
+"peak": 4,
+"day": 4,
+"evening": 7.5,
+"weekend": 6
+},
+"T11": {
+"peak": 4,
+"day": 4,
+"evening": 7.5,
+"weekend": 5
+},
+"T5": {
+"peak": 5,
+"day": 5,
+"evening": 10,
+"weekend": 5
+},
+"T4": {
+"peak": 2.5,
+"day": 3,
+"evening": 7.5,
+"weekend": 4
+},
+"T9": {
+"peak": 5,
+"day": 5,
+"evening": 10,
+"weekend": 7.5
+},
+"F1": {
+"peak": 7.5,
+"day": 7.5,
+"evening": 7.5,
+"weekend": 7.5
+},
+"AX": {
+"peak": 10,
+"day": 15,
+"evening": 15,
+"weekend": 15
+},
+"B1": {
+"peak": 12,
+"day": 12,
+"evening": 20,
+"weekend": 15
+},
+"B1K": {
+"peak": 12,
+"day": 12,
+"evening": 20,
+"weekend": 15
+},
+"B1P": {
+"peak": 24,
+"day": 24,
+"evening": 40,
+"weekend": 30
+},
+"G1": {
+"peak": 1,
+"day": 1,
+"evening": 1,
+"weekend": 1
+},
+"G2": {
+"peak": 1,
+"day": 1,
+"evening": 1,
+"weekend": 1
+}
+}
+}

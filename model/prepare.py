@@ -1,6 +1,8 @@
 """Builds data/cells.csv and data/workplaces.csv from data/raw (only needed if the raw data changes). Needs shapely.
 
-Neighbourhood counts are spread over mapped residential land inside each boundary, on a 200 m grid.
+Neighbourhood counts are spread over mapped homes inside each boundary, on a 200 m grid: data/raw/osm_homes.csv.gz has one row for each building,
+with blocks of flats weighing 2, houses 0.3, other buildings 1 and mapped floors 0.35 each. Where buildings are missing, residential streets stand in
+for them, and where streets are missing too, the first model's density map or residential land.
 """
 import json,glob,sys,re,unicodedata,math,collections,csv
 import numpy as np, shapely
@@ -53,7 +55,17 @@ cells=collections.defaultdict(float); full=0; byclass=0
 _d=np.array([[float(z) for z in r] for r in list(csv.reader(gzip.open(f"{HERE}/data/raw/density_classes.csv.gz","rt")))[1:]])
 CLASS={1:160,2:541,3:1195,4:2409}      # residents per 200 m cell, fitted to the station directory of the first model
 dx,dy=(_d[:,1]-LON0)*KX,(_d[:,0]-LAT0)*KY; dv=np.array([CLASS[int(c)] for c in _d[:,2]],float); dt=STRtree(shapely.points(dx,dy))
+_p=lambda f: np.array([[float(z) for z in r] for r in list(csv.reader(gzip.open(f"{HERE}/data/raw/{f}.csv.gz","rt")))[1:]])
+def points(f): v=_p(f); q=np.c_[(v[:,1]-LON0)*KX,(v[:,0]-LAT0)*KY]; return q,v[:,2],STRtree(shapely.points(q))
+HOMES,STREETS=points("osm_homes"),points("osm_streets"); how=collections.Counter()
+def spread(d,n,q,w):
+    u,h=np.unique(np.floor(q/C).astype(int),axis=0,return_inverse=True)
+    for a,z in zip(u,np.bincount(h.ravel(),w/w.sum()*n)): cells[d,round(a[0]*C+C/2,3),round(a[1]*C+C/2,3)]+=z
 for d,m,n,P in OUT:
+    i,j=(x[2].query(P,predicate="contains") for x in (HOMES,STREETS)); km=STREETS[1][j].sum()
+    if len(i)>=5 and n/len(i)<=150: spread(d,n,HOMES[0][i],HOMES[1][i]); how["buildings"]+=n; continue
+    if km>.3 and n/km<=4000: spread(d,n,STREETS[0][j],STREETS[1][j]); how["streets"]+=n; continue
+    how["land"]+=n
     x0,y0,x1,y1=P.bounds
     gx,gy=np.meshgrid(np.arange(math.floor(x0/S)*S+S/2,x1,S),np.arange(math.floor(y0/S)*S+S/2,y1,S)); pts=shapely.points(gx.ravel(),gy.ravel())
     pts=pts[shapely.contains(P,pts)]
@@ -74,7 +86,7 @@ manual={"Yukarı Dikmen":(39.878,32.838),"Akıncı":(40.085,32.565),"Esenboğa M
 for d,m,n in miss:
     if m in manual and d!="Polatlı":
         x,y=xy(*manual[m]); cells[d,round(math.floor(x/C)*C+C/2,3),round(math.floor(y/C)*C+C/2,3)]+=n
-print("cells",len(cells),"people",round(sum(cells.values())),"spread by density class",round(byclass),"spread over whole area",full)
+print(dict(how)); print("cells",len(cells),"people",round(sum(cells.values())),"spread by density class",round(byclass),"spread over whole area",full)
 with open(f"{HERE}/data/cells.csv","w",newline="") as f:
     w=csv.writer(f); w.writerow(["district","lat","lon","residents_2025"])
     for (d,x,y),v in sorted(cells.items()): w.writerow([d,round(LAT0+y/KY,5),round(LON0+x/KX,5),round(v,1)])

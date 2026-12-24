@@ -1,8 +1,20 @@
 zone,kind,lat,lon,people_2025,note
 Ostim OSB,industry,39.972,32.745,60000,assumed
 İvedik OSB,industry,40.003,32.757,55000,assumed
-"Ankara Sanayi Odası 1. OSB, Sincan OSB side",industry,39.9788,32.5429,30000,assumed; placed at the station that serves the zone
-"Ankara Sanayi Odası 1. OSB, Törekent side",industry,39.9878,32.5587,15000,assumed; placed at the station that serves the zone
+Ankara Sanayi Odası 1. OSB,industry,39.976,32.5404,3214,"assumed total of 45,000, spread over the zone's area"
+Ankara Sanayi Odası 1. OSB,industry,39.976,32.5462,3214,"assumed total of 45,000, spread over the zone's area"
+Ankara Sanayi Odası 1. OSB,industry,39.976,32.5521,3214,"assumed total of 45,000, spread over the zone's area"
+Ankara Sanayi Odası 1. OSB,industry,39.976,32.5579,3214,"assumed total of 45,000, spread over the zone's area"
+Ankara Sanayi Odası 1. OSB,industry,39.976,32.5638,3214,"assumed total of 45,000, spread over the zone's area"
+Ankara Sanayi Odası 1. OSB,industry,39.9805,32.5404,3214,"assumed total of 45,000, spread over the zone's area"
+Ankara Sanayi Odası 1. OSB,industry,39.9805,32.5462,3214,"assumed total of 45,000, spread over the zone's area"
+Ankara Sanayi Odası 1. OSB,industry,39.9805,32.5521,3214,"assumed total of 45,000, spread over the zone's area"
+Ankara Sanayi Odası 1. OSB,industry,39.9805,32.5579,3214,"assumed total of 45,000, spread over the zone's area"
+Ankara Sanayi Odası 1. OSB,industry,39.9805,32.5638,3214,"assumed total of 45,000, spread over the zone's area"
+Ankara Sanayi Odası 1. OSB,industry,39.985,32.5404,3214,"assumed total of 45,000, spread over the zone's area"
+Ankara Sanayi Odası 1. OSB,industry,39.985,32.5462,3214,"assumed total of 45,000, spread over the zone's area"
+Ankara Sanayi Odası 1. OSB,industry,39.985,32.5521,3214,"assumed total of 45,000, spread over the zone's area"
+Ankara Sanayi Odası 1. OSB,industry,39.985,32.5579,3214,"assumed total of 45,000, spread over the zone's area"
 Siteler,industry,39.957,32.897,30000,assumed
 Şaşmaz and Başkent Oto Sanayi,industry,39.945,32.715,15000,assumed
 "Saray OSB, south",industry,40.0618,32.6072,6000,assumed; placed at the station that serves the zone

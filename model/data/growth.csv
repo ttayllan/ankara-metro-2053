@@ -1,0 +1,87 @@
+kind,district,name,lat,lon,radius_km,2025,2032,2038,2046,2053
+neighbourhood,Akyurt,Beyazıt,,,,6023,6844,7423,8015,8364
+neighbourhood,Akyurt,Yeşiltepe,,,,7955,12396,15524,18722,20608
+neighbourhood,Akyurt,Yıldırım,,,,21487,27763,32185,36705,39370
+neighbourhood,Altındağ,Karapürçek,,,,85305,89965,93249,96605,98584
+neighbourhood,Etimesgut,Ahi Mesut,,,,34226,36815,38640,40505,41604
+neighbourhood,Etimesgut,Atayurt,,,,18515,21568,23719,25918,27215
+neighbourhood,Etimesgut,Bağlıca,,,,23197,28017,31413,34885,36932
+neighbourhood,Etimesgut,Turkuaz,,,,10739,11650,12292,12948,13334
+neighbourhood,Etimesgut,Yapracık,,,,7440,8178,8699,9230,9544
+neighbourhood,Etimesgut,Yeni Bağlıca,,,,28015,38814,46422,54199,58785
+neighbourhood,Etimesgut,Şehit Osman Avcı,,,,24687,25980,26891,27822,28371
+neighbourhood,Gölbaşı,Bahçelievler,,,,29306,37340,43000,48786,52198
+neighbourhood,Gölbaşı,Hacılar,,,,4811,7197,8879,10597,11611
+neighbourhood,Gölbaşı,Karşıyaka,,,,16290,20087,22762,25496,27108
+neighbourhood,Gölbaşı,Kızılcaşar,,,,10749,16016,19727,23520,25757
+neighbourhood,Gölbaşı,Seğmenler,,,,23777,27953,30895,33903,35676
+neighbourhood,Gölbaşı,Taşpınar,,,,6148,12184,16437,20784,23347
+neighbourhood,Gölbaşı,Tulumtaş,,,,3592,5411,6693,8003,8775
+neighbourhood,Gölbaşı,Örencik,,,,4219,10915,15633,20455,23299
+neighbourhood,Gölbaşı,İncek,,,,8700,15347,20030,24817,27640
+neighbourhood,Gölbaşı,Şafak,,,,10908,11626,12132,12649,12954
+neighbourhood,Kahramankazan,Akıncı,,,,4654,5648,6348,7064,7486
+neighbourhood,Kahramankazan,Atatürk,,,,34537,39619,43199,46859,49017
+neighbourhood,Keçiören,Atapark,,,,52630,54376,55607,56864,57606
+neighbourhood,Keçiören,Hisar,,,,14920,19343,22459,25644,27522
+neighbourhood,Keçiören,Kanuni,,,,32259,34565,36189,37850,38829
+neighbourhood,Keçiören,Karakaya,,,,23231,29466,33859,38350,40998
+neighbourhood,Keçiören,Ovacık,,,,8316,14173,18300,22518,25005
+neighbourhood,Mamak,Cengizhan,,,,27584,30532,32610,34733,35985
+neighbourhood,Mamak,Durali Alıç,,,,39906,42858,44938,47064,48318
+neighbourhood,Mamak,Ege,,,,15407,18674,20975,23327,24714
+neighbourhood,Mamak,Küçük Kayaş,,,,19580,20796,21653,22529,23045
+neighbourhood,Mamak,Kıbrısköy,,,,9353,10126,10670,11227,11555
+neighbourhood,Mamak,Yeni Bayındır,,,,15755,18613,20626,22684,23898
+neighbourhood,Mamak,Yeşilbayır,,,,28885,31007,32502,34030,34931
+neighbourhood,Mamak,Şahap Gürler,,,,10267,11203,11863,12537,12935
+neighbourhood,Pursaklar,Altınova,,,,4181,4844,5311,5789,6070
+neighbourhood,Pursaklar,Fatih,,,,26657,28310,29475,30665,31367
+neighbourhood,Pursaklar,Mimar Sinan,,,,29232,35254,39497,43834,46391
+neighbourhood,Pursaklar,Saray Cumhuriyet,,,,16116,18542,20251,21998,23028
+neighbourhood,Pursaklar,Saray Fatih,,,,21455,25480,28316,31215,32925
+neighbourhood,Sincan,29 Ekim,,,,25122,32031,36898,41873,44807
+neighbourhood,Sincan,Alcı,,,,6076,11186,14786,18466,20636
+neighbourhood,Sincan,Fevzi Çakmak,,,,25669,37031,45036,53218,58043
+neighbourhood,Sincan,Menderes,,,,25897,36546,44049,51718,56240
+neighbourhood,Sincan,Mustafa Kemal,,,,45079,59996,70506,81249,87583
+neighbourhood,Sincan,Saraycık,,,,26129,44036,56651,69547,77151
+neighbourhood,Sincan,Törekent,,,,16144,21410,25120,28912,31148
+neighbourhood,Yenimahalle,Cumhuriyet,,,,23063,36512,45986,55671,61382
+neighbourhood,Yenimahalle,Ergazi,,,,17743,18623,19243,19877,20251
+neighbourhood,Yenimahalle,Susuz,,,,10788,18539,23999,29581,32872
+neighbourhood,Yenimahalle,Yuvaköy,,,,9165,22821,32442,42277,48077
+neighbourhood,Yenimahalle,Çakırlar,,,,27191,28685,29738,30814,31449
+neighbourhood,Yenimahalle,İnönü,,,,18094,19357,20248,21157,21694
+neighbourhood,Çankaya,Ahlatlıbel,,,,12742,16323,18846,21424,22945
+neighbourhood,Çankaya,Alacaatlı,,,,46632,56833,64019,71366,75697
+neighbourhood,Çankaya,Beytepe,,,,20608,32517,40907,49483,54540
+neighbourhood,Çankaya,Dodurga,,,,13355,17129,19787,22505,24108
+neighbourhood,Çankaya,Yaşamkent,,,,22677,23345,23816,24297,24581
+neighbourhood,Çubuk,Cumhuriyet,,,,19603,21209,22340,23497,24178
+neighbourhood,Çubuk,Esenboğa Merkez,,,,3080,5037,6416,7825,8656
+neighbourhood,Çubuk,Yıldırım Beyazıt,,,,21303,23793,25547,27340,28397
+rest of district,Çankaya,,,,,836184,839739,842244,844804,846314
+rest of district,Keçiören,,,,,800366,776355,755774,728333,704322
+rest of district,Yenimahalle,,,,,613067,607962,604366,600689,598522
+rest of district,Mamak,,,,,523592,522737,529487,536387,540456
+rest of district,Etimesgut,,,,,485639,479511,481163,490446,500323
+rest of district,Sincan,,,,,434392,421360,418747,418567,418461
+rest of district,Altındağ,,,,,332767,356093,372526,382682,382682
+rest of district,Gölbaşı,,,,,54310,52681,51284,49422,47793
+rest of district,Pursaklar,,,,,71240,71524,71723,71928,72048
+rest of district,Polatlı,,,,,131893,138627,143371,148220,151079
+rest of district,Çubuk,,,,,57437,64536,66053,66053,66053
+rest of district,Kahramankazan,,,,,23951,26060,27544,27544,27544
+rest of district,Akyurt,,,,,11491,12089,12510,12941,13195
+rest of district,Elmadağ,,,,,45644,46311,46781,47261,47544
+project,Etimesgut,Yapracık OYAK,39.8742,32.5965,0.5,0,16667,25000,25000,25000
+project,Etimesgut,Balıkuyumcu TOKİ,39.7763,32.526,0.6,0,10587,10587,10587,10587
+project,Etimesgut,Turkuaz TOKİ,39.813,32.5692,0.7,0,2133,8533,16000,16000
+project,Sincan,Yenipeçenek TOKİ,39.9165,32.561,0.7,0,15218,15218,15218,15218
+project,Mamak,Kızılca-Nenek TOKİ,39.9631,33.0085,0.6,0,10436,10436,10436,10436
+project,Gölbaşı,Gerder TOKİ,39.7339,32.8756,0.5,0,4402,4402,4402,4402
+project,Keçiören,Karakaya 160 ha,40.056,32.833,0.7,0,4688,14062,25000,25000
+project,Gölbaşı,Oğulbey,39.687,32.8175,0.7,0,0,2833,10389,17000
+project,Gölbaşı,Karaoğlan,39.7403,32.8269,0.7,0,0,2417,8861,14500
+project,Gölbaşı,Beynam,39.6819,32.9001,0.7,0,0,1917,7028,11500
