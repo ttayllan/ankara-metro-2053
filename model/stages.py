@@ -2,12 +2,15 @@
 import os, pickle, time
 import net
 STORE = os.path.join(net.HERE, "cache"); os.makedirs(STORE, exist_ok=True)
-LAND = ("cells.csv", "workplaces.csv", "zones.csv", "growth.csv", "growth_low.csv", "sampled_trips.csv"); CORE = ("model.py", "compete.py", "plan.py", "simulate.py", "sim.c")
+LAND = ("cells.csv", "heights.npz", "workplaces.csv", "zones.csv", "growth.csv", "growth_low.csv", "sampled_trips.csv"); CORE = ("model.py", "purposes.py", "compete.py", "plan.py", "simulate.py", "sim.c")
 SETTINGS = [os.environ.get(k, "") for k in ("GROWTH", "PENALTY")]
-def key(*x, code=(), data=()): return net.digest(SETTINGS, net.files(*code, *data), *x)
+def key(*x, code=(), data=()):
+    """What a result depends on, and after the dash the list of stations: results are stored by station number, so they hold for one list only."""
+    return net.digest(SETTINGS, net.files(*code, *data), *x) + "-" + net.digest(list(net.NET["stations"]))
 
 def stage(name, k, make, quiet=False):
     """The saved result of a stage, or make() if its key has changed."""
+    if name == "calibration": k = k.split("-")[0]                                    # stored by station name, so stations that open later make no difference
     f = os.path.join(STORE, name.replace("/", "_") + "." + k + ".pkl")
     if os.path.exists(f):
         os.utime(f); r = pickle.load(open(f, "rb"))

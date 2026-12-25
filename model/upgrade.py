@@ -5,6 +5,7 @@ python3 upgrade.py --extend "M5 start: Fatih@39.957,32.572"       more stations 
 python3 upgrade.py --insert "M7 after natoyolu: Peyami Safa@39.92,32.95"
 python3 upgrade.py --every M1=2.5 T8=3/5/10/7.5                   minutes between trains: peak, or peak/day/evening/weekend
 python3 upgrade.py --phase T5=2 --year 2038
+python3 upgrade.py --change kizilay=3                             minutes to change trains at a station
 python3 upgrade.py --file my.json                                 anything net.apply() takes, such as a new line
 Options: --year 2053, --cost 0.4 0.6 (billion $, low and high), --ids (list lines, sections and station ids)
 
@@ -44,12 +45,13 @@ def spec(a):
         for y in r.split(";"): i, p = spot(y, u, S); new.append([i, round(net.KM(at, p) * 1.15, 3)]); at = p                    # tracks are about 15% longer than the straight line
         u.setdefault("extend", {})[l] = [end, new]
     for x in a.insert or []: h, r = x.split(":", 1); l, _, after = h.split(); i, _ = spot(r, u, S); u.setdefault("insert", {}).setdefault(l, []).append([i, after])
+    for x in a.change or []: k, v = x.split("="); u.setdefault("change", {})[k] = float(v)
     u["year"] = a.year; return u
 
 if __name__ == "__main__":
     if sys.argv[1:2] == ["measure"]: measure(sys.argv[2], int(sys.argv[3])); sys.exit()
     q = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    for o in ("remove", "phase", "every", "extend", "insert"): q.add_argument("--" + o, nargs="+")
+    for o in ("remove", "phase", "every", "extend", "insert", "change"): q.add_argument("--" + o, nargs="+")
     q.add_argument("--file"); q.add_argument("--year", type=int, default=2053); q.add_argument("--cost", nargs=2, type=float); q.add_argument("--ids", action="store_true"); q.add_argument("--json"); a = q.parse_args(); t = time.time()
     if a.ids:
         import net

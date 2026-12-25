@@ -12,7 +12,7 @@ enum { STAY = -1, ARRIVE = -2 };
 static inline const Entry *next_train(const Entry *base, const Entry *top, float t) { while (--top >= base) if (top->dep >= t) return top; return 0; }
 
 void sim(int n, const float *dep, const float *arr, const int *fr, const int *to, const int *trip, const int *pos, int ntrip, int npos, int ns,
-         int nlink, const int *la, const int *lb, const float *lt, float change, float penalty, float cap_wait, int nt, const float *t0, const float *skimw, int nm, const float *pf,
+         int nlink, const int *la, const int *lb, const float *lt, const float *change, float penalty, float cap_wait, int nt, const float *t0, const float *skimw, int nm, const float *pf,
          const double *Q, int doload, double *T, double *RIDE, double *WT, double *NCH, float *board, float *alight, float *first, double *chg, double *unserved, double *tot)
 {
   Con *S = malloc((size_t)n * sizeof(Con)); int *off = calloc(ns + 1, 4); float step = nt > 1 ? t0[1] - t0[0] : 0; int skim = 0; for (int k = 0; k < nt; k++) skim |= skimw[k] > 0;
@@ -30,8 +30,8 @@ void sim(int n, const float *dep, const float *arr, const int *fr, const int *to
         const Con *x = S + c; Trip *r = R + x->trip; int g = x->to; Trip b = *r; int w = STAY;                           /* stay on the train */
         if (g == d) { if (x->arr < b.cost + .001f) { b = (Trip){x->arr, x->arr, 0}; w = ARRIVE; } }
         else {
-          const Entry *e = next_train(E + off[g], E + off[g] + cnt[g], x->arr + change);                                     /* change here */
-          if (e && e->cost + penalty < b.cost - .001f) { b = (Trip){e->cost + penalty, x->arr + change + e->end - e->dep, e->n + 1}; w = e->con; }
+          const Entry *e = next_train(E + off[g], E + off[g] + cnt[g], x->arr + change[g]);                                     /* change here */
+          if (e && e->cost + penalty < b.cost - .001f) { b = (Trip){e->cost + penalty, x->arr + change[g] + e->end - e->dep, e->n + 1}; w = e->con; }
         }
         for (int l = 0; l < nlink; l++) if (la[l] == g) {                                                                    /* walk to the station next door */
           if (lb[l] == d) { if (x->arr + lt[l] < b.cost - .001f) { b = (Trip){x->arr + lt[l], x->arr + lt[l], 0}; w = ARRIVE; } }
@@ -53,7 +53,8 @@ void sim(int n, const float *dep, const float *arr, const int *fr, const int *to
         for (int k = 0; k < nt; k++) {
           double f = 0; if (qs > 0) for (int q = 0; q < nm; q++) f += pf[(long)q*nt+k] * Q[((long)q*ns+o)*ns+d];
           if (f <= 0 && !(skimw[k] > 0)) continue;
-          float s = t0[k] + (float)((o * 37) % 100) / 100.f * step, best = direct < INF ? s + direct : INF; int bi = -1;
+          double u = o * .37 + k * .6180339887; u -= (long)u;                                        /* spread over the step by the golden ratio, so that a wait does not depend on how the steps and the trains line up */
+          float s = t0[k] + (float)u * step, best = direct < INF ? s + direct : INF; int bi = -1;
           for (int i = 0; i < m; i++) { while (p[i] >= lo[i] && p[i]->dep < s + add[i]) p[i]--; if (p[i] >= lo[i] && p[i]->cost < best - .001f) { best = p[i]->cost; bi = i; } }
           if (best >= INF || best - s > 300) { un += f; continue; }
           float tm = direct, wt = 0, rid = direct; int nc = 0;

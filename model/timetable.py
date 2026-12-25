@@ -6,7 +6,7 @@ import csv, itertools, json, math, os
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__)); DATA = os.environ.get("MODEL_DATA", os.path.join(HERE, "data"))
-from net import NET, PHASES, TT, pieces
+from net import NET, PHASES, TT, PASSING, pieces
 ACC, MARGIN = 1.0, 1.08
 P = lambda h, m=0: h * 60 + m
 OPEN, CLOSE = P(6), P(24)
@@ -71,7 +71,7 @@ def trains(phases, year, ph, day="weekday", slow=1., night=False):
             q = cut[id(p), k]; p, t = q, t + q["cut"]
         T.append((p, t))
     def both(l, st, H, show=None):
-        run = pattern(l, st)["run"]; shift = (0., {q: turn_shift(run, h, LAYOVER.get(l, 4)) for q, h in H.items()} if l[0] != "G" else 0.)
+        run = pattern(l, st)["run"]; shift = (0., {q: turn_shift(run, h, LAYOVER.get(l, 4)) for q, h in H.items()} if l[:2] != "TF" else 0.)
         for k, s in enumerate((st, st[::-1])):
             p = pattern(l, s); p["dir"] = k; p["show"] = show or l; m = p["run"] / 2
             for t in grid(per, H, shift[k]):
@@ -193,7 +193,7 @@ def wait_for(p, u, east, tail, memo):
         memo[id(p), y] = dict(p, dep=d, arr=a, run=a[-1], holds=h)
     q = memo[id(p), y]; return q, u - sum(y)
 
-def fleet(T, year, skip=("G1", "G2")):
+def fleet(T, year, skip=("TF1", "TF2", "TF3", "TF4")):
     """Trains needed line by line: a train that ends a run takes the next departure from the same end after its shortest turn."""
     by = {}
     for p, t in T:
@@ -240,7 +240,7 @@ def express_times(m, x, d):
     f = lambda v: np.where((q < -1e-6) | (q > k0["esenboga"] + 1e-6), np.nan, np.interp(q, x["km"], v)); return f(x["arr"]), f(x["dep"])
 
 def held(m, t, ex, pa, pd, memo=None, gap=1.25, hold=1.0):
-    """An M3 run with the waits it needs to let express trains past; None where trains would be closer than the gap."""
+    """An M3 run with the waits it needs to let express trains past, at stations with passing tracks; None where trains would be closer than the gap."""
     n = len(m["stops"]); delay = 0.; w = {}; c = np.where(~np.isnan(pa))[0]; k0, k1 = c[0], c[-1]
     for e in sorted(ex):
         if e + pd[k0] <= t + m["dep"][k0] + delay:                                          # the express is ahead at the first shared station
@@ -248,9 +248,9 @@ def held(m, t, ex, pa, pd, memo=None, gap=1.25, hold=1.0):
             continue
         if e + pd[k0] - (t + m["dep"][k0] + delay) < gap: return None
         for k in range(k0 + 1, k1 + 1):
-            if e + pa[k] < t + m["arr"][k] + delay + gap:                                    # caught up before station k: wait at the one before
+            if e + pa[k] < t + m["arr"][k] + delay + gap:                                    # caught up before station k: wait at the last passing tracks before it
                 j = k - 1
-                while j > k0 and e + pa[j] < t + m["arr"][j] + delay + hold: j -= 1
+                while j > k0 and (m["stops"][j] not in PASSING or e + pa[j] < t + m["arr"][j] + delay + hold): j -= 1
                 if j <= k0: return None
                 if k == k1 and pa[k] + e >= t + m["arr"][k] + delay - .01 and m["stops"][k] in ("esenboga", "gar") and False: break
                 h = max(e + pd[j] + hold - (t + m["dep"][j] + delay), 0); w[j] = w.get(j, 0) + h; delay += h; break
@@ -264,10 +264,9 @@ def held(m, t, ex, pa, pd, memo=None, gap=1.25, hold=1.0):
     return p
 
 from functools import lru_cache
-PASSING = {"demirb", "gunesevler9", "pursakk", "saraykoy"}         # M3 stations with passing tracks: the smallest set that serves every pair of intervals M3 and the express run from 2038 to 2053
 @lru_cache(None)
 def overtaking(h3, hx):
-    """Best offset of the express behind M3 at Kuyubaşı for each direction, and where M3 is overtaken: at the stations in PASSING if it can be done."""
+    """Best offset of the express behind M3 at Kuyubaşı for each direction, and where M3 is overtaken: always at stations in PASSING."""
     out = []
     for d in (0, 1):
         m = pattern("M3", list(map(tuple, NET["lines"]["M3"]["stops"]))[::1 - 2 * d]); x = pattern("AX", list(map(tuple, NET["lines"]["AX"]["stops"]))[::1 - 2 * d]); m["dir"] = d
@@ -278,7 +277,9 @@ def overtaking(h3, hx):
             pl = {}
             for v in W:
                 for s, t in v.get("holds", {}).items(): pl[s] = max(pl.get(s, 0), t)
-            c = (len(set(pl) - PASSING), len(pl), sum(sum(v.get("holds", {}).values()) for v in W), off)
+            D = [n * h3 + np.array(v["dep"]) for n, v in enumerate(W)]
+            if min((b - a).min() for a, b in zip(D, D[1:])) < 1.5: continue                        # an M3 train that waits must not hold up the next one
+            c = (round(sum(sum(v.get("holds", {}).values()) for v in W), 3), off)
             if best is None or c < best[0]: best = (c, float(off), {k: round(float(v), 1) for k, v in pl.items()})
         out.append(best)
     return out

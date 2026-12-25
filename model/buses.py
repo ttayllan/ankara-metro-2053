@@ -3,16 +3,13 @@
 EGO's figures are its own for 2026 (see README). A feeder route serves up to 10,000 residents 1-5 km from a station; stations with fewer than 1,000 share a neighbour's."""
 import json, math, os, pickle
 import numpy as np
-import model as M, compete as C, plan
+import model as M, compete as C, plan, purposes as PU
 from scipy.spatial import cKDTree
 EGO = dict(fleet=1999, out=1594, routes=418, age=13, riders=980000, km=418000, new=540)
 SPEED, REST, EVERY, SPARE = 18., 6., 8., 1.15                      # km/h with stops, minutes at the ends of a round trip, minutes between buses at peak, buses for each one in service
 def city(y):
-    """Shares of car and bus among the motorised trips of all residents if there were no rail, and the residents."""
-    xy, res, jx, opp, dn = M.landuse(y); gx, cell = C.grid(y, xy, jx, opp); gw = np.bincount(cell, opp, len(gx)); own = C.owners(y, M.CD, M.CXY, M.CR, xy, M.P["housing"])
-    i = np.floor(xy - xy.min(0)).astype(int); u, h = np.unique(i[:, 0] * 10000 + i[:, 1], return_inverse=True); hw = np.bincount(h, res, len(u)); k = hw > 0; hx = (xy.min(0) + np.stack([u // 10000, u % 10000], 1) + .5)[k]
-    ow = (np.bincount(h, res * own, len(u))[k] / hw[k])[:, None]; hw = hw[k]; d, km = C.between(("bus table", y), hx, gx); _, sc, sb, cost = C.choice(np.full_like(d, 1e4), d + C.A["start"] + C.park(0.) + 1., C.bus(km), ow)
-    p = np.exp(-C.A["beta"] * cost) * gw; p /= p.sum(1, keepdims=True); w = hw / hw.sum(); return float(w @ (p * sc).sum(1)), float(w @ (p * sb).sum(1)), float(hw.sum())
+    """Shares of car and bus (with contracted minibuses) among the motorised trips of all residents if there were no rail, and the residents."""
+    look, on, n, att, _ = C.city(y, "bus table"); L = [look(on(a), b, f) for a, b, f in zip(att, C.BETA, PU.CAR)]; return float(PU.OPEN @ [x["share"] for x in L]), float(PU.OPEN @ [x["bus_share"] for x in L] + PU.SHARE @ PU.SERVIS), n
 def main():
     m = plan.Plan(); m.use(C.A["theta"]); a = json.load(open(os.path.join(M.HERE, "results/for_page.json"))); D = pickle.load(open(os.path.join(M.HERE, "cache/main.pkl"), "rb"))["D"]; o = dict(ego=EGO)
     for y, rail in ((2025, a["trips"][0]), (2053, a["trips"][6])):

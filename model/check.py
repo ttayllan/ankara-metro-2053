@@ -6,7 +6,7 @@ def gaps(T, least=1.3):
     dep = {}
     for p, t in T:
         l = p["show"]
-        if l[0] == "G": continue
+        if l[:2] == "TF": continue
         for g in ({"R": ("M5", "M7")}.get(l) or (TRACK.get(l, l),)):
             for a, b, d in zip(p["stops"], p["stops"][1:], p["dep"]): dep.setdefault((g, a, b), []).append((t + d, l, p.get("service", "")))
     bad = collections.Counter(); ex = {}

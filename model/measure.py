@@ -35,7 +35,7 @@ def supply(sv, y, n=None):
     f = TB.fleet(sv.trains["weekday"], y); km = {}
     for d, days in (("weekday", 250), ("weekend", 115)):
         for p, t in sv.trains[d]:
-            if p["show"][0] != "G": km[p["show"]] = km.get(p["show"], 0) + p["km"][-1] * days
+            if p["show"] not in M.GONDOLA_CAP: km[p["show"]] = km.get(p["show"], 0) + p["km"][-1] * days
     nk = {}
     for k, w in (("fs", night.FS), ("wk", night.WK)) if n else ():
         for p, t in n.new[k]: nk[p["show"]] = nk.get(p["show"], 0) + p["km"][-1] * w

@@ -44,8 +44,8 @@ def net(l, p, h, d):
 def decide(st, before=None):
     """Intervals for one year. st: study(). Day, evening and weekend trains never run more often than at peak, and no line runs less often than in an earlier year (before)."""
     lim = lambda l, p: min(longest(l, p), before[l][p] if before and l in before else 99)
-    out = {l: {} for l in st if l[0] != "G" and l != "B1"}; get = lambda l, p: st[l].get(p) or dict(c=0, h=0, N=0)
-    fits = lambda l, p, h: 60 / h * M.NET["lines"][l]["train_capacity"] >= get(l, p)["h"]
+    out = {l: {} for l in st if l not in M.GONDOLA_CAP and l != "B1"}; get = lambda l, p: st[l].get(p) or dict(c=0, h=0, N=0)
+    fits = lambda l, p, h: 60 / h * M.NET["lines"][l]["train_capacity"] * 1.01 >= get(l, p)["h"]              # 1% over is within the error of the count
     for p in TB.PERIODS:
         floor = lambda l: 0 if p == "peak" else out[l]["peak"] if p == "day" else out[l]["day"]
         for l in out:
@@ -60,15 +60,17 @@ def decide(st, before=None):
             out["M3"][p], out["AX"][p] = max(c, key=lambda v: net("M3", p, v[0], get("M3", p)) + net("AX", p, v[1], get("AX", p)))
     return out
 
-B1 = dict(B1=dict(peak=12, day=12, evening=20, weekend=15), B1K=dict(peak=12, day=12, evening=20, weekend=15), B1P=dict(peak=24, day=24, evening=40, weekend=30), G1=dict.fromkeys(TB.PERIODS, 1), G2=dict.fromkeys(TB.PERIODS, 1))
+B1 = dict(B1=dict(peak=12, day=12, evening=20, weekend=15), B1K=dict(peak=12, day=12, evening=20, weekend=15), B1P=dict(peak=24, day=24, evening=40, weekend=30), **{l: dict.fromkeys(TB.PERIODS, 1) for l in M.GONDOLA_CAP})
 def high(y): return dict(level="M1", airport=.3, branch=35.7 / 26.3 * {2046: 22.3 / 26.3, 2053: 1.}.get(y, 0))      # the high case trains are sized for: every line performs like M1 today; about the high end of the range
 
 def settle(m, y, before=None, rounds=4):
-    """Timetable and demand of one year, repeated until the intervals stop changing."""
+    """Timetable and demand of one year, repeated until the intervals stop changing. A line that keeps switching between two intervals gets the shorter one."""
+    seen = []
     for it in range(rounds):
         sv = S.Service(M.PHASES, y)
-        m.fit_gondolas(y, sv); d = decide(study(sv, m.trips(y, sv)[1], m.trips(y, sv, **high(y))[1]), before); d.update(B1); ch = [l for l in d if TB.TT[str(y)].get(l) != d[l]]
-        TB.TT[str(y)] = d; print(y, "round", it + 1, "changed", ch, flush=True)
+        m.fit_gondolas(y, sv); d = decide(study(sv, m.trips(y, sv)[1], m.trips(y, sv, **high(y))[1]), before); d.update(B1); old = TB.TT[str(y)]; ch = [l for l in d if old.get(l) != d[l]]
+        if ch and d in seen: d = {l: {p: min(v, old[l][p]) for p, v in d[l].items()} for l in d}; ch = []
+        seen.append(old); TB.TT[str(y)] = d; print(y, "round", it + 1, "changed", ch, flush=True)
         if not ch: return sv
     return S.Service(M.PHASES, y)
 

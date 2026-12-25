@@ -5,7 +5,7 @@ import model as M, timetable as TB, simulate as S, choose
 from run import OUT, take, jobs, CAP, CARS, TERM
 from model import IX, SID
 d = take("main.pkl"); R, X, SUP, D, G = (d[k] for k in ("R", "X", "SUP", "D", "model")); C = R[2053]; Y = M.YEARS
-ORDER = "A M1 M2 M3 AX M4 M5 M6 M7 R M8 M9 B1 T1 T2 T3 T4 T5 T6 T7 T8 T9 T10 T11 T12 T13 T14 F1 G1 G2".split()
+ORDER = "A M1 M2 M3 AX M4 M5 M6 M7 R M8 M9 B1 T1 T2 T3 T4 T5 T6 T7 T8 T9 T10 T11 T12 T13 T14 F1 TF1 TF2 TF3 TF4".split()
 KEYS = ("level", "time", "cars", "feeder")
 def rng(f): c = f(C); return c - sum((c - f(X[k + "_low"])) ** 2 for k in KEYS) ** .5, c + sum((f(X[k + "_high"]) - c) ** 2 for k in KEYS) ** .5
 def row(f): return [f(R[y]) for y in Y[:4]] + [f(X["base"]), f(X["frequency"]), f(C), *rng(f)]
@@ -17,13 +17,13 @@ w("lines.csv", [["line", "2025", "2032", "2038", "2046", "2053_base", "2053_plus
 # busiest hour
 ph = {y: R[y]["peak"] for y in Y}; H = X["all_high"]
 o["peak"] = {l: dict(load=round(ph[2053][l]["load"]), high=round(H["peak"][l]["load"]), at=ph[2053][l]["at"], time=ph[2053][l]["time"], capacity=round(ph[2053][l]["capacity"]), hours=[round(x) for x in ph[2053][l]["hours"]], room=[round(x) for x in ph[2053][l]["room"]], years=[round(ph[y].get(l, dict(load=0))["load"]) for y in Y]) for l in ORDER}
-cab = dict(G1=3000, G2=2400)
+cab = M.GONDOLA_CAP
 for l, c in cab.items():
     v = o["peak"][l]; v["capacity"] = c; v["high"] = min(v["high"], c); v["load"] = min(v["load"], c); v["room"] = [c if x else 0 for x in v["room"]]
 o["loop"] = {l: dict(load=round(C["loop"][l][0]), high=round(H["loop"][l][0]), at=C["loop"][l][1], capacity=round(C["loop"][l][3])) for l in ("M5", "M7")}
 w("peak_loads.csv", [["line", "busiest_hour_2053", "high_case", "from", "to", "ends", "capacity", "2025", "2032", "2038", "2046"]] + [[l, v["load"], v["high"], *v["at"], f"{(v['time'] + 60) // 60:02d}:{v['time'] % 60:02d}", v["capacity"], *v["years"][:4]] for l, v in o["peak"].items()])
 # the day
-def summary(r): t = r["tot"]; x = np.array([v for l, v in r["trains"] if l[0] != "G"]); return dict(minutes=t[1], wait=t[2], ride=t[3], changes=t[4], boardings=t[5], km=r["km"], over=float((x > 1).mean()), over_n=int((x > 1).sum()), nominal=int((x > 1.3).sum()), trains=len(x), fullest=max((v, l) for l, v in r["trains"] if l[0] != "G"))
+def summary(r): t = r["tot"]; x = np.array([v for l, v in r["trains"] if l not in M.GONDOLA_CAP]); return dict(minutes=t[1], wait=t[2], ride=t[3], changes=t[4], boardings=t[5], km=r["km"], over=float((x > 1).mean()), over_n=int((x > 1).sum()), nominal=int((x > 1.3).sum()), trains=len(x), fullest=max((v, l) for l, v in r["trains"] if l not in M.GONDOLA_CAP))
 o["sim"] = {str(y): summary(R[y]) for y in Y}; o["by_hour"] = [round(x) for x in C["by_hour"]]
 nt = {}
 for y in Y[1:]:
@@ -33,7 +33,7 @@ o["supply"] = {str(y): dict(trains=SUP[y]["trains"], n=sum(SUP[y]["trains"].valu
 # summer: riders on a weekday 20% below the yearly average against 17% above in term time; shorter trains where the high case still fits
 SUM = .80 / 1.17; cut, save = {}, 0.
 for l in ORDER:
-    hi = H["peak"][l]["load"] * SUM; per = CAP[l] / CARS[l]; tph = ph[2053][l]["capacity"] / CAP[l] if l[0] != "G" else 0
+    hi = H["peak"][l]["load"] * SUM; per = CAP[l] / CARS[l]; tph = ph[2053][l]["capacity"] / CAP[l] if l not in M.GONDOLA_CAP else 0
     if l[0] == "M" and CARS[l] >= 4:
         c = CARS[l] - 2; loop = l in ("M5", "M7")
         while c - 2 >= 2 and hi <= tph * per * (c - 2): c -= 2
@@ -52,7 +52,7 @@ def within(y, T):
 o["within45"] = [within(2025, G["T25"]), within(2053, G["T"])]; 
 def mean(d, k, i=None): v = d[k] if i is None else d[k][i]; return float((v * d["raw"]).sum() / d["raw"].sum())
 o["compete"] = {k: dict(**{q: mean(d_, q) for q in ("cover", "own", "rail", "car", "bus", "faster", "bycar")}, share=[mean(d_, "mix", i) for i in range(3)]) for k, d_ in (("2025", G["today"]), ("2053", D[2053]))}
-o["perf"] = {k: float(v) for k, v in G["perf"][.035][2].items()}; o["fed_rate"] = float(G["perf"][.035][1][0]); o["city"] = {k: float(v) for k, v in G["city"].items()}
+o["perf"] = {k: float(v) for k, v in G["perf"][.035][2].items()}; o["fed_rate"] = float(G["perf"][.035][1][0]); o["city"] = {k: v if isinstance(v, list) else float(v) for k, v in G["city"].items()}; o["why"] = {k: [mean(d_, "why", i) for i in range(5)] for k, d_ in (("2025", G["today"]), ("2053", D[2053]))}; o["station_why"] = {s: [round(float(v)) for v in D[2053]["use"][:, i]] for i, s in enumerate(SID)}
 o["all_high"] = float(X["all_high"]["J"]); o["cases"] = {k: float(v["J"]) for k, v in X.items()}
 o["rate"] = dict(m1=G["m1rate"], avg=G["avg"], share=G["avg"] / G["m1rate"])
 # branch to Polatlı

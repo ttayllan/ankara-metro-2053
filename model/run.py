@@ -11,7 +11,7 @@ from stages import stage, key, CORE, LAND, STORE as TMP
 from measure import day, nights, supply, CAP, CARS, TERM
 
 OUT = os.path.join(M.HERE, "results"); os.makedirs(OUT, exist_ok=True)
-DAY = CORE + ("night.py", "measure.py", "timetable.py"); FLIGHTS = LAND + ("esenboga_flights.json", "night_offsets.json"); SEEN = ("raw", "cover", "mix", "own", "rail", "car", "bus", "faster", "bycar")
+DAY = CORE + ("night.py", "measure.py", "timetable.py"); FLIGHTS = LAND + ("esenboga_flights.json", "night_offsets.json"); SEEN = ("raw", "cover", "mix", "own", "rail", "car", "bus", "faster", "bycar", "why")
 dump = lambda n, o: pickle.dump(o, open(os.path.join(TMP, n), "wb")); take = lambda n: pickle.load(open(os.path.join(TMP, n), "rb"))
 
 def intervals(m):
@@ -31,7 +31,7 @@ def year(m, y):
         if y == 2025: sv, s, Q, parts = m.c["sv"], m.c["s"], m.c["Q"], {}
         else: sv = S.Service(M.PHASES, y); full = m.fit_gondolas(y, sv); s, Q, parts = m.trips(y, sv)
         n = night.Night(sv) if y > 2025 else None; r = day(sv, Q); sup = supply(sv, y, n); r = nights(r, n, Q) if n else dict(r, J0=r["J"])
-        return dict(R=r, SUP=sup, D=dict(W=s["W"].sum(), F=s["F"], parts=parts, **{k: s[k] for k in SEEN}), full=full, T=sv.T, RIDE=sv.R, N=sv.N)
+        return dict(R=r, SUP=sup, D=dict(W=s["W"].sum(), F=s["F"], parts=parts, use=(np.asarray(Q.purpose).sum(1) + np.asarray(Q.purpose).sum(2)) / 2, **{k: s[k] for k in SEEN}), full=full, T=sv.T, RIDE=sv.R, N=sv.N)
     o = stage(f"year-{y}", k, make); m.full[y] = o["full"]; return o, k
 
 class Lazy:

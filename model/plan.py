@@ -47,7 +47,7 @@ def calibrate(sv):
         S.PEAK *= (.12 / share) ** 1.2
         if max(abs(v - 1) for v in d.values()) < .002 and abs(share - .12) < .0005: break
     near = M.nearest(s["op"], 2025); m1 = [i for i, g in grp.items() if "M1" in g]
-    return dict(perf=perf, city=city, K=tuple(C.K), sv=sv, s=s, k=k, r=r, Q=Q, m1rate=M.COUNTS_2025["M1"] / near[m1].sum(), avg=sum(M.COUNTS_2025.values()) / near.sum(), peak=S.PEAK, share={l: max(v)[1] for l, v in tot.items()}, its=it)
+    return dict(perf=perf, city=city, K=tuple(C.K), beta=tuple(C.BETA), sv=sv, s=s, k=k, r=r, Q=Q, m1rate=M.COUNTS_2025["M1"] / near[m1].sum(), avg=sum(M.COUNTS_2025.values()) / near.sum(), peak=S.PEAK, share={l: max(v)[1] for l, v in tot.items()}, its=it)
 
 THETA = (.025, .05)
 class Plan:
@@ -59,10 +59,10 @@ class Plan:
         m.use(C.A["theta"]); g["sv"] = sv; g["s"] = M.demand(2025, sv.op, sv.T, sv.R, None, sv.N * S.PENALTY); g["Q"], _ = M.trips(g["s"], m.k25); m.key = g["key"] = net.digest([g["k"], g["peak"], g["perf"]])
     @staticmethod
     def fit(sv):
-        c = calibrate(sv); perf = {C.A["theta"]: (c["K"], P["feeder_rate"], c["perf"])}; base = C.A["theta"]
-        for t in THETA: C.A["theta"] = t; p = match(sv)[2]; perf[t] = (tuple(C.K), P["feeder_rate"], p)                       # the same calibration if people react less or more to time
+        c = calibrate(sv); perf = {C.A["theta"]: (c["K"], P["feeder_rate"], c["perf"], c["beta"])}; base = C.A["theta"]
+        for t in THETA: C.A["theta"] = t; p = match(sv)[2]; perf[t] = (tuple(C.K), P["feeder_rate"], p, tuple(C.BETA))                       # the same calibration if people react less or more to time
         C.A["theta"] = base; return dict({k: c[k] for k in ("city", "m1rate", "avg", "peak", "share", "its")}, k={M.SID[i]: float(v) for i, v in enumerate(c["k"]) if v > 0}, perf=perf)
-    def use(m, theta): C.A["theta"] = theta; C.K[:], P["feeder_rate"], m.now = m.perf[theta]
+    def use(m, theta): C.A["theta"] = theta; C.K[:], P["feeder_rate"], m.now, C.BETA[:] = m.perf[theta]
     def trips(m, y, sv, level="metro", theta=None, cars=None, branch=None, full=None, parallel=None, **kw):
         """level: whose performance the network reaches in 2053: metro (metro and Ankaray today), average (all rail today) or M1."""
         base = C.A["theta"]; m.use(theta or base); full = m.full.get(y, {}) if full is None else full

@@ -11,6 +11,6 @@ else:
     for k in ("growth", "growth_low"):
         def make(): f = os.path.join(M.HERE, "cache", f"low_{k}.json"); subprocess.run([sys.executable, __file__, f], env=dict(os.environ, GROWTH=k + ".csv"), check=True); return json.load(open(f))
         o[k] = stage(f"low-{k}", key(k, net.open_in(2053), code=CORE + ("timetable.py", "low.py"), data=LAND), make)
-    F = json.load(open(os.path.join(M.HERE, "results", "for_page.json"))); a, b = o["growth"], o["growth_low"]; d = sorted((b["lines"][l] / a["lines"][l] - 1, l) for l in a["lines"] if l[0] == "T")[:4]
+    F = json.load(open(os.path.join(M.HERE, "results", "for_page.json"))); a, b = o["growth"], o["growth_low"]; d = sorted((b["lines"][l] / a["lines"][l] - 1, l) for l in a["lines"] if l[0] == "T" and l[:2] != "TF")[:4]
     print(a["trips"], b["trips"], {l: round(100 * (b["lines"][l] / v - 1), 1) for l, v in a["lines"].items()})
     json.dump(dict(trips=F["trips"][6] + b["trips"] - a["trips"], lines=b["lines"], worst_en=", ".join(f"{l} {-100 * v:.0f}%" for v, l in d), worst_tr=", ".join(f"{l} %{-100 * v:.0f}" for v, l in d)), open(os.path.join(M.HERE, "results", "low_growth.json"), "w"))
