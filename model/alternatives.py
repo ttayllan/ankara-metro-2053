@@ -21,6 +21,7 @@ TESTS = dict(m9_baspinar=dict(lines=dict(M9=dict(stops=m9[:i + 1] + [["baspinar9
              no_satikadin=dict(lines=without(("B1K", "satikadin"))), no_peyami_safa=dict(lines=without(("M5", "peyami5"), ("R", "peyami5"))),
              no_baraj=dict(lines=without(("M3", "baraj3")), passing=["hastane7", "kuyubasi", "pursakg", "saray3"]), no_saray=dict(lines=without(("M3", "saray3")), passing=["siteler", "kuzeyankara", "pursakg", "fuar"]), no_m3_two=dict(lines=without3("M3", "baraj3", "saray3"), passing=["demirb", "gunesevler9", "pursakk", "saraykoy"]),      # M3 without its two added stops, each time with the passing tracks that suit it best
              no_tf2=dict(remove=["TF2"]), no_tf3=dict(remove=["TF3"]), no_tf4=dict(remove=["TF4"]), no_new_gondolas=dict(remove=["TF2", "TF3", "TF4"]),     # without the hill gondolas
+             no_walk_links=dict(unlink=["maltepe", "kurtulusa"]),                                                                                # Ankaray without its walking links to Gar and Kurtuluş
              changes_5=dict(change=dict.fromkeys(net.QUICK, 5.)))                                                                                 # five minutes for every change, as at other stations
 if __name__ == "__main__":
     f = os.path.join(net.HERE, "results", "alternatives.json"); R = json.load(open(f)) if os.path.exists(f) and sys.argv[1:] else {}; d = tempfile.mkdtemp(); me = [sys.executable, os.path.join(net.HERE, "upgrade.py"), "measure"]

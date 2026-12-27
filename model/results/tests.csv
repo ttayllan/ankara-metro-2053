@@ -1,8 +1,8 @@
 test,year,change_in_trips_a_day
-Without M2 north in phase 2,2038,-48229
-Without T3 and T4 in phase 2,2038,-241367
-Without T1 in phase 2,2038,-29969
-T5 in phase 2,2038,13950
-M7 Batikent-Belediye in phase 2,2038,79807
-M8 south left in phase 4,2046,-25170
-"M6 without M2 north, 2053",2053,-16137
+Without M2 north in phase 2,2038,-46819
+Without T3 and T4 in phase 2,2038,-246474
+Without T1 in phase 2,2038,-29831
+T5 in phase 2,2038,13765
+M7 Batikent-Belediye in phase 2,2038,78927
+M8 south left in phase 4,2046,-27071
+"M6 without M2 north, 2053",2053,-16149

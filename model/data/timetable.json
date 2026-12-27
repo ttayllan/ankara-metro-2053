@@ -93,14 +93,14 @@
 "weekend": 7.5
 },
 "M2": {
-"peak": 3,
+"peak": 4,
 "day": 5,
 "evening": 6,
 "weekend": 6
 },
 "M3": {
 "peak": 5,
-"day": 7.5,
+"day": 6,
 "evening": 7.5,
 "weekend": 7.5
 },
@@ -117,8 +117,8 @@
 "weekend": 5
 },
 "T4": {
-"peak": 4,
-"day": 4,
+"peak": 3,
+"day": 3,
 "evening": 7.5,
 "weekend": 5
 },
@@ -160,7 +160,7 @@
 },
 "AX": {
 "peak": 10,
-"day": 15,
+"day": 12,
 "evening": 15,
 "weekend": 15
 },
@@ -233,14 +233,14 @@
 "weekend": 5
 },
 "M2": {
-"peak": 3,
+"peak": 4,
 "day": 5,
 "evening": 6,
 "weekend": 6
 },
 "M3": {
 "peak": 5,
-"day": 7.5,
+"day": 6,
 "evening": 7.5,
 "weekend": 7.5
 },
@@ -257,8 +257,8 @@
 "weekend": 7.5
 },
 "T6": {
-"peak": 3,
-"day": 3,
+"peak": 4,
+"day": 4,
 "evening": 7.5,
 "weekend": 5
 },
@@ -330,7 +330,7 @@
 },
 "AX": {
 "peak": 10,
-"day": 15,
+"day": 12,
 "evening": 15,
 "weekend": 15
 },
@@ -391,7 +391,7 @@
 "weekend": 7.5
 },
 "A": {
-"peak": 2.5,
+"peak": 2,
 "day": 3,
 "evening": 4,
 "weekend": 4
@@ -434,7 +434,7 @@
 },
 "M8": {
 "peak": 6,
-"day": 6,
+"day": 7.5,
 "evening": 7.5,
 "weekend": 7.5
 },
@@ -445,7 +445,7 @@
 "weekend": 6
 },
 "T3": {
-"peak": 3,
+"peak": 2.5,
 "day": 4,
 "evening": 7.5,
 "weekend": 5
@@ -492,12 +492,6 @@
 "evening": 6,
 "weekend": 4
 },
-"T8": {
-"peak": 2,
-"day": 3,
-"evening": 10,
-"weekend": 6
-},
 "T14": {
 "peak": 4,
 "day": 4,
@@ -515,6 +509,12 @@
 "day": 5,
 "evening": 10,
 "weekend": 7.5
+},
+"T8": {
+"peak": 2,
+"day": 3,
+"evening": 7.5,
+"weekend": 6
 },
 "T7": {
 "peak": 3,

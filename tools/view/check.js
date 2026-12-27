@@ -1,0 +1,4 @@
+// script errors and width of the plan pages, on a desktop and a phone: node check.js FILE...
+const { chromium } = require('playwright');
+(async()=>{const b=await chromium.launch();for(const f of process.argv.slice(2))for(const w of [1200,390]){const p=await b.newPage({viewport:{width:w,height:900}});p.on('pageerror',e=>console.log('ERR',f,e.message));await p.route(/^https?:/,r=>r.abort());await p.goto('file://'+require('path').resolve(f));await p.waitForTimeout(1500);
+console.log(f.split('/').pop(),w,JSON.stringify(await p.evaluate(()=>({wider_than_screen:document.documentElement.scrollWidth-innerWidth,stations:Object.keys(N).length,baskentray_to_metro:[...ORDER.B1.flat(),...ORDER.B1K||[],...ORDER.B1P||[]].filter((x,i,a)=>x&&a.indexOf(x)===i&&transfers(x,'B1').some(l=>l==='A'||/^M\d/.test(l))).length}))));await p.close()}await b.close()})();

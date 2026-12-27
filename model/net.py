@@ -8,6 +8,8 @@ An upgrade is a small change to test: a dict (or, for a subprocess, a JSON file 
   remove    ["T5", "M5|umitkoy"]                             a line, or the section that starts at that station in data/phases.csv
   phase     {"T5": 2, "M5|umitkoy": 4}
   change    {"gar": 3}                                       minutes between trains at a station
+  links     [["gar", "maltepe", 7]]                          stations joined on foot, and the minutes between trains
+  unlink    ["maltepe"]                                      no walking link at these stations
   passing   ["demirb", ...]                                 M3 stations where the express can overtake
   every     {"M1": 2.5, "T8": {"peak": 3, "day": 5}}         minutes between trains (one number: at peak)
 """
@@ -18,6 +20,7 @@ NET = json.load(open(os.path.join(DATA, "network.json"), encoding="utf-8"))
 PHASES = [(r["line"], r["from"], r["to"], int(r["phase"])) for r in csv.DictReader(open(os.path.join(DATA, "phases.csv"), encoding="utf-8"))]      # includes the Polatlı branch
 TT = json.load(open(os.path.join(DATA, "timetable.json"), encoding="utf-8"))          # intervals for each year, line and period, chosen by choose.py
 QUICK = {r["station"]: float(r["minutes"]) for r in csv.DictReader(open(os.path.join(DATA, "changes.csv"), encoding="utf-8"))}      # minutes between trains at stations built for short changes; simulate.CHANGE elsewhere
+LATER = list(NET["walk_links"])                                  # stations joined on foot after 2025; an upgrade changes these and leaves today's network, and so the calibration, alone
 PASSING = {"siteler", "kuzeyankara", "pursakg", "saray3"}        # M3 stations with passing tracks: of the sets of four that serve every pair of intervals M3 and the express run from 2038 to 2053, the one with the shortest waits
 KM = lambda a, b: math.hypot((a["lon"] - b["lon"]) * 111.32 * math.cos(math.radians(39.93)), (a["lat"] - b["lat"]) * 111.0)
 
@@ -43,7 +46,7 @@ def apply(u, year=2053):
         for s, after in new:
             st = L[l]["stops"]; i = [x for x, _ in st].index(after); (a, ka), (b, kb) = st[i], st[i + 1]; x, y = KM(S[a], S[s]), KM(S[s], S[b])
             st.insert(i + 1, [s, round(ka + (kb - ka) * x / (x + y), 3)])
-    QUICK.update(u.get("change", {}))
+    QUICK.update(u.get("change", {})); LATER[:] = [w for w in LATER if not set(w[:2]) & set(u.get("unlink", []))] + u.get("links", [])
     if u.get("passing"): PASSING.clear(); PASSING.update(u["passing"])
     match = lambda k: [i for i, (l, a, b, p) in enumerate(PHASES) if l == k.split("|")[0] and ("|" not in k or a == k.split("|")[1])]
     for k in [*u.get("remove", []), *u.get("phase", {})]:
@@ -88,4 +91,4 @@ def open_in(year, phases=None, tt=True):
         p = pieces(phases, ph, l)
         if p: L[l] = [p, {k: x for k, x in v.items() if k != "stops"}, (TT.get(str(year), {}).get(l) or TT["2053"].get(l)) if tt and year > 2025 else None]
     ids = {s for v in L.values() for p in v[0] for s, _ in p}
-    return [L, {s: [NET["stations"][s]["lat"], NET["stations"][s]["lon"]] for s in sorted(ids)}, [w for w in NET["walk_links"] if w[0] in ids and w[1] in ids], [{s: QUICK[s] for s in sorted(ids & set(QUICK))}, sorted(PASSING)] if year > 2025 else []]
+    return [L, {s: [NET["stations"][s]["lat"], NET["stations"][s]["lon"]] for s in sorted(ids)}, [w for w in (LATER if year > 2025 else NET["walk_links"]) if w[0] in ids and w[1] in ids], [{s: QUICK[s] for s in sorted(ids & set(QUICK))}, sorted(PASSING)] if year > 2025 else []]

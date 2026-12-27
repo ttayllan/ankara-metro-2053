@@ -10,7 +10,12 @@ if not os.path.exists(SO) or os.path.getmtime(SO) < os.path.getmtime(SRC):
 lib = ctypes.CDLL(SO); NS = M.NS
 CHANGE, CAP_WAIT, WALK_LINK = 5.0, 7.5, 7.0
 PENALTY = float(os.environ.get("PENALTY", 10.))        # riders weigh a change as this many extra minutes, on top of the walk and the wait; journey times do not include it
-LA = np.array([M.IX[a] for a, b in M.NET["walk_links"]] + [M.IX[b] for a, b in M.NET["walk_links"]], np.int32); LB = np.array([M.IX[b] for a, b in M.NET["walk_links"]] + [M.IX[a] for a, b in M.NET["walk_links"]], np.int32); LT = np.full(len(LA), WALK_LINK, np.float32)
+def links(year):
+    """Stations joined on foot in a year: from, to, and the minutes between trains (WALK_LINK where none are given), both ways round."""
+    import net
+    w = [(M.IX[a], M.IX[b], m[0] if m else WALK_LINK) for a, b, *m in (net.LATER if year > 2025 else net.NET["walk_links"])]; w += [(b, a, m) for a, b, m in w]
+    return tuple(np.array([x[k] for x in w], t) for k, t in enumerate((np.int32, np.int32, np.float32)))
+LINKS = links(2053)
 
 # when trips start is in purposes.py; PEAK scales the rush-hour waves so that today's busiest hour comes out right
 PEAK = 1.0
@@ -19,9 +24,9 @@ def profile(day, t):
     w = PU.OPEN * (PU.WEEKDAY if day == "weekday" else 1 - PU.WEEKDAY); return [sum(v * PU.curve(x[i], t, PEAK) for v, x in zip(w, PU.WAVES[day])) / w.sum() for i in (0, 1)]
 
 def _p(a, t): return a.ctypes.data_as(ctypes.POINTER(t))
-def _run(c, t0, skimw=None, flows=None, change=None):
+def _run(c, t0, skimw=None, flows=None, change=None, walk=None):
     """flows: list of (start-time shares, trips by origin and destination). change: minutes to change trains at every station."""
-    change = np.full(NS, CHANGE, np.float32) if change is None else np.ascontiguousarray(change, np.float32)
+    change = np.full(NS, CHANGE, np.float32) if change is None else np.ascontiguousarray(change, np.float32); LA, LB, LT = walk or LINKS
     f, i, d = ctypes.c_float, ctypes.c_int, ctypes.c_double; a32 = lambda x: np.ascontiguousarray(x, np.float32); load = flows is not None; flows = flows or [(0 * t0, np.zeros((NS, NS)))]
     t0, skimw, pf = a32(t0), a32(0 * t0 if skimw is None else skimw), a32(np.array([x for x, _ in flows])); Q = np.ascontiguousarray(np.array([np.asarray(q) for _, q in flows]), float); T, R, W, N = (np.zeros((NS, NS)) for _ in range(4)); B, A, F = (np.zeros(max(c["npos"], 1), np.float32) for _ in range(3)); chg = np.zeros(NS); un = np.zeros(1); tot = np.zeros(6)
     lib.sim(i(len(c["dep"])), _p(c["dep"], f), _p(c["arr"], f), _p(c["fr"], i), _p(c["to"], i), _p(c["trip"], i), _p(c["pos"], i), i(c["ntrip"]), i(c["npos"]), i(NS), i(len(LA)), _p(LA, i), _p(LB, i), _p(LT, f), _p(change, f), f(PENALTY), f(CAP_WAIT),
@@ -36,17 +41,17 @@ class Service:
         s.year, s.ph, s.phases = year, M.YEARS.index(year) if ph is None else ph, phases; s.op = M.opened(phases, s.ph)
         s.trains = {d: TB.trains(phases, year, s.ph, d, slow) for d in days}; s.con = {d: TB.connections(v, M.IX) for d, v in s.trains.items()}
         import net
-        s.change = np.full(NS, CHANGE, np.float32)
+        s.change = np.full(NS, CHANGE, np.float32); s.walk = links(year)
         if year > 2025:                                                                       # stations built for short changes
             for x, v in net.QUICK.items(): s.change[M.IX[x]] = v
         T, R, W, N = 0., 0., 0., 0.; t0 = np.arange(360, 1412, dt)
         for d in days:
-            fo, fr = profile(d, t0 + dt / 2); w = (fo + fr) / 2 * SHARE[d]; q = _run(s.con[d], t0, w, change=s.change); T, R, W, N = T + q["T"], R + q["R"], W + q["W"], N + q["N"]
+            fo, fr = profile(d, t0 + dt / 2); w = (fo + fr) / 2 * SHARE[d]; q = _run(s.con[d], t0, w, change=s.change, walk=s.walk); T, R, W, N = T + q["T"], R + q["R"], W + q["W"], N + q["N"]
         ok = W > .5 * sum(SHARE[d] for d in days) * .5; s.T = np.where(ok, T / np.maximum(W, 1e-9), np.inf); s.R, s.N = (np.where(ok, v / np.maximum(W, 1e-9), 0) for v in (R, N))
     def signature(s):
-        """What the year's trains are, whatever code made them."""
+        """What the year's trains and walking links are, whatever code made them."""
         import net
-        return net.digest([M.SID[i] for i in np.where(s.op)[0]], M.XY[s.op].tobytes(), *(s.con[d][k].tobytes() for d in s.con for k in ("dep", "arr", "trip", "pos")), *([M.SID[i] for i in s.con[d]["fr"]] for d in s.con))
+        return net.digest([M.SID[i] for i in np.where(s.op)[0]], M.XY[s.op].tobytes(), *(s.con[d][k].tobytes() for d in s.con for k in ("dep", "arr", "trip", "pos")), sorted([M.SID[x], M.SID[y], float(m)] for x, y, m in zip(*s.walk) if s.op[x] and s.op[y]), *([M.SID[i] for i in s.con[d]["fr"]] for d in s.con))
     def load(s, Q, day="weekday", dt=2.):
         """Put a day's trips on the trains. Q: trips from home to destination on an average day. Airport trips follow the flights and zone workers their shifts;
         those that start between midnight and 06:00 are left to night.py."""
@@ -62,4 +67,4 @@ class Service:
                 Q = Q - q; k = (PU.WEEKDAY[p] if day == "weekday" else 1 - PU.WEEKDAY[p]) / SHARE[day]; a, b = (PU.curve(x, t0 + dt / 2, PEAK) for x in PU.WAVES[day][p])
                 if k > 0: fl += [(a, q * k / 2), (b, q.T * k / 2)]
             Q = np.where(np.abs(Q) < 1e-9, 0, Q)
-        return _run(s.con[day], t0, flows=[(fo, Q / 2), (fr, Q.T / 2)] + fl, change=s.change)
+        return _run(s.con[day], t0, flows=[(fo, Q / 2), (fr, Q.T / 2)] + fl, change=s.change, walk=s.walk)
