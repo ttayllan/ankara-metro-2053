@@ -1,0 +1,527 @@
+line,station,name,boardings_a_day_2053
+A,odtum,ODTÜ Merkez,10428
+A,iscibl,İşçi Blokları,4762
+A,cansera,Çukurambar,5147
+A,sogutozu,Söğütözü,24354
+A,asti,AŞTİ,17811
+A,emek,Emek,7632
+A,bahcelievler,Bahçelievler,11100
+A,besevler,Beşevler,23093
+A,anadolu,Anadolu/Anıtkabir,6976
+A,maltepe,Maltepe,36418
+A,demirtepe,Demirtepe,9487
+A,kizilay,Kızılay,71621
+A,kolej,Kolej,12972
+A,kurtulusa,Kurtuluş,21020
+A,dikimevi,Dikimevi,15815
+A,abidinpasa,Abidinpaşa,14493
+A,asikveysel,Aşık Veysel,13950
+A,tuzlucayir,Tuzluçayır,30152
+A,gzd,General Zeki Doğan,18042
+A,fahri,Fahri Korutürk,22505
+A,cengizhan,Cengizhan,17681
+A,aksemsettin,Akşemsettin,16181
+A,natoyolu,Natoyolu,18353
+A,uregilmb,Üreğil Millet Bahçesi,3567
+A,sahap,Şahap Gürler,5713
+A,kayas,Kayaş,5039
+M1,dodurga1,Dodurga,5000
+M1,yassit1,Yaşamkent Siteler,6075
+M1,yasm,Yaşamkent Merkez,9396
+M1,yasg,Yaşamkent Giriş,7180
+M1,konutkent,Konutkent,32952
+M1,koru,Koru,10993
+M1,cayyolu,Çayyolu,3709
+M1,umitkoy,Ümitköy,23919
+M1,beytepe,Beytepe,1910
+M1,tarim,Tarım Bakanlığı-Danıştay,6734
+M1,bilkent,Bilkent,6859
+M1,odtu,ODTÜ,5568
+M1,mta,MTA,4288
+M1,sogutozu,Söğütözü,28111
+M1,millikut,Millî Kütüphane,19337
+M1,necatibey,Necatibey,5663
+M1,kizilay,Kızılay,96039
+M1,sihhiye,Sıhhiye / Yenişehir,25716
+M1,ulus,Ulus,17257
+M1,akm,Atatürk Kültür Merkezi,17684
+M1,akkopru,Akköprü,52570
+M1,ivedik,İvedik,5500
+M1,yenimahalle,Yenimahalle,20267
+M1,demetevler,Demetevler,18669
+M1,hastane1,Hastane,21610
+M1,macunkoy,Macunköy,18099
+M1,ostim,Ostim,21024
+M1,batikent,Batıkent,45630
+M1,batimerkez,Batı Merkez,11556
+M1,mesa,Mesa,6800
+M1,botanik,Botanik,10787
+M1,istanbulyolu,İstanbul Yolu,5817
+M1,eryaman12,Eryaman 1-2,25794
+M1,eryaman5,Eryaman 5,8461
+M1,devletmh,Devlet Mahallesi,17849
+M1,harikalar,Harikalar Diyarı,5134
+M1,fatih,Fatih,7255
+M1,gop,GOP,6544
+M1,torekent,OSB-Törekent,12614
+M1,kazanyolu,Kazan Yolu,1904
+M1,yk1,Yenikent-1,36685
+M2,forum,Forum,7951
+M2,ovacik,Ovacık,7029
+M2,ufuktepe,Ufuktepe,18870
+M2,sanatoryum,Sanatoryum,13475
+M2,sehitler,Şehitler,19964
+M2,dutluk,Dutluk,9759
+M2,kuyubasi,Kuyubaşı,36841
+M2,mecidiye,Mecidiye,6811
+M2,belediye,Belediye,24082
+M2,meteoroloji,Meteoroloji,4742
+M2,diskapi,Dışkapı,15269
+M2,aski,ASKİ,8807
+M2,akm,Atatürk Kültür Merkezi,15676
+M2,gar,Gar,62612
+M2,adliye,Adliye,3521
+M2,kizilay,Kızılay,76358
+M2,esat,Esat,21524
+M2,kugulu,Kuğulu Park,27300
+M2,dikmenvadisi,Dikmen Vadisi,30254
+M2,cetinemec,Çetin Emeç,5366
+M2,ovecler,Öveçler,12254
+M2,dikmen,Dikmen,18987
+M2,malazgirt,Malazgirt,21844
+M2,keklik,Keklik Pınarı,9600
+M2,akpinar,Akpınar,4727
+M2,ataturksitesi,Atatürk Sitesi,19240
+M2,oran,Oran Şehri,4630
+M2,trt,TRT,3394
+M2,ilkbahar,İlkbahar,7566
+M2,sancak,Sancak,6058
+M2,birlikM,Birlik,6282
+M2,kirkkonaklar,Kırkkonaklar,5562
+M3,gar,Gar,43270
+M3,hastane7,Hastaneler,10166
+M3,demirb,Demirlibahçe,26739
+M3,siteler,Siteler,48126
+M3,gunesevler9,Güneşevler–Solfasol,15582
+M3,kuyubasi,Kuyubaşı,35351
+M3,kuzeyankara,Kuzey Ankara,16910
+M3,pursakg,Pursaklar Güney,20025
+M3,pursakk,Pursaklar Kuzey,23740
+M3,saraykoy,Sarayköy,9326
+M3,saray3,Saray,3140
+M3,fuar,Fuar,23716
+M3,esenboga,Esenboğa Havalimanı,11840
+M3,ybu,Yıldırım Beyazıt Üniversitesi,23130
+AX,gar,Gar,14846
+AX,kuyubasi,Kuyubaşı,6260
+AX,esenboga,Esenboğa Havalimanı,16502
+M4,konutkent,Konutkent,26055
+M4,baskentu,Başkent Üniversitesi,6881
+M4,baglica,Bağlıca,30160
+M4,ahimesut,Ahimesut,2762
+M4,alsancak,Alsancak,3756
+M4,ahielvan,Elvan,17201
+M4,eryaman,Eryaman YHT,22118
+M4,sapka,Şapka Devrimi,8910
+M4,devletmh,Devlet Mahallesi,12606
+M4,guzelkent,Güzelkent,5535
+M4,seyhsamil,Şeyh Şamil,6216
+M4,atamh,Ata Mahallesi,2847
+M4,saraysb1,Saray OSB-1,1017
+M4,saraysb,Saray OSB-2,1433
+M4,tusas,TUSAŞ,3865
+M5,seyhsamil,Şeyh Şamil,8097
+M5,goksu5,Göksu,10997
+M5,cumhur5,Cumhuriyet Mahallesi,5970
+M5,cakir5,Çakırlar,8031
+M5,turgutozal,Turgut Özal,10585
+M5,c1940,1940. Cadde,6732
+M5,batikent,Batıkent,29317
+M5,inonu,İnönü,4598
+M5,sasmaz,Şaşmaz,2435
+M5,havaduragi,Havadurağı,23067
+M5,msblojman,MSB Lojmanları,876
+M5,mitmsb,MİT–MSB Yerleşkesi,268
+M5,umitkoy,Ümitköy,13402
+M5,beysukent,Mutlukent,2988
+M5,mutlukent,Beysukent,2788
+M5,hacettepe,Hacettepe Üniversitesi,14954
+M5,bilkentu,Bilkent Üniversitesi,6000
+M5,bilkentc,Bilkent Center,1728
+M5,bsh,Bilkent Şehir Hastanesi,10598
+M5,odtutk,ODTÜ Teknokent,2118
+M5,odtum,ODTÜ Merkez,8494
+M5,yuzuncuyil,Yüzüncüyıl,2807
+M5,ehlibeyt,Ehlibeyt,17133
+M5,sokullu,Sokullu,3380
+M5,dikmenvadisi,Dikmen Vadisi,15602
+M5,cinnah,Çankaya,10176
+M5,gopc,Gaziosmanpaşa,8810
+M5,byesat,Büyükesat,5810
+M5,asikpasa,Aşıkpaşa,6834
+M5,akdere,Akdere,5054
+M5,peyami5,Peyami Safa,5555
+M5,tuzlucayir,Tuzluçayır,10523
+M5,mamak,Mamak,11222
+M6,gar,Gar,37471
+M6,abb,Ankara Büyükşehir Belediyesi,4071
+M6,akkopru,Akköprü,35815
+M6,etlik,Etlik Şehir Hastanesi,19738
+M6,antares,Antares,15842
+M6,etlikm,Etlik,29521
+M6,ayvali,Ayvalı,12896
+M6,yayla,Yayla,17756
+M6,ovacik7,Ovacık,4902
+M6,forum6,Ankara Forum,2847
+M6,forum,Forum,9594
+M6,kanuni7,Kanuni,9475
+M6,kafkas7,Kafkas,6812
+M6,karakaya7,Karakaya,15355
+M6,baglum,Bağlum,10280
+M7,sincan,Sincan,24782
+M7,plevne,Plevne,9744
+M7,sapka,Şapka Devrimi,10221
+M7,optimum,Optimum,13797
+M7,sekerfab,Şeker Fabrikası,3313
+M7,hipodrom75,75. Yıl Hipodromu,1608
+M7,ybati,Yeni Batı,3886
+M7,ergazi,Ergazi,7405
+M7,batikent,Batıkent,23539
+M7,ostimosb,Ostim OSB,4916
+M7,iveosb,İvedik OSB,15456
+M7,karsiyaka,Yahyalar,3397
+M7,kaletepe,Kaletepe,5770
+M7,sentepe,Şentepe,15697
+M7,pamuklar,Pamuklar,5737
+M7,etlikm,Etlik,20221
+M7,incirli,İncirli,16681
+M7,ciceklim,Çiçekli,6090
+M7,belediye,Belediye,13612
+M7,aydinlikevler,Aydınlıkevler,6192
+M7,siteler,Siteler,28719
+M7,onder,Önder,1100
+M7,huseyingazi,Hüseyingazi,5501
+M7,mamak,Mamak,17269
+M7,misket,Misket,4356
+M7,sahintepe,Şahintepe,12554
+M7,sirintepe,Şirintepe,6166
+M7,duralialic,Durali Alıç,9347
+M7,natoyolu,Natoyolu,15615
+M7,yesilbayir,Yeşilbayır,7253
+M7,yesilbayird,Küçük Kayaş,7859
+M7,yenibayindir,Yeni Bayındır,10558
+R,batikent,Batıkent,20511
+R,ostimosb,Ostim OSB,5538
+R,iveosb,İvedik OSB,12412
+R,karsiyaka,Yahyalar,4062
+R,kaletepe,Kaletepe,7006
+R,sentepe,Şentepe,18716
+R,pamuklar,Pamuklar,6823
+R,etlikm,Etlik,15986
+R,incirli,İncirli,13737
+R,ciceklim,Çiçekli,7005
+R,belediye,Belediye,12518
+R,aydinlikevler,Aydınlıkevler,7411
+R,siteler,Siteler,44345
+R,onder,Önder,1413
+R,huseyingazi,Hüseyingazi,7788
+R,mamak,Mamak,13081
+R,tuzlucayir,Tuzluçayır,19221
+R,peyami5,Peyami Safa,8345
+R,akdere,Akdere,7169
+R,asikpasa,Aşıkpaşa,11756
+R,byesat,Büyükesat,7071
+R,gopc,Gaziosmanpaşa,9752
+R,cinnah,Çankaya,10458
+R,dikmenvadisi,Dikmen Vadisi,13924
+R,sokullu,Sokullu,3109
+R,ehlibeyt,Ehlibeyt,16777
+R,yuzuncuyil,Yüzüncüyıl,2655
+R,odtum,ODTÜ Merkez,6909
+R,odtutk,ODTÜ Teknokent,1924
+R,bsh,Bilkent Şehir Hastanesi,9095
+R,bilkentc,Bilkent Center,1612
+R,bilkentu,Bilkent Üniversitesi,5223
+R,hacettepe,Hacettepe Üniversitesi,23472
+R,mutlukent,Beysukent,2728
+R,beysukent,Mutlukent,2778
+R,umitkoy,Ümitköy,14401
+R,mitmsb,MİT–MSB Yerleşkesi,322
+R,msblojman,MSB Lojmanları,1065
+R,havaduragi,Havadurağı,28698
+R,sasmaz,Şaşmaz,2955
+R,inonu,İnönü,5777
+M8,iveosb,İvedik OSB,15046
+M8,serhat,Serhat,7689
+M8,macunkoy,Macunköy,15482
+M8,gimat,GİMAT,3380
+M8,marsandiz,Marşandiz,20881
+M8,aoc,Atatürk Orman Çiftliği,909
+M8,bestepe,Beştepe,4121
+M8,sogutozu,Söğütözü,33547
+M8,balgat,Kızılırmak,6723
+M8,ehlibeyt,Ehlibeyt,32918
+M8,taurus,Taurus,5731
+M8,cigdem,Çiğdem,5827
+M8,gokkusagi,Gökkuşağı,5816
+M8,ataturksitesi,Atatürk Sitesi,20442
+M8,aymy,Anayasa Mahkemesi–Yargıtay,1556
+M8,tedk,TED Koleji,3619
+M8,golbasik,Gölbaşı Kuzey,56316
+M9,iveosb,İvedik OSB,21353
+M9,ivedikkoy,İvedikköy,2473
+M9,avcilar9,Avcılar,2197
+M9,kubilay9,Şentepe Doğu,15321
+M9,yayla,Yayla,14519
+M9,esertepe9,Keçiören Batı,5258
+M9,atapark9,Atapark,11682
+M9,kuscagiz9,Kuşcağız,7748
+M9,sehitler,Şehitler,15815
+M9,adnanm9,Adnan Menderes,16712
+M9,kuzeyankara,Kuzey Ankara,15207
+M9,yesiltepe9,Yeşiltepe,4428
+M9,yesiloz9,Yeşilöz,3053
+M9,yildiztepe9,Yıldıztepe,8538
+M9,dogantepe9,Doğantepe,3162
+M9,orhank9,Orhan Kemal,5403
+M9,feridun9,Feridun Çelik,7192
+M9,besik9,Beşikkaya Güney,11045
+M9,karapurcek9,Karapürçek,11322
+M10,ehlibeyt,Ehlibeyt,27695
+M10,oguzlar6,Oğuzlar,4268
+M10,nasuhakar,Nasuh Akar,7125
+M10,millikut,Millî Kütüphane,16438
+M10,anitkabir,Anıt,7334
+M10,bahceli6,Yukarı Bahçelievler,12289
+M10,besevler,Beşevler,26496
+M10,gaziu,Gazi Üniversitesi,30700
+M10,hipodrom,Hipodrom,31923
+M10,akkopru,Akköprü,40865
+M10,iskitler,İskitler,19274
+M10,gulhane,Gülhane,9143
+M10,etlikmeydani,Etlik Meydanı,9050
+M10,tevfiksaglam,Tevfik Sağlam,9151
+M10,incirli,İncirli,28360
+M10,kolayli,Esertepe,17057
+M10,mayis6,19 Mayıs,10473
+M10,tepe6,Tepebaşı,11001
+M10,yakacik,Yakacık,9980
+M10,kuyubasi,Kuyubaşı,33758
+M10,adnanm9,Adnan Menderes,21794
+M10,kosk6,Köşk,9757
+M10,bademlik6,Bademlik,10158
+B1,kazan,Kazan Soda Fabrikası,523
+B1,akcaoren,Akçaören,159
+B1,yk2,Yenikent-2,18039
+B1,yk1,Yenikent-1,35292
+B1,sosb,Sincan OSB,6682
+B1,sincan,Sincan,47931
+B1,lale,Lale,22448
+B1,elvankent,Elvankent,13432
+B1,eryaman,Eryaman YHT,54036
+B1,ozgunes,Özgüneş,20439
+B1,etimesgut,Etimesgut,25719
+B1,havaduragi,Havadurağı,43653
+B1,yildirim,Yıldırım,1002
+B1,behicbey,Behiçbey,1354
+B1,marsandiz,Marşandiz,21467
+B1,gazi,Gazi,2441
+B1,gazimh,Gazi Mahallesi,6739
+B1,hipodrom,Hipodrom,35911
+B1,gar,Gar,64970
+B1,sihhiye,Sıhhiye / Yenişehir,31865
+B1,kurtulusb,Kurtuluş,25696
+B1,cebeci,Cebeci,19751
+B1,demirb,Demirlibahçe,24216
+B1,saimekadin,Saimekadın,12512
+B1,mamak,Mamak,24565
+B1,bagderesi,Bağderesi,3240
+B1,uregil,Üreğil,3105
+B1,kostence,Köstence,6308
+B1,kayas,Kayaş,8467
+B1,mavigol,Mavi Göl,634
+B1,gokceyurt,Gökçeyurt,720
+B1,lalahan,Lalahan,1584
+B1,hasanoglan,Hasanoğlan,2699
+B1,roketsan,Roketsan,1719
+B1,elmadag,Elmadağ,4401
+B1,cezaevi,Sincan Cezaevi,4985
+B1,akinci,Akıncı,366
+B1,tusas,TUSAŞ,3850
+B1,bitik,Bitik,60
+B1,yildirimb,Yıldırımbeyazıt,1436
+B1,satikadin,Satıkadın,5390
+B1,kahramankazan,Kahramankazan,10140
+B1,sazpinari,Sazpınarı,250
+B1,turkobasi,Türkobası,4045
+B1,malikoy,Malıköy,4042
+B1,temelli,Temelli,1205
+B1,poyraz,Poyraz,0
+B1,yenidogan,Yenidoğan,0
+B1,polatli,Polatlı,5617
+T1,ybu,Yıldırım Beyazıt Üniversitesi,19688
+T1,esenbogamerkez,Esenboğa Merkez,617
+T1,guldarpi,Güldarpı,661
+T1,sunlu,Sünlü,1025
+T1,cubuksanayi,Çubuk Sanayi,5417
+T1,cubukcum,Cumhuriyet,8305
+T1,cubukmerkez,Çubuk Merkez,12059
+T2,etlikm,Etlik,9535
+T2,kasalar,Kasalar,6547
+T2,asagieglence,Aşağı Eğlence,4013
+T2,gulhane,Gülhane,5910
+T2,ziraat,Ziraat Fakültesi,2279
+T2,diskapi,Dışkapı,7210
+T2,cankiri2,Çankırı Caddesi,4229
+T2,ulusM,Ulus,11334
+T2,denizciler,Denizciler,3692
+T2,hamamonu,Hamamönü,6248
+T2,ulucanlar,Ulucanlar,6171
+T2,demirb,Demirlibahçe,11946
+T2,gulveren,Gülveren,4808
+T2,dirilis,Diriliş,6036
+T2,mebs,MEBS Komutanlığı,2817
+T2,huseyingazi,Hüseyingazi,5036
+T2,harman,Harman,3247
+T2,mamak,Mamak,5116
+T3,siteler,Siteler,71341
+T3,ulubey,Ulubey,2094
+T3,battalgazi9,Battalgazi,3803
+T3,ekin9,Ekin,10244
+T3,basak9,Başak,16235
+T3,karapurcek9,Karapürçek,17585
+T3,muradiye9,Muradiye,12548
+T3,altinkoy9,Altınköy,8740
+T3,besikkaya9,Beşikkaya,6644
+T3,baspinar9,Başpınar,7210
+T3,yildizcad3,Yıldız Caddesi,4712
+T3,ogretmen3,Öğretmenler Parkı,4158
+T3,solfasol,Hacı Bayram Veli,1939
+T3,yildiztepe9,Yıldıztepe,8356
+T3,gunesevler9,Güneşevler–Solfasol,9466
+T3,seyfid,Seyfi Demirsoy,5212
+T4,havaduragi,Havadurağı,31339
+T4,turkkizilayi,Türkkızılayı,1777
+T4,etimesgut,Etimesgut,24448
+T4,agustos4,30 Ağustos,11616
+T4,hikmetozer4,Şehit Hikmet Özer,10180
+T4,mehmetakif4,Mehmet Akif Ersoy,17435
+T4,ahielvan,Elvan,17553
+T4,elvankentL,Elvankent,9827
+T4,ayyildizL,Ayyıldız,15112
+T4,oguzlarL,Oğuzlar,11923
+T4,osmanliL,Osmanlı,15019
+T4,andicenL,Andiçen,14557
+T4,pinarbasiL,Pınarbaşı,13786
+T4,malazgirtL,Malazgirt,17977
+T4,ataturkL,Atatürk,16461
+T4,sincan,Sincan,35164
+T4,ahievranL,Ahi Evran,7755
+T4,sdhL,Sincan Devlet Hastanesi,4680
+T4,torekent,OSB-Törekent,9543
+T5,yk1,Yenikent-1,53448
+T5,ahmetcicek,Ahmet Çiçek Lisesi,9270
+T5,iksan,İksan Lisesi,8960
+T5,ekim29,29 Ekim,9384
+T5,menderesy,Menderes,10156
+T5,yk2,Yenikent-2,8328
+T5,sanayisitesi,Sanayi Sitesi,1935
+T5,fevzicakmak,Fevzi Çakmak,4486
+T5,vuralbaylan,Vural Baylan,3574
+T5,bucuk,Bucuk,11473
+T5,yasemin,Yasemin Parkı,11487
+T5,mustafakemaly,Mustafa Kemal,9350
+T5,inonuy,İnönü,4534
+T6,umitkoy,Ümitköy,17743
+T6,galleria2,Galleria,3033
+T6,cayyolumh2,Çayyolu Mahallesi,2038
+T6,bangabandhu2,Bangabandhu,2922
+T6,kislali1,Ahmet Taner Kışlalı,3483
+T6,dorapark1,Dora Park,3333
+T6,alacaatli2,Alacaatlı,3394
+T6,alacaatli1,Alacaatlı Kümeevler,3724
+T6,dodurga1,Dodurga,1272
+T7,susuz11,Susuz,5178
+T7,susuzg11,Susuz Güney,4314
+T7,goksu5,Göksu,7299
+T7,goksup11,Göksu Parkı,7497
+T7,eryaman12,Eryaman 1-2,18917
+T7,osmanavci11,Şehit Osman Avcı,5051
+T7,altay11,Altay,5041
+T7,optimum,Optimum,12989
+T7,eryaman,Eryaman YHT,34677
+T7,ahielvanc,Ahi Elvan Caddesi,13614
+T7,ayyildizL,Ayyıldız,15607
+T7,orucgazi,Oruç Gazi,6470
+T7,saraycikt,Saraycık TOKİ,13753
+T7,saraycik,Saraycık,7148
+T7,pinarbasi11,Pınarbaşı,8252
+T7,yenipecenek,Yenipeçenek,3496
+T8,baglica,Bağlıca,20561
+T8,yenibaglica,Yeni Bağlıca,5658
+T8,yapoyak,Yapracık OYAK,5765
+T8,yapracik,Yapracık Köyü,1285
+T8,atayurt,Atayurt,5247
+T8,yukyurtcu,Yukarıyurtçu,1801
+T8,cankayau,Çankaya Üniversitesi,1909
+T8,turkuaz,Turkuaz,3466
+T9,mogan,Mogan,2304
+T9,karsiyakag,Karşıyaka Mahallesi,3122
+T9,golbasik,Gölbaşı Kuzey,41418
+T9,golbasim,Gölbaşı Merkez,12358
+T9,bahcelg,Bahçelievler,16087
+T9,orencikg,Örencik,6693
+T9,universiteler,Üniversiteler,3008
+T9,karaoglan,Karaoğlan,5345
+T9,aselsan,ASELSAN,1453
+T9,ogulbey,Oğulbey,6011
+T9,beynam,Beynam,3629
+T10,fuar,Fuar,21917
+T10,altinova9,Altınova,1965
+T10,akyurtsan4,Akyurt Sanayi,1983
+T10,bugduz4,Büğdüz,1363
+T10,akyurt4,Akyurt,12652
+T10,yesiltepe4,Yeşiltepe,10893
+T11,hacettepe,Hacettepe Üniversitesi,21956
+T11,beytepe12,Beytepe Köyü,3085
+T11,orhangazi12,Orhangazi,2949
+T11,yavuz12,Yavuz Sultan Selim,2725
+T11,ahlat12,Ahlatlıbel,3239
+T11,kizilcasar12,Kızılcaşar,2832
+T11,atilim12,Atılım Üniversitesi,4643
+T11,baglar12,Bağlar,3263
+T11,incek12,İncek,3876
+T12,asikpasa,Aşıkpaşa,7598
+T12,turkozu13,Türközü,3634
+T12,mutlu13,Mutlu,7812
+T12,fahri,Fahri Korutürk,9938
+T12,sahintepe,Şahintepe,7517
+T13,pursakg,Pursaklar Güney,9746
+T13,yunusemre14,Yunus Emre,5623
+T13,kafile14,Gazel,4583
+T13,cagatay14,Çağatay,4533
+T13,mimarsinan14,Mimar Sinan,4755
+T13,beylerbeyi14,Beylerbeyi,4229
+T13,pursakk,Pursaklar Kuzey,10021
+F1,kugulu,Kuğulu Park,8428
+F1,atakule,Atakule,4474
+F1,yildizF,Yıldız,3983
+F1,sancak,Sancak,2537
+TF1,yenimahalle,Yenimahalle,12484
+TF1,yemreG,Yunus Emre,4427
+TF1,antenler,Antenler,5349
+TF1,sentepeGM,Şentepe Metro,10989
+TF1,sentepeG,Şentepe Teleferik,9691
+TF1,kubilayG,Şehit Kubilay,6681
+TF1,cobanogluG,Murat Çobanoğlu,3223
+TF1,yukseltepe9,Yükseltepe,1298
+TF4,ayvali,Ayvalı,6693
+TF4,yaylatepe,Yayla Tepesi,6096
+TF4,yukesertepe,Yukarı Esertepe,6351
+TF4,kolayli,Esertepe,6306
+TF2,huseyingazi,Hüseyingazi,5302
+TF2,altiagac,Altıağaç,3274
+TF2,karaagac,Karaağaç,2117
+TF3,malazgirt,Malazgirt,6495
+TF3,murseluluc,Mürsel Uluç,3698
+TF3,dikmentepe,Dikmen Tepe,3157

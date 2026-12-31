@@ -5,7 +5,7 @@ from stages import stage, key, CORE, LAND
 import net
 if len(sys.argv) > 1:
     import run, simulate as S, plan
-    m = run.saved(); sv = S.Service(M.PHASES, 2053); s, Q, _ = m.trips(2053, sv); json.dump(dict(trips=float(Q.sum()), lines={k: float(v) for k, v in plan.by_line(sv, sv.load(Q)).items()}), open(sys.argv[1], "w"))
+    import pickle; m = run.saved(); sv = S.Service(M.PHASES, 2053); s, Q, _ = m.trips(2053, sv, start=run.take("state53.pkl"), passes=3); json.dump(dict(trips=float(Q.sum()), lines={k: float(v) for k, v in plan.by_line(sv, sv.load(Q)).items()}), open(sys.argv[1], "w"))
 else:
     o = {}
     for k in ("growth", "growth_low"):

@@ -1,4372 +1,4421 @@
 {
-"stations": {
-"abb": {
-"name": "Ankara Büyükşehir Belediyesi",
-"lat": 39.94025,
-"lon": 32.83843
-},
-"abidinpasa": {
-"name": "Abidinpaşa",
-"lat": 39.93049,
-"lon": 32.88659
-},
-"adliye": {
-"name": "Adliye",
-"lat": 39.93063,
-"lon": 32.8505
-},
-"adnanm9": {
-"name": "Adnan Menderes",
-"lat": 40.00071,
-"lon": 32.87907
-},
-"ahielvan": {
-"name": "Elvan",
-"lat": 39.94507,
-"lon": 32.63724
-},
-"ahievranL": {
-"name": "Ahi Evran",
-"lat": 39.96951,
-"lon": 32.5757
-},
-"ahimesut": {
-"name": "Ahimesut",
-"lat": 39.93293,
-"lon": 32.63659
-},
-"akcaoren": {
-"name": "Akçaören",
-"lat": 40.05228,
-"lon": 32.5004
-},
-"akdenizcd": {
-"name": "Akdeniz Caddesi",
-"lat": 39.91849,
-"lon": 32.83095
-},
-"akdere": {
-"name": "Akdere",
-"lat": 39.91838,
-"lon": 32.88764
-},
-"akinci": {
-"name": "Akıncı",
-"lat": 40.04378,
-"lon": 32.57084
-},
-"akkopru": {
-"name": "Akköprü",
-"lat": 39.95161,
-"lon": 32.83424
-},
-"akm": {
-"name": "Atatürk Kültür Merkezi",
-"lat": 39.94333,
-"lon": 32.84501
-},
-"akpinar": {
-"name": "Akpınar",
-"lat": 39.86272,
-"lon": 32.81245
-},
-"aksemsettin": {
-"name": "Akşemsettin",
-"lat": 39.89612,
-"lon": 32.92393
-},
-"akyurt4": {
-"name": "Akyurt",
-"lat": 40.12804,
-"lon": 33.0803
-},
-"akyurtsan4": {
-"name": "Akyurt Sanayi",
-"lat": 40.08331,
-"lon": 33.02015
-},
-"alacaatli1": {
-"name": "Alacaatlı Kümeevler",
-"lat": 39.84652,
-"lon": 32.67413
-},
-"alacaatli2": {
-"name": "Alacaatlı",
-"lat": 39.86042,
-"lon": 32.67938
-},
-"alsancak": {
-"name": "Alsancak",
-"lat": 39.92331,
-"lon": 32.65042
-},
-"altinkoy9": {
-"name": "Altınköy",
-"lat": 39.97375,
-"lon": 32.95412
-},
-"anadolu": {
-"name": "Anadolu/Anıtkabir",
-"lat": 39.93474,
-"lon": 32.83726
-},
-"andicenL": {
-"name": "Andiçen",
-"lat": 39.94992,
-"lon": 32.57994
-},
-"anitmeydani": {
-"name": "Anıt Meydanı",
-"lat": 39.92197,
-"lon": 32.83511
-},
-"antares": {
-"name": "Antares",
-"lat": 39.97212,
-"lon": 32.82745
-},
-"antenler": {
-"name": "Antenler",
-"lat": 39.9742,
-"lon": 32.8049
-},
-"aoc": {
-"name": "Atatürk Orman Çiftliği",
-"lat": 39.93641,
-"lon": 32.79076
-},
-"asagieglence": {
-"name": "Aşağı Eğlence",
-"lat": 39.96738,
-"lon": 32.83864
-},
-"aselsan": {
-"name": "ASELSAN",
-"lat": 39.71785,
-"lon": 32.81448
-},
-"asikpasa": {
-"name": "Aşıkpaşa",
-"lat": 39.90931,
-"lon": 32.88335
-},
-"asikveysel": {
-"name": "Aşık Veysel",
-"lat": 39.92737,
-"lon": 32.89321
-},
-"aski": {
-"name": "ASKİ",
-"lat": 39.94662,
-"lon": 32.84922
-},
-"asti": {
-"name": "AŞTİ",
-"lat": 39.91875,
-"lon": 32.81422
-},
-"atakule": {
-"name": "Atakule",
-"lat": 39.8859,
-"lon": 32.8557
-},
-"atamh": {
-"name": "Ata Mahallesi",
-"lat": 40.01154,
-"lon": 32.61368
-},
-"atapark9": {
-"name": "Atapark",
-"lat": 40.01054,
-"lon": 32.84696
-},
-"ataturkL": {
-"name": "Atatürk",
-"lat": 39.95875,
-"lon": 32.57299
-},
-"ataturksitesi": {
-"name": "Atatürk Sitesi",
-"lat": 39.84928,
-"lon": 32.81846
-},
-"atayurt": {
-"name": "Atayurt",
-"lat": 39.84323,
-"lon": 32.54776
-},
-"aydinlikevler": {
-"name": "Aydınlıkevler",
-"lat": 39.96231,
-"lon": 32.87777
-},
-"aymy": {
-"name": "Anayasa Mahkemesi–Yargıtay",
-"lat": 39.84432,
-"lon": 32.79035
-},
-"ayvali": {
-"name": "Ayvalı",
-"lat": 39.98612,
-"lon": 32.82077
-},
-"ayyildizL": {
-"name": "Ayyıldız",
-"lat": 39.94282,
-"lon": 32.61864
-},
-"bagderesi": {
-"name": "Bağderesi",
-"lat": 39.92594,
-"lon": 32.92329
-},
-"baglica": {
-"name": "Bağlıca",
-"lat": 39.89807,
-"lon": 32.64646
-},
-"bahcelievler": {
-"name": "Bahçelievler",
-"lat": 39.9311,
-"lon": 32.81999
-},
-"balgat": {
-"name": "Kızılırmak",
-"lat": 39.90445,
-"lon": 32.80928
-},
-"bangabandhu2": {
-"name": "Bangabandhu",
-"lat": 39.88384,
-"lon": 32.69043
-},
-"basak9": {
-"name": "Başak",
-"lat": 39.96456,
-"lon": 32.95606
-},
-"baskentu": {
-"name": "Başkent Üniversitesi",
-"lat": 39.89328,
-"lon": 32.65382
-},
-"baspinar9": {
-"name": "Başpınar",
-"lat": 39.97308,
-"lon": 32.92728
-},
-"batikent": {
-"name": "Batıkent",
-"lat": 39.9683,
-"lon": 32.7269
-},
-"batimerkez": {
-"name": "Batı Merkez",
-"lat": 39.96772,
-"lon": 32.71532
-},
-"battalgazi9": {
-"name": "Battalgazi",
-"lat": 39.96143,
-"lon": 32.92493
-},
-"behicbey": {
-"name": "Behiçbey",
-"lat": 39.9314,
-"lon": 32.74974
-},
-"belediye": {
-"name": "Belediye",
-"lat": 39.97785,
-"lon": 32.86809
-},
-"bentderesi": {
-"name": "Bentderesi",
-"lat": 39.94233,
-"lon": 32.86997
-},
-"besevler": {
-"name": "Beşevler",
-"lat": 39.93257,
-"lon": 32.82889
-},
-"besikkaya9": {
-"name": "Beşikkaya",
-"lat": 39.97932,
-"lon": 32.9449
-},
-"bestepe": {
-"name": "Beştepe",
-"lat": 39.92227,
-"lon": 32.79913
-},
-"beynam": {
-"name": "Beynam",
-"lat": 39.6819,
-"lon": 32.90005
-},
-"beysukent": {
-"name": "Mutlukent",
-"lat": 39.89047,
-"lon": 32.70811
-},
-"beytepe": {
-"name": "Beytepe",
-"lat": 39.90616,
-"lon": 32.73328
-},
-"bilkent": {
-"name": "Bilkent",
-"lat": 39.90747,
-"lon": 32.76542
-},
-"bilkentc": {
-"name": "Bilkent Center",
-"lat": 39.88179,
-"lon": 32.75741
-},
-"bilkentu": {
-"name": "Bilkent Üniversitesi",
-"lat": 39.86923,
-"lon": 32.74894
-},
-"birlikM": {
-"name": "Birlik",
-"lat": 39.87847,
-"lon": 32.88216
-},
-"bitik": {
-"name": "Bitik",
-"lat": 40.11521,
-"lon": 32.62475
-},
-"botanik": {
-"name": "Botanik",
-"lat": 39.9808,
-"lon": 32.69424
-},
-"bsh": {
-"name": "Bilkent Şehir Hastanesi",
-"lat": 39.9016,
-"lon": 32.7573
-},
-"bugduz4": {
-"name": "Büğdüz",
-"lat": 40.11245,
-"lon": 33.05522
-},
-"byesat": {
-"name": "Büyükesat",
-"lat": 39.90225,
-"lon": 32.87963
-},
-"c1940": {
-"name": "1940. Cadde",
-"lat": 39.98362,
-"lon": 32.72837
-},
-"cankayau": {
-"name": "Çankaya Üniversitesi",
-"lat": 39.81729,
-"lon": 32.56057
-},
-"cansera": {
-"name": "Çukurambar",
-"lat": 39.90424,
-"lon": 32.80274
-},
-"cayyolu": {
-"name": "Çayyolu",
-"lat": 39.89784,
-"lon": 32.69119
-},
-"cayyolumh2": {
-"name": "Çayyolu Mahallesi",
-"lat": 39.88674,
-"lon": 32.69828
-},
-"cebeci": {
-"name": "Cebeci",
-"lat": 39.9336,
-"lon": 32.8765
-},
-"cengizhan": {
-"name": "Cengizhan",
-"lat": 39.90141,
-"lon": 32.91919
-},
-"cetinemec": {
-"name": "Harbiye",
-"lat": 39.89104,
-"lon": 32.83753
-},
-"cezaevi": {
-"name": "Sincan Cezaevi",
-"lat": 40.02197,
-"lon": 32.55316
-},
-"ciceklim": {
-"name": "Çiçekli",
-"lat": 39.98095,
-"lon": 32.85691
-},
-"cigdem": {
-"name": "Çiğdem",
-"lat": 39.88137,
-"lon": 32.80907
-},
-"cinnah": {
-"name": "Çankaya",
-"lat": 39.89183,
-"lon": 32.86231
-},
-"cubukmerkez": {
-"name": "Çubuk Merkez",
-"lat": 40.23784,
-"lon": 33.0327
-},
-"cubuksanayi": {
-"name": "Çubuk Sanayi",
-"lat": 40.21128,
-"lon": 33.03343
-},
-"dalgic": {
-"name": "Dalgıç",
-"lat": 39.98705,
-"lon": 32.85949
-},
-"demetevler": {
-"name": "Demetevler",
-"lat": 39.96543,
-"lon": 32.79392
-},
-"demirb": {
-"name": "Demirlibahçe",
-"lat": 39.94006,
-"lon": 32.88272
-},
-"demirtepe": {
-"name": "Demirtepe",
-"lat": 39.9257,
-"lon": 32.84766
-},
-"devletmh": {
-"name": "Devlet Mahallesi",
-"lat": 39.98144,
-"lon": 32.61311
-},
-"dikimevi": {
-"name": "Dikimevi",
-"lat": 39.93253,
-"lon": 32.87803
-},
-"dikmen": {
-"name": "Dikmen",
-"lat": 39.87947,
-"lon": 32.83669
-},
-"dikmenvadisi": {
-"name": "Ayrancı",
-"lat": 39.89595,
-"lon": 32.85432
-},
-"dirilis": {
-"name": "Diriliş",
-"lat": 39.94649,
-"lon": 32.8993
-},
-"diskapi": {
-"name": "Dışkapı",
-"lat": 39.9554,
-"lon": 32.85865
-},
-"dodurga1": {
-"name": "Dodurga",
-"lat": 39.83714,
-"lon": 32.6598
-},
-"dogantepe9": {
-"name": "Doğantepe",
-"lat": 39.97371,
-"lon": 32.91183
-},
-"dorapark1": {
-"name": "Dora Park",
-"lat": 39.86862,
-"lon": 32.68611
-},
-"dumlupinar": {
-"name": "Dumlupınar",
-"lat": 39.9887,
-"lon": 32.84767
-},
-"duralialic": {
-"name": "Durali Alıç",
-"lat": 39.90298,
-"lon": 32.93101
-},
-"dutluk": {
-"name": "Dutluk",
-"lat": 39.9997,
-"lon": 32.87134
-},
-"ehlibeyt": {
-"name": "Ehlibeyt",
-"lat": 39.89895,
-"lon": 32.81732
-},
-"ekin9": {
-"name": "Ekin",
-"lat": 39.96101,
-"lon": 32.94443
-},
-"elmadag": {
-"name": "Elmadağ",
-"lat": 39.92409,
-"lon": 33.22764
-},
-"elvankent": {
-"name": "Elvankent",
-"lat": 39.95745,
-"lon": 32.61524
-},
-"elvankentL": {
-"name": "Elvankent",
-"lat": 39.93981,
-"lon": 32.62824
-},
-"emek": {
-"name": "Emek",
-"lat": 39.9232,
-"lon": 32.81492
-},
-"ergazi": {
-"name": "Ergazi",
-"lat": 39.96428,
-"lon": 32.70536
-},
-"eryaman": {
-"name": "Eryaman YHT",
-"lat": 39.95543,
-"lon": 32.62999
-},
-"eryaman12": {
-"name": "Eryaman 1-2",
-"lat": 39.98055,
-"lon": 32.64837
-},
-"eryaman5": {
-"name": "Eryaman 5",
-"lat": 39.98109,
-"lon": 32.62738
-},
-"esat": {
-"name": "Esat",
-"lat": 39.91093,
-"lon": 32.86327
-},
-"esenboga": {
-"name": "Esenboğa Havalimanı",
-"lat": 40.11453,
-"lon": 32.99218
-},
-"esenbogamerkez": {
-"name": "Esenboğa Merkez",
-"lat": 40.13503,
-"lon": 32.99101
-},
-"etimesgut": {
-"name": "Etimesgut",
-"lat": 39.94915,
-"lon": 32.66244
-},
-"etlik": {
-"name": "Etlik Şehir Hastanesi",
-"lat": 39.964,
-"lon": 32.83099
-},
-"etlikm": {
-"name": "Etlik",
-"lat": 39.97735,
-"lon": 32.82902
-},
-"etlikmeydani": {
-"name": "Etlik Meydanı",
-"lat": 39.97288,
-"lon": 32.84221
-},
-"etlikt": {
-"name": "Etlik Şehir Hastanesi",
-"lat": 39.964,
-"lon": 32.8345
-},
-"fahri": {
-"name": "Fahri Korutürk",
-"lat": 39.91162,
-"lon": 32.91688
-},
-"fatih": {
-"name": "Fatih",
-"lat": 39.98405,
-"lon": 32.58529
-},
-"forum": {
-"name": "Forum",
-"lat": 40.01388,
-"lon": 32.82849
-},
-"fuar": {
-"name": "Fuar",
-"lat": 40.08136,
-"lon": 32.96844
-},
-"galleria2": {
-"name": "Galleria",
-"lat": 39.89561,
-"lon": 32.70367
-},
-"gar": {
-"name": "Gar",
-"lat": 39.93549,
-"lon": 32.84372
-},
-"gazi": {
-"name": "Gazi",
-"lat": 39.94021,
-"lon": 32.79566
-},
-"gazimh": {
-"name": "Gazi Mahallesi",
-"lat": 39.94403,
-"lon": 32.81251
-},
-"gaziu": {
-"name": "Gazi Üniversitesi",
-"lat": 39.93701,
-"lon": 32.82362
-},
-"gimat": {
-"name": "GİMAT",
-"lat": 39.95728,
-"lon": 32.76409
-},
-"gokceyurt": {
-"name": "Gökçeyurt",
-"lat": 39.95129,
-"lon": 33.05406
-},
-"gokkusagi": {
-"name": "Gökkuşağı",
-"lat": 39.87252,
-"lon": 32.81112
-},
-"golbasik": {
-"name": "Gölbaşı Kuzey",
-"lat": 39.80104,
-"lon": 32.80095
-},
-"golbasim": {
-"name": "Gölbaşı Merkez",
-"lat": 39.79012,
-"lon": 32.80607
-},
-"gop": {
-"name": "GOP",
-"lat": 39.98584,
-"lon": 32.57237
-},
-"gopc": {
-"name": "Gaziosmanpaşa",
-"lat": 39.89867,
-"lon": 32.87057
-},
-"guldarpi": {
-"name": "Güldarpı",
-"lat": 40.15632,
-"lon": 33.01159
-},
-"gulhane": {
-"name": "Gülhane",
-"lat": 39.96409,
-"lon": 32.84798
-},
-"gulveren": {
-"name": "Gülveren",
-"lat": 39.94257,
-"lon": 32.89229
-},
-"gunesevler9": {
-"name": "Güneşevler–Solfasol",
-"lat": 39.9728,
-"lon": 32.89006
-},
-"guzelkent": {
-"name": "Güzelkent",
-"lat": 39.99002,
-"lon": 32.61024
-},
-"gzd": {
-"name": "General Zeki Doğan",
-"lat": 39.91712,
-"lon": 32.9111
-},
-"hacettepe": {
-"name": "Hacettepe Üniversitesi",
-"lat": 39.86899,
-"lon": 32.73118
-},
-"hacibayram": {
-"name": "Hacı Bayram",
-"lat": 39.94504,
-"lon": 32.86065
-},
-"harikalar": {
-"name": "Harikalar Diyarı",
-"lat": 39.98217,
-"lon": 32.59927
-},
-"harman": {
-"name": "Harman",
-"lat": 39.93485,
-"lon": 32.90885
-},
-"hasanoglan": {
-"name": "Hasanoğlan",
-"lat": 39.96518,
-"lon": 33.15899
-},
-"hastane1": {
-"name": "Hastane",
-"lat": 39.96911,
-"lon": 32.78341
-},
-"hastane7": {
-"name": "Hastane",
-"lat": 39.93374,
-"lon": 32.86397
-},
-"havaduragi": {
-"name": "Havadurağı",
-"lat": 39.94201,
-"lon": 32.68824
-},
-"hipodrom": {
-"name": "Hipodrom",
-"lat": 39.94431,
-"lon": 32.82755
-},
-"hipodrom75": {
-"name": "75. Yıl Hipodromu",
-"lat": 39.97503,
-"lon": 32.68266
-},
-"huseyingazi": {
-"name": "Hüseyingazi",
-"lat": 39.93911,
-"lon": 32.91044
-},
-"ilkbahar": {
-"name": "İlkbahar",
-"lat": 39.85872,
-"lon": 32.85354
-},
-"incirli": {
-"name": "İncirli",
-"lat": 39.98349,
-"lon": 32.83997
-},
-"inonu": {
-"name": "İnönü",
-"lat": 39.95071,
-"lon": 32.72654
-},
-"iscibl": {
-"name": "İşçi Blokları",
-"lat": 39.89334,
-"lon": 32.79825
-},
-"istanbulyolu": {
-"name": "İstanbul Yolu",
-"lat": 39.97997,
-"lon": 32.65862
-},
-"ivedik": {
-"name": "İvedik",
-"lat": 39.95723,
-"lon": 32.81704
-},
-"ivedikkoy": {
-"name": "İvedikköy",
-"lat": 40.00579,
-"lon": 32.77307
-},
-"iveosb": {
-"name": "İvedik OSB",
-"lat": 39.9951,
-"lon": 32.75322
-},
-"kafkas7": {
-"name": "Kafkas",
-"lat": 40.03956,
-"lon": 32.85484
-},
-"kahramankazan": {
-"name": "Kahramankazan",
-"lat": 40.206,
-"lon": 32.6806
-},
-"kaletepe": {
-"name": "Kaletepe",
-"lat": 39.98001,
-"lon": 32.78602
-},
-"kanuni7": {
-"name": "Kanuni",
-"lat": 40.02603,
-"lon": 32.85686
-},
-"karakaya7": {
-"name": "Karakaya",
-"lat": 40.04268,
-"lon": 32.84239
-},
-"karaoglan": {
-"name": "Karaoğlan",
-"lat": 39.74027,
-"lon": 32.82689
-},
-"karapurcek9": {
-"name": "Karapürçek",
-"lat": 39.96945,
-"lon": 32.97221
-},
-"karsiyaka": {
-"name": "Yahyalar",
-"lat": 39.98874,
-"lon": 32.77004
-},
-"karsiyakag": {
-"name": "Karşıyaka Mahallesi",
-"lat": 39.79192,
-"lon": 32.79351
-},
-"karsiyakam9": {
-"name": "Karşıyaka Mezarlığı",
-"lat": 40.008,
-"lon": 32.79165
-},
-"kasalar": {
-"name": "Kasalar",
-"lat": 39.97021,
-"lon": 32.83485
-},
-"kayas": {
-"name": "Kayaş",
-"lat": 39.91357,
-"lon": 32.9658
-},
-"kazan": {
-"name": "Kazan Soda Fabrikası",
-"lat": 40.10276,
-"lon": 32.50407
-},
-"keklik": {
-"name": "Keklik Pınarı",
-"lat": 39.8681,
-"lon": 32.82074
-},
-"kirkkonaklar": {
-"name": "Kırkkonaklar",
-"lat": 39.88777,
-"lon": 32.88865
-},
-"kislali1": {
-"name": "Ahmet Taner Kışlalı",
-"lat": 39.87626,
-"lon": 32.68726
-},
-"kizilay": {
-"name": "Kızılay",
-"lat": 39.9206,
-"lon": 32.85392
-},
-"kolayli": {
-"name": "Esertepe",
-"lat": 39.98773,
-"lon": 32.84064
-},
-"kolej": {
-"name": "Kolej",
-"lat": 39.92338,
-"lon": 32.86139
-},
-"konutkent": {
-"name": "Konutkent",
-"lat": 39.8787,
-"lon": 32.6775
-},
-"koru": {
-"name": "Koru",
-"lat": 39.8874,
-"lon": 32.68673
-},
-"kostence": {
-"name": "Köstence",
-"lat": 39.91691,
-"lon": 32.95253
-},
-"kugulu": {
-"name": "Kuğulu Park",
-"lat": 39.903,
-"lon": 32.86022
-},
-"kurtulusa": {
-"name": "Kurtuluş",
-"lat": 39.92871,
-"lon": 32.86974
-},
-"kurtulusb": {
-"name": "Kurtuluş",
-"lat": 39.92887,
-"lon": 32.86847
-},
-"kuscagiz9": {
-"name": "Kuşcağız",
-"lat": 39.9987,
-"lon": 32.84985
-},
-"kuyubasi": {
-"name": "Kuyubaşı",
-"lat": 39.9904,
-"lon": 32.87545
-},
-"kuzeyankara": {
-"name": "Kuzey Ankara",
-"lat": 40.00501,
-"lon": 32.88826
-},
-"lalahan": {
-"name": "Lalahan",
-"lat": 39.97062,
-"lon": 33.1171
-},
-"lale": {
-"name": "Lale",
-"lat": 39.96143,
-"lon": 32.59895
-},
-"macunkoy": {
-"name": "Macunköy",
-"lat": 39.9719,
-"lon": 32.76651
-},
-"malazgirt": {
-"name": "Malazgirt",
-"lat": 39.87422,
-"lon": 32.82962
-},
-"malazgirtL": {
-"name": "Malazgirt",
-"lat": 39.95171,
-"lon": 32.56235
-},
-"malikoy": {
-"name": "Malıköy",
-"lat": 39.78855,
-"lon": 32.38971
-},
-"maltepe": {
-"name": "Maltepe",
-"lat": 39.93211,
-"lon": 32.84309
-},
-"mamak": {
-"name": "Mamak",
-"lat": 39.93143,
-"lon": 32.91127
-},
-"marsandiz": {
-"name": "Marşandiz",
-"lat": 39.93426,
-"lon": 32.77863
-},
-"mavigol": {
-"name": "Mavi Göl",
-"lat": 39.92198,
-"lon": 32.98888
-},
-"mayis19": {
-"name": "19 Mayıs",
-"lat": 39.98832,
-"lon": 32.85241
-},
-"mebs": {
-"name": "MEBS Komutanlığı",
-"lat": 39.94456,
-"lon": 32.90723
-},
-"mecidiye": {
-"name": "Mecidiye",
-"lat": 39.98375,
-"lon": 32.87538
-},
-"mesa": {
-"name": "Mesa",
-"lat": 39.97176,
-"lon": 32.70313
-},
-"meteoroloji": {
-"name": "Meteoroloji",
-"lat": 39.96643,
-"lon": 32.8638
-},
-"millikut": {
-"name": "Millî Kütüphane",
-"lat": 39.91537,
-"lon": 32.82801
-},
-"misket": {
-"name": "Misket",
-"lat": 39.92645,
-"lon": 32.91746
-},
-"mitmsb": {
-"name": "MİT–MSB Yerleşkesi",
-"lat": 39.91131,
-"lon": 32.67703
-},
-"mogan": {
-"name": "Mogan",
-"lat": 39.7826,
-"lon": 32.78743
-},
-"msblojman": {
-"name": "MSB Lojmanları",
-"lat": 39.93299,
-"lon": 32.67029
-},
-"mta": {
-"name": "MTA",
-"lat": 39.90899,
-"lon": 32.79632
-},
-"muradiye9": {
-"name": "Muradiye",
-"lat": 39.97165,
-"lon": 32.96335
-},
-"mutlukent": {
-"name": "Beysukent",
-"lat": 39.88073,
-"lon": 32.71182
-},
-"natoyolu": {
-"name": "Natoyolu",
-"lat": 39.89194,
-"lon": 32.93498
-},
-"necatibey": {
-"name": "Necatibey",
-"lat": 39.9149,
-"lon": 32.84438
-},
-"odtu": {
-"name": "ODTÜ",
-"lat": 39.90845,
-"lon": 32.78457
-},
-"odtum": {
-"name": "ODTÜ Merkez",
-"lat": 39.89211,
-"lon": 32.78319
-},
-"odtutk": {
-"name": "ODTÜ Teknokent",
-"lat": 39.8965,
-"lon": 32.7745
-},
-"ogulbey": {
-"name": "Oğulbey",
-"lat": 39.68705,
-"lon": 32.81746
-},
-"oguzlarL": {
-"name": "Oğuzlar",
-"lat": 39.94843,
-"lon": 32.60532
-},
-"onder": {
-"name": "Önder",
-"lat": 39.9581,
-"lon": 32.91235
-},
-"optimum": {
-"name": "Optimum",
-"lat": 39.96606,
-"lon": 32.63619
-},
-"oran": {
-"name": "Oran Şehri",
-"lat": 39.84826,
-"lon": 32.83155
-},
-"osmanliL": {
-"name": "Osmanlı",
-"lat": 39.94976,
-"lon": 32.59152
-},
-"ostim": {
-"name": "Ostim",
-"lat": 39.97048,
-"lon": 32.74571
-},
-"ostimosb": {
-"name": "Ostim OSB",
-"lat": 39.97915,
-"lon": 32.74184
-},
-"ovacik": {
-"name": "Ovacık",
-"lat": 40.01782,
-"lon": 32.83806
-},
-"ovacik7": {
-"name": "Ovacık",
-"lat": 40.00929,
-"lon": 32.82938
-},
-"ovecler": {
-"name": "Öveçler",
-"lat": 39.88576,
-"lon": 32.83089
-},
-"ozgunes": {
-"name": "Özgüneş",
-"lat": 39.95188,
-"lon": 32.64917
-},
-"pamuklar": {
-"name": "Pamuklar",
-"lat": 39.98042,
-"lon": 32.81597
-},
-"pinarbasiL": {
-"name": "Pınarbaşı",
-"lat": 39.94842,
-"lon": 32.56976
-},
-"plevne": {
-"name": "Plevne",
-"lat": 39.96709,
-"lon": 32.59834
-},
-"polatli": {
-"name": "Polatlı",
-"lat": 39.58582,
-"lon": 32.14208
-},
-"poyraz": {
-"name": "Poyraz",
-"lat": 39.71098,
-"lon": 32.2881
-},
-"roketsan": {
-"name": "Roketsan",
-"lat": 39.93466,
-"lon": 33.20847
-},
-"sahap": {
-"name": "Şahap Gürler",
-"lat": 39.90729,
-"lon": 32.95327
-},
-"sahintepe": {
-"name": "Şahintepe",
-"lat": 39.91876,
-"lon": 32.91911
-},
-"saimekadin": {
-"name": "Saimekadın",
-"lat": 39.9376,
-"lon": 32.89465
-},
-"sanatoryum": {
-"name": "Sanatoryum",
-"lat": 40.00123,
-"lon": 32.85593
-},
-"sancak": {
-"name": "Sancak",
-"lat": 39.8692,
-"lon": 32.86811
-},
-"sapka": {
-"name": "Şapka Devrimi",
-"lat": 39.97218,
-"lon": 32.60873
-},
-"saraykoy": {
-"name": "Sarayköy",
-"lat": 40.06975,
-"lon": 32.92172
-},
-"saraysb": {
-"name": "Saray OSB-2",
-"lat": 40.0618,
-"lon": 32.6072
-},
-"saraysb1": {
-"name": "Saray OSB-1",
-"lat": 40.0365,
-"lon": 32.6105
-},
-"sasmaz": {
-"name": "Şaşmaz",
-"lat": 39.943,
-"lon": 32.7125
-},
-"sazpinari": {
-"name": "Sazpınarı",
-"lat": 39.96197,
-"lon": 32.56482
-},
-"sdhL": {
-"name": "Sincan Devlet Hastanesi",
-"lat": 39.98175,
-"lon": 32.56965
-},
-"sehitler": {
-"name": "Şehitler",
-"lat": 39.99679,
-"lon": 32.86147
-},
-"sekerfab": {
-"name": "Şeker Fabrikası",
-"lat": 39.96305,
-"lon": 32.65386
-},
-"sentepe": {
-"name": "Şentepe",
-"lat": 39.98308,
-"lon": 32.80179
-},
-"sentepeG": {
-"name": "Şentepe Teleferik",
-"lat": 39.9906,
-"lon": 32.7999
-},
-"sentepeGM": {
-"name": "Şentepe Metro",
-"lat": 39.9839,
-"lon": 32.8019
-},
-"serhat": {
-"name": "Serhat",
-"lat": 39.98371,
-"lon": 32.75579
-},
-"seyfid": {
-"name": "Seyfi Demirsoy",
-"lat": 39.96206,
-"lon": 32.89015
-},
-"seyhsamil": {
-"name": "Şeyh Şamil",
-"lat": 39.99976,
-"lon": 32.62217
-},
-"sihhiye": {
-"name": "Sıhhiye / Yenişehir",
-"lat": 39.92897,
-"lon": 32.85504
-},
-"sincan": {
-"name": "Sincan",
-"lat": 39.96441,
-"lon": 32.58415
-},
-"sirintepe": {
-"name": "Şirintepe",
-"lat": 39.91139,
-"lon": 32.92451
-},
-"siteler": {
-"name": "Siteler",
-"lat": 39.96003,
-"lon": 32.89996
-},
-"sogutozu": {
-"name": "Söğütözü",
-"lat": 39.91096,
-"lon": 32.80801
-},
-"sokullu": {
-"name": "Sokullu",
-"lat": 39.89655,
-"lon": 32.8359
-},
-"solfasol": {
-"name": "Hacı Bayram Veli",
-"lat": 39.97892,
-"lon": 32.90549
-},
-"sosb": {
-"name": "Sincan OSB",
-"lat": 39.97627,
-"lon": 32.55013
-},
-"sunlu": {
-"name": "Sünlü",
-"lat": 40.18275,
-"lon": 33.02208
-},
-"tarim": {
-"name": "Tarım Bakanlığı-Danıştay",
-"lat": 39.90702,
-"lon": 32.75008
-},
-"taurus": {
-"name": "Taurus",
-"lat": 39.88888,
-"lon": 32.81258
-},
-"tedk": {
-"name": "TED Koleji",
-"lat": 39.82732,
-"lon": 32.77606
-},
-"temelli": {
-"name": "Temelli",
-"lat": 39.73073,
-"lon": 32.34891
-},
-"tepebasi": {
-"name": "Tepebaşı",
-"lat": 39.98572,
-"lon": 32.86388
-},
-"tevfiksaglam": {
-"name": "Tevfik Sağlam",
-"lat": 39.97865,
-"lon": 32.83772
-},
-"torekent": {
-"name": "OSB-Törekent",
-"lat": 39.98761,
-"lon": 32.55877
-},
-"trt": {
-"name": "TRT",
-"lat": 39.84735,
-"lon": 32.83987
-},
-"turgutozal": {
-"name": "Turgut Özal",
-"lat": 39.99227,
-"lon": 32.70888
-},
-"turkobasi": {
-"name": "Türkobası",
-"lat": 39.82722,
-"lon": 32.41224
-},
-"turkuaz": {
-"name": "Turkuaz",
-"lat": 39.81297,
-"lon": 32.56923
-},
-"tusas": {
-"name": "TUSAŞ",
-"lat": 40.07529,
-"lon": 32.59422
-},
-"tuzlucayir": {
-"name": "Tuzluçayır",
-"lat": 39.9236,
-"lon": 32.903
-},
-"ufuktepe": {
-"name": "Ufuktepe",
-"lat": 40.01643,
-"lon": 32.85433
-},
-"ulubey": {
-"name": "Ulubey",
-"lat": 39.96348,
-"lon": 32.90869
-},
-"ulus": {
-"name": "Ulus",
-"lat": 39.93925,
-"lon": 32.85067
-},
-"umitkoy": {
-"name": "Ümitköy",
-"lat": 39.9049,
-"lon": 32.70893
-},
-"universiteler": {
-"name": "Üniversiteler",
-"lat": 39.77547,
-"lon": 32.82147
-},
-"uregil": {
-"name": "Üreğil",
-"lat": 39.92246,
-"lon": 32.93214
-},
-"uregilmb": {
-"name": "Üreğil Millet Bahçesi",
-"lat": 39.90209,
-"lon": 32.94378
-},
-"varlik": {
-"name": "Varlık",
-"lat": 39.95827,
-"lon": 32.83429
-},
-"yakacik": {
-"name": "Yakacık",
-"lat": 39.98784,
-"lon": 32.86858
-},
-"yapoyak": {
-"name": "Yapracık OYAK",
-"lat": 39.87425,
-"lon": 32.59655
-},
-"yapracik": {
-"name": "Yapracık Köyü",
-"lat": 39.86363,
-"lon": 32.58462
-},
-"yasg": {
-"name": "Yaşamkent Giriş",
-"lat": 39.87057,
-"lon": 32.64474
-},
-"yasm": {
-"name": "Yaşamkent Merkez",
-"lat": 39.8585,
-"lon": 32.64401
-},
-"yassit1": {
-"name": "Yaşamkent Siteler",
-"lat": 39.848,
-"lon": 32.649
-},
-"yayla": {
-"name": "Yayla",
-"lat": 39.99915,
-"lon": 32.82795
-},
-"ybati": {
-"name": "Yeni Batı",
-"lat": 39.96886,
-"lon": 32.69378
-},
-"ybu": {
-"name": "Yıldırım Beyazıt Üniversitesi",
-"lat": 40.1333,
-"lon": 32.9435
-},
-"yemreG": {
-"name": "Yunus Emre",
-"lat": 39.9696,
-"lon": 32.8083
-},
-"yenibaglica": {
-"name": "Yeni Bağlıca",
-"lat": 39.89357,
-"lon": 32.62951
-},
-"yenidogan": {
-"name": "Yenidoğan",
-"lat": 39.68789,
-"lon": 32.24607
-},
-"yenimahalle": {
-"name": "Yenimahalle",
-"lat": 39.96147,
-"lon": 32.80536
-},
-"yesiltepe9": {
-"name": "Yeşiltepe",
-"lat": 39.99759,
-"lon": 32.89502
-},
-"yildirim": {
-"name": "Yıldırım",
-"lat": 39.9323,
-"lon": 32.70478
-},
-"yildirimb": {
-"name": "Yıldırımbeyazıt",
-"lat": 40.17969,
-"lon": 32.67084
-},
-"yildizF": {
-"name": "Yıldız",
-"lat": 39.8796,
-"lon": 32.8614
-},
-"yildiztepe9": {
-"name": "Yıldıztepe",
-"lat": 39.97798,
-"lon": 32.89665
-},
-"yk1": {
-"name": "Yenikent-1",
-"lat": 40.00311,
-"lon": 32.52695
-},
-"yk2": {
-"name": "Yenikent-2",
-"lat": 40.02081,
-"lon": 32.51607
-},
-"yukaribahceli": {
-"name": "Yukarı Bahçelievler",
-"lat": 39.92812,
-"lon": 32.83119
-},
-"yukseltepe9": {
-"name": "Yükseltepe",
-"lat": 40.01595,
-"lon": 32.80413
-},
-"yukyurtcu": {
-"name": "Yukarıyurtçu",
-"lat": 39.82314,
-"lon": 32.55522
-},
-"yuzuncuyil": {
-"name": "Yüzüncüyıl",
-"lat": 39.89581,
-"lon": 32.8061
-},
-"ziraat": {
-"name": "Ziraat Fakültesi",
-"lat": 39.9605,
-"lon": 32.8528
-},
-"kazanyolu": {
-"name": "Kazan Yolu",
-"lat": 39.98996,
-"lon": 32.54528
-},
-"ahmetcicek": {
-"name": "Ahmet Çiçek Lisesi",
-"lat": 40.0082,
-"lon": 32.52692
-},
-"iksan": {
-"name": "İksan Lisesi",
-"lat": 40.01184,
-"lon": 32.53104
-},
-"ekim29": {
-"name": "29 Ekim",
-"lat": 40.01744,
-"lon": 32.53077
-},
-"menderesy": {
-"name": "Menderes",
-"lat": 40.01946,
-"lon": 32.52349
-},
-"sanayisitesi": {
-"name": "Sanayi Sitesi",
-"lat": 40.02079,
-"lon": 32.50763
-},
-"fevzicakmak": {
-"name": "Fevzi Çakmak",
-"lat": 40.01528,
-"lon": 32.50405
-},
-"vuralbaylan": {
-"name": "Vural Baylan",
-"lat": 40.01028,
-"lon": 32.50075
-},
-"bucuk": {
-"name": "Bucuk",
-"lat": 40.00649,
-"lon": 32.50794
-},
-"yasemin": {
-"name": "Yasemin Parkı",
-"lat": 40.00328,
-"lon": 32.51495
-},
-"mustafakemaly": {
-"name": "Mustafa Kemal",
-"lat": 39.99932,
-"lon": 32.52038
-},
-"inonuy": {
-"name": "İnönü",
-"lat": 39.99691,
-"lon": 32.52623
-},
-"nasuhakar": {
-"lat": 39.90897,
-"lon": 32.8246,
-"name": "Nasuh Akar"
-},
-"oguzlar6": {
-"lat": 39.9027,
-"lon": 32.82239,
-"name": "Oğuzlar"
-},
-"altinova9": {
-"lat": 40.06809,
-"lon": 32.97411,
-"name": "Altınova"
-},
-"cubukcum": {
-"lat": 40.22503,
-"lon": 33.03449,
-"name": "Cumhuriyet"
-},
-"yesiltepe4": {
-"lat": 40.1358,
-"lon": 33.08912,
-"name": "Yeşiltepe"
-},
-"bahcelg": {
-"lat": 39.7864,
-"lon": 32.815,
-"name": "Bahçelievler"
-},
-"orencikg": {
-"lat": 39.7811,
-"lon": 32.8371,
-"name": "Örencik"
-},
-"yesilbayir": {
-"lat": 39.9039,
-"lon": 32.96241,
-"name": "Yeşilbayır"
-},
-"yesilbayird": {
-"lat": 39.90393,
-"lon": 32.97445,
-"name": "Küçük Kayaş"
-},
-"yenibayindir": {
-"lat": 39.8996,
-"lon": 32.98185,
-"name": "Yeni Bayındır"
-},
-"baglum": {
-"lat": 40.05328,
-"lon": 32.84134,
-"name": "Bağlum"
-},
-"ahielvanc": {
-"lat": 39.9487,
-"lon": 32.62731,
-"name": "Ahi Elvan Caddesi"
-},
-"orucgazi": {
-"lat": 39.93932,
-"lon": 32.60469,
-"name": "Oruç Gazi"
-},
-"saraycikt": {
-"lat": 39.9366,
-"lon": 32.59494,
-"name": "Saraycık TOKİ"
-},
-"saraycik": {
-"lat": 39.93962,
-"lon": 32.57754,
-"name": "Saraycık"
-},
-"yenipecenek": {
-"lat": 39.91626,
-"lon": 32.56717,
-"name": "Yenipeçenek"
-},
-"cakir5": {
-"lat": 39.98982,
-"lon": 32.69469,
-"name": "Çakırlar"
-},
-"cumhur5": {
-"lat": 39.98917,
-"lon": 32.66258,
-"name": "Cumhuriyet Mahallesi"
-},
-"goksu5": {
-"lat": 39.99896,
-"lon": 32.64376,
-"name": "Göksu"
-},
-"orhank9": {
-"lat": 39.9696,
-"lon": 32.9272,
-"name": "Orhan Kemal"
-},
-"feridun9": {
-"lat": 39.9696,
-"lon": 32.9383,
-"name": "Feridun Çelik"
-},
-"pursakg": {
-"lat": 40.03003,
-"lon": 32.89602,
-"name": "Pursaklar Güney"
-},
-"pursakk": {
-"lat": 40.04509,
-"lon": 32.90228,
-"name": "Pursaklar Kuzey"
-},
-"peyami5": {
-"lat": 39.91887,
-"lon": 32.89495,
-"name": "Peyami Safa"
-},
-"pinarbasi11": {
-"lat": 39.93635,
-"lon": 32.5726,
-"name": "Pınarbaşı"
-},
-"satikadin": {
-"lat": 40.19752,
-"lon": 32.67843,
-"name": "Satıkadın"
-},
-"mehmetakif4": {
-"lat": 39.9348,
-"lon": 32.64729,
-"name": "Mehmet Akif Ersoy"
-},
-"hikmetozer4": {
-"lat": 39.93452,
-"lon": 32.65616,
-"name": "Şehit Hikmet Özer"
-},
-"agustos4": {
-"lat": 39.94175,
-"lon": 32.65955,
-"name": "30 Ağustos"
-},
-"kubilayG": {
-"lat": 39.9962,
-"lon": 32.8062,
-"name": "Şehit Kubilay"
-},
-"cobanogluG": {
-"lat": 40.0072,
-"lon": 32.804,
-"name": "Murat Çobanoğlu"
-},
-"beytepe12": {
-"lat": 39.85512,
-"lon": 32.73288,
-"name": "Beytepe Köyü"
-},
-"orhangazi12": {
-"lat": 39.85335,
-"lon": 32.72315,
-"name": "Orhangazi"
-},
-"yavuz12": {
-"lat": 39.83807,
-"lon": 32.72134,
-"name": "Yavuz Sultan Selim"
-},
-"ahlat12": {
-"lat": 39.83263,
-"lon": 32.73187,
-"name": "Ahlatlıbel"
-},
-"kizilcasar12": {
-"lat": 39.82586,
-"lon": 32.72679,
-"name": "Kızılcaşar"
-},
-"atilim12": {
-"lat": 39.8177,
-"lon": 32.71986,
-"name": "Atılım Üniversitesi"
-},
-"baglar12": {
-"lat": 39.81306,
-"lon": 32.71105,
-"name": "Bağlar"
-},
-"incek12": {
-"lat": 39.80678,
-"lon": 32.70025,
-"name": "İncek"
-},
-"turkozu13": {
-"lat": 39.91178,
-"lon": 32.88968,
-"name": "Türközü"
-},
-"mutlu13": {
-"lat": 39.91036,
-"lon": 32.90125,
-"name": "Mutlu"
-},
-"yunusemre14": {
-"lat": 40.03075,
-"lon": 32.88717,
-"name": "Yunus Emre"
-},
-"kafile14": {
-"lat": 40.03679,
-"lon": 32.8797,
-"name": "Gazel"
-},
-"cagatay14": {
-"lat": 40.04166,
-"lon": 32.88517,
-"name": "Çağatay"
-},
-"mimarsinan14": {
-"lat": 40.04626,
-"lon": 32.89181,
-"name": "Mimar Sinan"
-},
-"beylerbeyi14": {
-"lat": 40.04855,
-"lon": 32.89866,
-"name": "Beylerbeyi"
-},
-"yildizcad3": {
-"lat": 39.96784,
-"lon": 32.9216,
-"name": "Yıldız Caddesi"
-},
-"ogretmen3": {
-"lat": 39.97372,
-"lon": 32.90732,
-"name": "Öğretmenler Parkı"
-},
-"altay11": {
-"lat": 39.96975,
-"lon": 32.64216,
-"name": "Altay"
-},
-"osmanavci11": {
-"lat": 39.97266,
-"lon": 32.6494,
-"name": "Şehit Osman Avcı"
-},
-"goksup11": {
-"lat": 39.99236,
-"lon": 32.64488,
-"name": "Göksu Parkı"
-},
-"susuzg11": {
-"lat": 40.01162,
-"lon": 32.64555,
-"name": "Susuz Güney"
-},
-"susuz11": {
-"lat": 40.0193,
-"lon": 32.65531,
-"name": "Susuz"
-},
-"kosk6": {
-"lat": 40.00642,
-"lon": 32.87926,
-"name": "Köşk"
-},
-"bademlik6": {
-"lat": 40.01278,
-"lon": 32.87322,
-"name": "Bademlik"
-},
-"baraj3": {
-"lat": 40.01438,
-"lon": 32.89796,
-"name": "Baraj"
-},
-"saray3": {
-"lat": 40.07315,
-"lon": 32.94495,
-"name": "Saray"
-},
-"yaylatepe": {
-"lat": 39.9918,
-"lon": 32.823,
-"name": "Yayla Tepesi"
-},
-"yukesertepe": {
-"lat": 39.9925,
-"lon": 32.8325,
-"name": "Yukarı Esertepe"
-},
-"altiagac": {
-"lat": 39.9422,
-"lon": 32.92,
-"name": "Altıağaç"
-},
-"karaagac": {
-"lat": 39.9398,
-"lon": 32.9245,
-"name": "Karaağaç"
-},
-"murseluluc": {
-"lat": 39.8686,
-"lon": 32.836,
-"name": "Mürsel Uluç"
-},
-"dikmentepe": {
-"lat": 39.8624,
-"lon": 32.8302,
-"name": "Dikmen Tepe"
-}
-},
-"lines": {
-"A": {
-"top_kmh": 80,
-"cars": 3,
-"train_capacity": 680,
-"stop_s": 30,
-"average_kmh_before": 34,
-"stops": [
-[
-"odtum",
-0.0
-],
-[
-"iscibl",
-1.538
-],
-[
-"cansera",
-3.021
-],
-[
-"sogutozu",
-3.971
-],
-[
-"asti",
-5.137
-],
-[
-"emek",
-5.777
-],
-[
-"bahcelievler",
-6.866
-],
-[
-"besevler",
-7.697
-],
-[
-"anadolu",
-8.561
-],
-[
-"maltepe",
-9.202
-],
-[
-"demirtepe",
-10.094
-],
-[
-"kizilay",
-10.956
-],
-[
-"kolej",
-11.733
-],
-[
-"kurtulusa",
-12.741
-],
-[
-"dikimevi",
-13.664
-],
-[
-"abidinpasa",
-14.526
-],
-[
-"asikveysel",
-15.191
-],
-[
-"tuzlucayir",
-16.137
-],
-[
-"gzd",
-17.155
-],
-[
-"fahri",
-18.012
-],
-[
-"cengizhan",
-19.202
-],
-[
-"aksemsettin",
-19.95
-],
-[
-"natoyolu",
-20.997
-],
-[
-"uregilmb",
-22.717
-],
-[
-"sahap",
-23.784
-],
-[
-"kayas",
-25.127
-]
-]
-},
-"M1": {
-"top_kmh": 80,
-"cars": 6,
-"train_capacity": 1240,
-"stop_s": 30,
-"average_kmh_before": 41,
-"stops": [
-[
-"dodurga1",
-0.0
-],
-[
-"yassit1",
-1.593
-],
-[
-"yasm",
-2.893
-],
-[
-"yasg",
-4.257
-],
-[
-"konutkent",
-7.338
-],
-[
-"koru",
-8.603
-],
-[
-"cayyolu",
-9.933
-],
-[
-"umitkoy",
-11.803
-],
-[
-"beytepe",
-13.793
-],
-[
-"tarim",
-15.423
-],
-[
-"bilkent",
-16.848
-],
-[
-"odtu",
-18.658
-],
-[
-"mta",
-19.775
-],
-[
-"sogutozu",
-20.578
-],
-[
-"millikut",
-22.411
-],
-[
-"necatibey",
-24.013
-],
-[
-"kizilay",
-25.193
-],
-[
-"sihhiye",
-26.162
-],
-[
-"ulus",
-27.408
-],
-[
-"akm",
-28.245
-],
-[
-"akkopru",
-29.64
-],
-[
-"ivedik",
-31.329
-],
-[
-"yenimahalle",
-32.476
-],
-[
-"demetevler",
-33.623
-],
-[
-"hastane1",
-34.651
-],
-[
-"macunkoy",
-36.242
-],
-[
-"ostim",
-38.119
-],
-[
-"batikent",
-39.854
-],
-[
-"batimerkez",
-40.487
-],
-[
-"mesa",
-41.659
-],
-[
-"botanik",
-42.942
-],
-[
-"istanbulyolu",
-45.689
-],
-[
-"eryaman12",
-46.824
-],
-[
-"eryaman5",
-48.434
-],
-[
-"devletmh",
-49.504
-],
-[
-"harikalar",
-50.639
-],
-[
-"fatih",
-51.616
-],
-[
-"gop",
-52.441
-],
-[
-"torekent",
-53.664
-],
-[
-"kazanyolu",
-54.858
-],
-[
-"yk1",
-57.009
-]
-]
-},
-"M2": {
-"top_kmh": 80,
-"cars": 6,
-"train_capacity": 1240,
-"stop_s": 30,
-"average_kmh_before": 41,
-"stops": [
-[
-"forum",
-0.0
-],
-[
-"ovacik",
-1.128
-],
-[
-"ufuktepe",
-2.589
-],
-[
-"sanatoryum",
-4.382
-],
-[
-"sehitler",
-5.127
-],
-[
-"dutluk",
-6.172
-],
-[
-"kuyubasi",
-7.441
-],
-[
-"mecidiye",
-8.271
-],
-[
-"belediye",
-9.3
-],
-[
-"meteoroloji",
-10.815
-],
-[
-"diskapi",
-12.329
-],
-[
-"aski",
-13.8
-],
-[
-"akm",
-14.431
-],
-[
-"gar",
-15.436
-],
-[
-"adliye",
-16.362
-],
-[
-"kizilay",
-17.647
-],
-[
-"esat",
-19.163
-],
-[
-"kugulu",
-20.119
-],
-[
-"dikmenvadisi",
-21.196
-],
-[
-"cetinemec",
-22.786
-],
-[
-"ovecler",
-23.655
-],
-[
-"dikmen",
-24.562
-],
-[
-"malazgirt",
-25.567
-],
-[
-"keklik",
-26.605
-],
-[
-"akpinar",
-27.547
-],
-[
-"ataturksitesi",
-29.407
-],
-[
-"oran",
-30.605
-],
-[
-"trt",
-31.344
-],
-[
-"ilkbahar",
-33.127
-],
-[
-"sancak",
-34.878
-],
-[
-"birlikM",
-36.522
-],
-[
-"kirkkonaklar",
-37.76
-]
-]
-},
-"M3": {
-"top_kmh": 120,
-"cars": 6,
-"train_capacity": 1245,
-"stop_s": 30,
-"average_kmh_before": 68,
-"stops": [
-[
-"gar",
-0.0
-],
-[
-"hastane7",
-1.67
-],
-[
-"demirb",
-3.526
-],
-[
-"siteler",
-6.382
-],
-[
-"gunesevler9",
-8.135
-],
-[
-"kuyubasi",
-10.468
-],
-[
-"kuzeyankara",
-12.532
-],
-[
-"baraj3",
-13.95
-],
-[
-"pursakg",
-15.719
-],
-[
-"pursakk",
-17.497
-],
-[
-"saraykoy",
-21.263
-],
-[
-"saray3",
-23.356
-],
-[
-"fuar",
-25.573
-],
-[
-"esenboga",
-29.79
-],
-[
-"ybu",
-34.639
-]
-]
-},
-"AX": {
-"top_kmh": 120,
-"cars": 4,
-"train_capacity": 830,
-"stop_s": 60,
-"average_kmh_before": 93,
-"stops": [
-[
-"gar",
-0.0
-],
-[
-"kuyubasi",
-10.468
-],
-[
-"esenboga",
-29.79
-]
-]
-},
-"M4": {
-"top_kmh": 100,
-"cars": 6,
-"train_capacity": 1245,
-"stop_s": 30,
-"average_kmh_before": 55,
-"stops": [
-[
-"konutkent",
-0.0
-],
-[
-"baskentu",
-2.782
-],
-[
-"baglica",
-3.613
-],
-[
-"alsancak",
-6.67
-],
-[
-"ahimesut",
-8.34
-],
-[
-"ahielvan",
-9.784
-],
-[
-"eryaman",
-11.334
-],
-[
-"sapka",
-13.978
-],
-[
-"devletmh",
-15.112
-],
-[
-"guzelkent",
-16.111
-],
-[
-"seyhsamil",
-17.656
-],
-[
-"atamh",
-19.206
-],
-[
-"saraysb1",
-22.009
-],
-[
-"saraysb",
-25.125
-],
-[
-"tusas",
-27.125
-]
-]
-},
-"M5": {
-"top_kmh": 100,
-"cars": 4,
-"train_capacity": 830,
-"stop_s": 30,
-"average_kmh_before": 50,
-"stops": [
-[
-"seyhsamil",
-0.0
-],
-[
-"goksu5",
-1.952
-],
-[
-"cumhur5",
-4.105
-],
-[
-"cakir5",
-6.981
-],
-[
-"turgutozal",
-8.296
-],
-[
-"c1940",
-10.542
-],
-[
-"batikent",
-12.364
-],
-[
-"inonu",
-14.462
-],
-[
-"sasmaz",
-16.193
-],
-[
-"havaduragi",
-18.273
-],
-[
-"msblojman",
-20.149
-],
-[
-"mitmsb",
-23.029
-],
-[
-"umitkoy",
-25.948
-],
-[
-"beysukent",
-27.879
-],
-[
-"mutlukent",
-29.03
-],
-[
-"hacettepe",
-31.167
-],
-[
-"bilkentu",
-32.823
-],
-[
-"bilkentc",
-34.579
-],
-[
-"bsh",
-36.905
-],
-[
-"odtutk",
-38.818
-],
-[
-"odtum",
-39.719
-],
-[
-"yuzuncuyil",
-41.927
-],
-[
-"ehlibeyt",
-42.977
-],
-[
-"sokullu",
-44.782
-],
-[
-"dikmenvadisi",
-46.392
-],
-[
-"cinnah",
-47.251
-],
-[
-"gopc",
-48.428
-],
-[
-"byesat",
-49.32
-],
-[
-"asikpasa",
-50.169
-],
-[
-"akdere",
-51.265
-],
-[
-"peyami5",
-51.905
-],
-[
-"tuzlucayir",
-52.819
-],
-[
-"mamak",
-53.956
-]
-]
-},
-"M6": {
-"top_kmh": 80,
-"cars": 4,
-"train_capacity": 830,
-"stop_s": 30,
-"average_kmh_before": 41,
-"stops": [
-[
-"gar",
-0.0
-],
-[
-"abb",
-0.61
-],
-[
-"akkopru",
-2.124
-],
-[
-"etlik",
-3.606
-],
-[
-"antares",
-4.613
-],
-[
-"etlikm",
-5.212
-],
-[
-"ayvali",
-6.48
-],
-[
-"yayla",
-8.332
-],
-[
-"ovacik7",
-9.466
-],
-[
-"forum",
-10.02
-],
-[
-"kanuni7",
-12.729
-],
-[
-"kafkas7",
-14.531
-],
-[
-"karakaya7",
-15.722
-],
-[
-"baglum",
-16.918
-]
-]
-},
-"M7": {
-"top_kmh": 100,
-"cars": 6,
-"train_capacity": 1245,
-"stop_s": 30,
-"average_kmh_before": 48,
-"stops": [
-[
-"sincan",
-0.0
-],
-[
-"plevne",
-1.303
-],
-[
-"sapka",
-2.385
-],
-[
-"optimum",
-4.91
-],
-[
-"sekerfab",
-6.463
-],
-[
-"hipodrom75",
-9.711
-],
-[
-"ybati",
-10.931
-],
-[
-"ergazi",
-12.259
-],
-[
-"batikent",
-14.538
-],
-[
-"ostimosb",
-16.385
-],
-[
-"iveosb",
-18.553
-],
-[
-"karsiyaka",
-20.23
-],
-[
-"kaletepe",
-21.982
-],
-[
-"sentepe",
-23.435
-],
-[
-"pamuklar",
-24.774
-],
-[
-"etlikm",
-25.998
-],
-[
-"incirli",
-27.255
-],
-[
-"ciceklim",
-29.005
-],
-[
-"belediye",
-30.102
-],
-[
-"aydinlikevler",
-32.672
-],
-[
-"siteler",
-34.656
-],
-[
-"onder",
-35.766
-],
-[
-"huseyingazi",
-38.105
-],
-[
-"mamak",
-39.074
-],
-[
-"misket",
-39.855
-],
-[
-"sahintepe",
-40.881
-],
-[
-"sirintepe",
-41.945
-],
-[
-"duralialic",
-43.201
-],
-[
-"natoyolu",
-44.546
-],
-[
-"yesilbayir",
-47.553
-],
-[
-"yesilbayird",
-48.59
-],
-[
-"yenibayindir",
-49.535
-]
-]
-},
-"R": {
-"top_kmh": 100,
-"cars": 6,
-"train_capacity": 1245,
-"stop_s": 30,
-"average_kmh_before": 47,
-"stops": [
-[
-"batikent",
-0.0
-],
-[
-"ostimosb",
-1.879
-],
-[
-"iveosb",
-4.046
-],
-[
-"karsiyaka",
-5.723
-],
-[
-"kaletepe",
-7.475
-],
-[
-"sentepe",
-8.927
-],
-[
-"pamuklar",
-10.267
-],
-[
-"etlikm",
-11.49
-],
-[
-"incirli",
-12.747
-],
-[
-"ciceklim",
-14.497
-],
-[
-"belediye",
-15.593
-],
-[
-"aydinlikevler",
-18.163
-],
-[
-"siteler",
-20.147
-],
-[
-"onder",
-21.257
-],
-[
-"huseyingazi",
-23.595
-],
-[
-"mamak",
-24.537
-],
-[
-"tuzlucayir",
-25.682
-],
-[
-"peyami5",
-26.595
-],
-[
-"akdere",
-27.235
-],
-[
-"asikpasa",
-28.332
-],
-[
-"byesat",
-29.181
-],
-[
-"gopc",
-30.072
-],
-[
-"cinnah",
-31.249
-],
-[
-"dikmenvadisi",
-32.107
-],
-[
-"sokullu",
-33.717
-],
-[
-"ehlibeyt",
-35.522
-],
-[
-"yuzuncuyil",
-36.572
-],
-[
-"odtum",
-38.78
-],
-[
-"odtutk",
-39.68
-],
-[
-"bsh",
-41.593
-],
-[
-"bilkentc",
-43.918
-],
-[
-"bilkentu",
-45.674
-],
-[
-"hacettepe",
-47.33
-],
-[
-"mutlukent",
-49.467
-],
-[
-"beysukent",
-50.619
-],
-[
-"umitkoy",
-52.549
-],
-[
-"mitmsb",
-55.468
-],
-[
-"msblojman",
-58.348
-],
-[
-"havaduragi",
-60.224
-],
-[
-"sasmaz",
-62.304
-],
-[
-"inonu",
-64.035
-],
-[
-"batikent",
-66.134
-]
-]
-},
-"M8": {
-"top_kmh": 100,
-"cars": 4,
-"train_capacity": 830,
-"stop_s": 30,
-"average_kmh_before": 48,
-"stops": [
-[
-"iveosb",
-0.0
-],
-[
-"serhat",
-1.485
-],
-[
-"macunkoy",
-3.496
-],
-[
-"gimat",
-5.15
-],
-[
-"marsandiz",
-8.292
-],
-[
-"aoc",
-9.373
-],
-[
-"bestepe",
-11.238
-],
-[
-"sogutozu",
-12.768
-],
-[
-"balgat",
-13.503
-],
-[
-"ehlibeyt",
-14.451
-],
-[
-"taurus",
-15.711
-],
-[
-"cigdem",
-16.613
-],
-[
-"gokkusagi",
-17.618
-],
-[
-"akpinar",
-18.714
-],
-[
-"aymy",
-22.47
-],
-[
-"tedk",
-25.402
-],
-[
-"golbasik",
-29.248
-]
-]
-},
-"M9": {
-"top_kmh": 80,
-"cars": 4,
-"train_capacity": 830,
-"stop_s": 30,
-"average_kmh_before": 45,
-"stops": [
-[
-"iveosb",
-0.0
-],
-[
-"ivedikkoy",
-2.394
-],
-[
-"karsiyakam9",
-4.123
-],
-[
-"yukseltepe9",
-5.644
-],
-[
-"ovacik7",
-8.468
-],
-[
-"atapark9",
-9.954
-],
-[
-"kuscagiz9",
-11.336
-],
-[
-"sehitler",
-12.424
-],
-[
-"adnanm9",
-14.052
-],
-[
-"kuzeyankara",
-14.979
-],
-[
-"yesiltepe9",
-16.102
-],
-[
-"yildiztepe9",
-18.425
-],
-[
-"dogantepe9",
-19.842
-],
-[
-"orhank9",
-21.296
-],
-[
-"feridun9",
-22.247
-],
-[
-"karapurcek9",
-25.252
-]
-]
-},
-"B1": {
-"top_kmh": 100,
-"cars": 6,
-"train_capacity": 1105,
-"stop_s": 40,
-"average_kmh_before": 58,
-"stops": [
-[
-"kazan",
-0.0
-],
-[
-"akcaoren",
-5.662
-],
-[
-"yk2",
-9.363
-],
-[
-"yk1",
-11.609
-],
-[
-"sosb",
-15.653
-],
-[
-"sincan",
-18.851
-],
-[
-"lale",
-20.242
-],
-[
-"elvankent",
-21.841
-],
-[
-"eryaman",
-23.187
-],
-[
-"ozgunes",
-24.944
-],
-[
-"etimesgut",
-26.235
-],
-[
-"havaduragi",
-28.691
-],
-[
-"yildirim",
-30.589
-],
-[
-"behicbey",
-34.689
-],
-[
-"marsandiz",
-37.322
-],
-[
-"gazi",
-39.01
-],
-[
-"gazimh",
-40.633
-],
-[
-"hipodrom",
-41.844
-],
-[
-"gar",
-43.801
-],
-[
-"sihhiye",
-45.089
-],
-[
-"kurtulusb",
-46.251
-],
-[
-"cebeci",
-47.193
-],
-[
-"demirb",
-48.172
-],
-[
-"saimekadin",
-49.278
-],
-[
-"mamak",
-50.942
-],
-[
-"bagderesi",
-52.215
-],
-[
-"uregil",
-53.116
-],
-[
-"kostence",
-55.064
-],
-[
-"kayas",
-56.323
-],
-[
-"mavigol",
-58.64
-],
-[
-"gokceyurt",
-65.14
-],
-[
-"lalahan",
-71.245
-],
-[
-"hasanoglan",
-74.878
-],
-[
-"roketsan",
-80.301
-],
-[
-"elmadag",
-82.766
-]
-]
-},
-"B1K": {
-"top_kmh": 100,
-"cars": 6,
-"train_capacity": 1105,
-"stop_s": 40,
-"average_kmh_before": 58,
-"stops": [
-[
-"sosb",
-0.0
-],
-[
-"cezaevi",
-5.783
-],
-[
-"akinci",
-8.643
-],
-[
-"tusas",
-12.677
-],
-[
-"bitik",
-17.86
-],
-[
-"yildirimb",
-26.108
-],
-[
-"satikadin",
-28.2
-],
-[
-"kahramankazan",
-29.159
-]
-]
-},
-"B1P": {
-"top_kmh": 100,
-"cars": 6,
-"train_capacity": 1105,
-"stop_s": 40,
-"average_kmh_before": 60,
-"stops": [
-[
-"sincan",
-0.0
-],
-[
-"sazpinari",
-1.853
-],
-[
-"turkobasi",
-23.83
-],
-[
-"malikoy",
-28.551
-],
-[
-"temelli",
-36.357
-],
-[
-"poyraz",
-42.258
-],
-[
-"yenidogan",
-46.742
-],
-[
-"polatli",
-62.512
-]
-]
-},
-"T1": {
-"top_kmh": 90,
-"cars": 1,
-"train_capacity": 263,
-"stop_s": 30,
-"average_kmh_before": 58,
-"stops": [
-[
-"ybu",
-0.0
-],
-[
-"esenbogamerkez",
-4.071
-],
-[
-"guldarpi",
-7.04
-],
-[
-"sunlu",
-10.111
-],
-[
-"cubuksanayi",
-13.436
-],
-[
-"cubukcum",
-14.983
-],
-[
-"cubukmerkez",
-16.414
-]
-]
-},
-"T2": {
-"top_kmh": 50,
-"cars": 1,
-"train_capacity": 263,
-"stop_s": 0,
-"average_kmh_before": 24,
-"stops": [
-[
-"etlikm",
-0.0
-],
-[
-"kasalar",
-0.949
-],
-[
-"asagieglence",
-1.421
-],
-[
-"gulhane",
-2.395
-],
-[
-"ziraat",
-2.972
-],
-[
-"diskapi",
-3.85
-],
-[
-"hacibayram",
-5.218
-],
-[
-"bentderesi",
-6.22
-],
-[
-"demirb",
-7.555
-],
-[
-"gulveren",
-8.571
-],
-[
-"dirilis",
-9.391
-],
-[
-"mebs",
-10.108
-],
-[
-"huseyingazi",
-10.876
-],
-[
-"harman",
-11.455
-],
-[
-"mamak",
-11.96
-]
-],
-"fixed_average_kmh": 24
-},
-"T3": {
-"top_kmh": 70,
-"cars": 2,
-"train_capacity": 525,
-"stop_s": 30,
-"average_kmh_before": 38,
-"stops": [
-[
-"siteler",
-0.0
-],
-[
-"ulubey",
-1.008
-],
-[
-"battalgazi9",
-2.597
-],
-[
-"ekin9",
-4.642
-],
-[
-"basak9",
-5.798
-],
-[
-"karapurcek9",
-7.391
-],
-[
-"muradiye9",
-8.397
-],
-[
-"altinkoy9",
-9.48
-],
-[
-"besikkaya9",
-10.804
-],
-[
-"baspinar9",
-12.912
-],
-[
-"yildizcad3",
-13.756
-],
-[
-"ogretmen3",
-15.324
-],
-[
-"solfasol",
-16.078
-],
-[
-"yildiztepe9",
-16.918
-],
-[
-"gunesevler9",
-17.917
-],
-[
-"seyfid",
-19.587
-],
-[
-"siteler",
-20.505
-]
-]
-},
-"T4": {
-"top_kmh": 70,
-"cars": 2,
-"train_capacity": 525,
-"stop_s": 30,
-"average_kmh_before": 41,
-"stops": [
-[
-"etimesgut",
-0.0
-],
-[
-"agustos4",
-0.84
-],
-[
-"hikmetozer4",
-1.71
-],
-[
-"mehmetakif4",
-2.778
-],
-[
-"ahimesut",
-4.061
-],
-[
-"elvankentL",
-5.374
-],
-[
-"ayyildizL",
-6.32
-],
-[
-"oguzlarL",
-7.686
-],
-[
-"osmanliL",
-8.89
-],
-[
-"andicenL",
-9.936
-],
-[
-"pinarbasiL",
-10.935
-],
-[
-"malazgirtL",
-11.888
-],
-[
-"ataturkL",
-13.362
-],
-[
-"sincan",
-14.82
-],
-[
-"ahievranL",
-16.363
-],
-[
-"sdhL",
-18.481
-],
-[
-"torekent",
-19.826
-]
-]
-},
-"T5": {
-"top_kmh": 70,
-"cars": 1,
-"train_capacity": 263,
-"stop_s": 30,
-"average_kmh_before": 37,
-"stops": [
-[
-"umitkoy",
-0.0
-],
-[
-"galleria2",
-1.114
-],
-[
-"cayyolumh2",
-2.304
-],
-[
-"bangabandhu2",
-3.066
-],
-[
-"kislali1",
-3.964
-],
-[
-"dorapark1",
-4.855
-],
-[
-"alacaatli2",
-5.959
-],
-[
-"alacaatli1",
-7.649
-],
-[
-"dodurga1",
-9.411
-]
-]
-},
-"T6": {
-"top_kmh": 50,
-"cars": 2,
-"train_capacity": 525,
-"stop_s": 0,
-"average_kmh_before": 24,
-"stops": [
-[
-"ehlibeyt",
-0.0
-],
-[
-"oguzlar6",
-0.654
-],
-[
-"nasuhakar",
-1.396
-],
-[
-"millikut",
-2.228
-],
-[
-"akdenizcd",
-2.667
-],
-[
-"anitmeydani",
-3.25
-],
-[
-"yukaribahceli",
-4.014
-],
-[
-"besevler",
-4.535
-],
-[
-"gaziu",
-5.25
-],
-[
-"hipodrom",
-6.104
-],
-[
-"akkopru",
-7.219
-],
-[
-"varlik",
-8.292
-],
-[
-"etlikt",
-8.969
-],
-[
-"kasalar",
-9.643
-],
-[
-"etlikmeydani",
-10.346
-],
-[
-"tevfiksaglam",
-11.149
-],
-[
-"incirli",
-11.925
-],
-[
-"kolayli",
-12.478
-],
-[
-"dumlupinar",
-13.26
-],
-[
-"mayis19",
-13.705
-],
-[
-"dalgic",
-14.599
-],
-[
-"tepebasi",
-15.067
-],
-[
-"yakacik",
-15.61
-],
-[
-"kuyubasi",
-16.414
-],
-[
-"adnanm9",
-17.669
-],
-[
-"kosk6",
-18.428
-],
-[
-"bademlik6",
-19.371
-]
-],
-"fixed_average_kmh": 24
-},
-"T7": {
-"top_kmh": 70,
-"cars": 1,
-"train_capacity": 263,
-"stop_s": 30,
-"average_kmh_before": 50,
-"stops": [
-[
-"baglica",
-0.0
-],
-[
-"yenibaglica",
-1.564
-],
-[
-"yapoyak",
-5.635
-],
-[
-"yapracik",
-7.222
-],
-[
-"atayurt",
-11.211
-],
-[
-"yukyurtcu",
-13.735
-],
-[
-"cankayau",
-14.657
-],
-[
-"turkuaz",
-15.818
-]
-]
-},
-"T8": {
-"top_kmh": 90,
-"cars": 1,
-"train_capacity": 263,
-"stop_s": 30,
-"average_kmh_before": 59,
-"stops": [
-[
-"mogan",
-0.0
-],
-[
-"karsiyakag",
-1.178
-],
-[
-"golbasik",
-2.464
-],
-[
-"golbasim",
-3.996
-],
-[
-"bahcelg",
-5.063
-],
-[
-"orencikg",
-7.224
-],
-[
-"universiteler",
-9.218
-],
-[
-"karaoglan",
-14.052
-],
-[
-"aselsan",
-18.406
-],
-[
-"ogulbey",
-21.839
-],
-[
-"beynam",
-29.429
-]
-]
-},
-"T9": {
-"top_kmh": 70,
-"cars": 1,
-"train_capacity": 263,
-"stop_s": 30,
-"average_kmh_before": 54,
-"stops": [
-[
-"fuar",
-0.0
-],
-[
-"altinova9",
-2.028
-],
-[
-"akyurtsan4",
-6.514
-],
-[
-"bugduz4",
-10.97
-],
-[
-"akyurt4",
-13.808
-],
-[
-"yesiltepe4",
-15.272
-]
-]
-},
-"T10": {
-"top_kmh": 50,
-"cars": 2,
-"train_capacity": 525,
-"stop_s": 0,
-"average_kmh_before": 28,
-"fixed_average_kmh": 28,
-"stops": [
-[
-"yk1",
-0.0
-],
-[
-"ahmetcicek",
-0.699
-],
-[
-"iksan",
-1.306
-],
-[
-"ekim29",
-1.928
-],
-[
-"menderesy",
-2.613
-],
-[
-"yk2",
-3.252
-],
-[
-"sanayisitesi",
-3.988
-],
-[
-"fevzicakmak",
-4.679
-],
-[
-"vuralbaylan",
-5.354
-],
-[
-"bucuk",
-6.101
-],
-[
-"yasemin",
-6.797
-],
-[
-"mustafakemaly",
-7.441
-],
-[
-"inonuy",
-8.069
-],
-[
-"yk1",
-8.781
-]
-]
-},
-"F1": {
-"top_kmh": 36,
-"cars": 2,
-"train_capacity": 250,
-"stop_s": 30,
-"average_kmh_before": 26,
-"stops": [
-[
-"kugulu",
-0.0
-],
-[
-"atakule",
-1.945
-],
-[
-"yildizF",
-2.838
-],
-[
-"sancak",
-4.169
-]
-]
-},
-"TF1": {
-"top_kmh": 20,
-"cars": 1,
-"train_capacity": 10,
-"stop_s": 0,
-"average_kmh_before": 15,
-"stops": [
-[
-"yenimahalle",
-0.0
-],
-[
-"yemreG",
-0.952
-],
-[
-"antenler",
-1.54
-],
-[
-"sentepeGM",
-2.647
-],
-[
-"sentepeG",
-3.41
-],
-[
-"kubilayG",
-4.232
-],
-[
-"cobanogluG",
-5.468
-],
-[
-"yukseltepe9",
-6.445
-]
-],
-"fixed_average_kmh": 15
-},
-"T11": {
-"top_kmh": 70,
-"cars": 2,
-"train_capacity": 525,
-"stop_s": 30,
-"average_kmh_before": 41,
-"stops": [
-[
-"susuz11",
-0.0
-],
-[
-"susuzg11",
-1.539
-],
-[
-"goksu5",
-3.201
-],
-[
-"goksup11",
-4.287
-],
-[
-"eryaman12",
-5.871
-],
-[
-"osmanavci11",
-6.779
-],
-[
-"altay11",
-7.575
-],
-[
-"optimum",
-8.617
-],
-[
-"eryaman",
-10.612
-],
-[
-"ahielvanc",
-11.393
-],
-[
-"ayyildizL",
-12.594
-],
-[
-"orucgazi",
-14.01
-],
-[
-"saraycikt",
-14.915
-],
-[
-"saraycik",
-16.823
-],
-[
-"pinarbasi11",
-17.565
-],
-[
-"yenipecenek",
-19.921
-]
-]
-},
-"T12": {
-"top_kmh": 70,
-"cars": 1,
-"train_capacity": 263,
-"stop_s": 30,
-"average_kmh_before": 50,
-"stops": [
-[
-"hacettepe",
-0.0
-],
-[
-"beytepe12",
-2.91
-],
-[
-"orhangazi12",
-3.77
-],
-[
-"yavuz12",
-6.063
-],
-[
-"ahlat12",
-7.165
-],
-[
-"kizilcasar12",
-8.334
-],
-[
-"atilim12",
-9.472
-],
-[
-"baglar12",
-10.419
-],
-[
-"incek12",
-11.584
-]
-]
-},
-"T13": {
-"top_kmh": 70,
-"cars": 1,
-"train_capacity": 263,
-"stop_s": 30,
-"average_kmh_before": 50,
-"stops": [
-[
-"asikpasa",
-0.0
-],
-[
-"turkozu13",
-0.743
-],
-[
-"mutlu13",
-1.971
-],
-[
-"fahri",
-3.544
-],
-[
-"sahintepe",
-4.379
-]
-]
-},
-"T14": {
-"top_kmh": 70,
-"cars": 1,
-"train_capacity": 263,
-"stop_s": 30,
-"average_kmh_before": 50,
-"stops": [
-[
-"pursakg",
-0.0
-],
-[
-"yunusemre14",
-1.237
-],
-[
-"kafile14",
-2.519
-],
-[
-"cagatay14",
-4.062
-],
-[
-"mimarsinan14",
-4.833
-],
-[
-"beylerbeyi14",
-5.632
-],
-[
-"pursakk",
-6.15
-]
-]
-},
-"TF2": {
-"top_kmh": 20,
-"cars": 1,
-"train_capacity": 10,
-"stop_s": 0,
-"average_kmh_before": 18,
-"stops": [
-[
-"ayvali",
-0.0
-],
-[
-"yaylatepe",
-0.659
-],
-[
-"yukesertepe",
-1.474
-],
-[
-"kolayli",
-2.348
-]
-],
-"fixed_average_kmh": 18
-},
-"TF3": {
-"top_kmh": 20,
-"cars": 1,
-"train_capacity": 10,
-"stop_s": 0,
-"average_kmh_before": 18,
-"stops": [
-[
-"huseyingazi",
-0.0
-],
-[
-"altiagac",
-0.886
-],
-[
-"karaagac",
-1.354
-]
-],
-"fixed_average_kmh": 18
-},
-"TF4": {
-"top_kmh": 20,
-"cars": 1,
-"train_capacity": 10,
-"stop_s": 0,
-"average_kmh_before": 18,
-"stops": [
-[
-"malazgirt",
-0.0
-],
-[
-"murseluluc",
-0.829
-],
-[
-"dikmentepe",
-1.677
-]
-],
-"fixed_average_kmh": 18
-}
-},
-"walk_links": [
-[
-"sentepe",
-"sentepeGM"
-],
-[
-"etlik",
-"etlikt"
-],
-[
-"gar",
-"maltepe",
-7
-],
-[
-"kurtulusa",
-"kurtulusb",
-5
-]
-]
+ "stations": {
+  "abb": {
+   "name": "Ankara Büyükşehir Belediyesi",
+   "lat": 39.94057,
+   "lon": 32.83647
+  },
+  "abidinpasa": {
+   "name": "Abidinpaşa",
+   "lat": 39.92977,
+   "lon": 32.88843
+  },
+  "adliye": {
+   "name": "Adliye",
+   "lat": 39.93063,
+   "lon": 32.8505
+  },
+  "adnanm9": {
+   "name": "Adnan Menderes",
+   "lat": 40.00071,
+   "lon": 32.87907
+  },
+  "ahielvan": {
+   "name": "Elvan",
+   "lat": 39.93951,
+   "lon": 32.63906
+  },
+  "ahievranL": {
+   "name": "Ahi Evran",
+   "lat": 39.96951,
+   "lon": 32.5757
+  },
+  "ahimesut": {
+   "name": "Ahimesut",
+   "lat": 39.91022,
+   "lon": 32.6495
+  },
+  "akcaoren": {
+   "name": "Akçaören",
+   "lat": 40.05228,
+   "lon": 32.5004
+  },
+  "akdere": {
+   "name": "Akdere",
+   "lat": 39.91838,
+   "lon": 32.88764
+  },
+  "akinci": {
+   "name": "Akıncı",
+   "lat": 40.04378,
+   "lon": 32.57084
+  },
+  "akkopru": {
+   "name": "Akköprü",
+   "lat": 39.95161,
+   "lon": 32.83424
+  },
+  "akm": {
+   "name": "Atatürk Kültür Merkezi",
+   "lat": 39.94333,
+   "lon": 32.84501
+  },
+  "akpinar": {
+   "name": "Akpınar",
+   "lat": 39.85846,
+   "lon": 32.81515
+  },
+  "aksemsettin": {
+   "name": "Akşemsettin",
+   "lat": 39.89602,
+   "lon": 32.92428
+  },
+  "akyurt4": {
+   "name": "Akyurt",
+   "lat": 40.12804,
+   "lon": 33.0803
+  },
+  "akyurtsan4": {
+   "name": "Akyurt Sanayi",
+   "lat": 40.08331,
+   "lon": 33.02015
+  },
+  "alacaatli1": {
+   "name": "Alacaatlı Kümeevler",
+   "lat": 39.84652,
+   "lon": 32.67413
+  },
+  "alacaatli2": {
+   "name": "Alacaatlı",
+   "lat": 39.86042,
+   "lon": 32.67938
+  },
+  "alsancak": {
+   "name": "Alsancak",
+   "lat": 39.93005,
+   "lon": 32.65488
+  },
+  "altinkoy9": {
+   "name": "Altınköy",
+   "lat": 39.97375,
+   "lon": 32.95412
+  },
+  "anadolu": {
+   "name": "Anadolu/Anıtkabir",
+   "lat": 39.93474,
+   "lon": 32.83726
+  },
+  "andicenL": {
+   "name": "Andiçen",
+   "lat": 39.94992,
+   "lon": 32.57994
+  },
+  "antares": {
+   "name": "Antares",
+   "lat": 39.9696,
+   "lon": 32.82508
+  },
+  "antenler": {
+   "name": "Antenler",
+   "lat": 39.9742,
+   "lon": 32.8049
+  },
+  "aoc": {
+   "name": "Atatürk Orman Çiftliği",
+   "lat": 39.93641,
+   "lon": 32.79076
+  },
+  "asagieglence": {
+   "name": "Aşağı Eğlence",
+   "lat": 39.96738,
+   "lon": 32.83864
+  },
+  "aselsan": {
+   "name": "ASELSAN",
+   "lat": 39.71785,
+   "lon": 32.81448
+  },
+  "asikpasa": {
+   "name": "Aşıkpaşa",
+   "lat": 39.90931,
+   "lon": 32.88335
+  },
+  "asikveysel": {
+   "name": "Aşık Veysel",
+   "lat": 39.92601,
+   "lon": 32.89639
+  },
+  "aski": {
+   "name": "ASKİ",
+   "lat": 39.94662,
+   "lon": 32.84922
+  },
+  "asti": {
+   "name": "AŞTİ",
+   "lat": 39.91875,
+   "lon": 32.81422
+  },
+  "atakule": {
+   "name": "Atakule",
+   "lat": 39.8859,
+   "lon": 32.8557
+  },
+  "atamh": {
+   "name": "Ata Mahallesi",
+   "lat": 40.01154,
+   "lon": 32.61368
+  },
+  "atapark9": {
+   "name": "Atapark",
+   "lat": 40.0089,
+   "lon": 32.8428
+  },
+  "ataturkL": {
+   "name": "Atatürk",
+   "lat": 39.95875,
+   "lon": 32.57299
+  },
+  "ataturksitesi": {
+   "name": "Atatürk Sitesi",
+   "lat": 39.84937,
+   "lon": 32.81324
+  },
+  "atayurt": {
+   "name": "Atayurt",
+   "lat": 39.84323,
+   "lon": 32.54776
+  },
+  "aydinlikevler": {
+   "name": "Aydınlıkevler",
+   "lat": 39.96231,
+   "lon": 32.87777
+  },
+  "aymy": {
+   "name": "Anayasa Mahkemesi–Yargıtay",
+   "lat": 39.84432,
+   "lon": 32.79035
+  },
+  "ayvali": {
+   "name": "Ayvalı",
+   "lat": 39.98778,
+   "lon": 32.81931
+  },
+  "ayyildizL": {
+   "name": "Ayyıldız",
+   "lat": 39.94282,
+   "lon": 32.61864
+  },
+  "bagderesi": {
+   "name": "Bağderesi",
+   "lat": 39.92594,
+   "lon": 32.92329
+  },
+  "baglica": {
+   "name": "Bağlıca",
+   "lat": 39.89686,
+   "lon": 32.64693
+  },
+  "bahcelievler": {
+   "name": "Bahçelievler",
+   "lat": 39.9311,
+   "lon": 32.81999
+  },
+  "balgat": {
+   "name": "Kızılırmak",
+   "lat": 39.90445,
+   "lon": 32.80928
+  },
+  "bangabandhu2": {
+   "name": "Bangabandhu",
+   "lat": 39.88384,
+   "lon": 32.69043
+  },
+  "basak9": {
+   "name": "Başak",
+   "lat": 39.96456,
+   "lon": 32.95606
+  },
+  "baskentu": {
+   "name": "Başkent Üniversitesi",
+   "lat": 39.88392,
+   "lon": 32.65771
+  },
+  "baspinar9": {
+   "name": "Başpınar",
+   "lat": 39.97308,
+   "lon": 32.92728
+  },
+  "batikent": {
+   "name": "Batıkent",
+   "lat": 39.9683,
+   "lon": 32.7269
+  },
+  "batimerkez": {
+   "name": "Batı Merkez",
+   "lat": 39.96772,
+   "lon": 32.71532
+  },
+  "battalgazi9": {
+   "name": "Battalgazi",
+   "lat": 39.96143,
+   "lon": 32.92493
+  },
+  "behicbey": {
+   "name": "Behiçbey",
+   "lat": 39.9314,
+   "lon": 32.74974
+  },
+  "belediye": {
+   "name": "Belediye",
+   "lat": 39.97785,
+   "lon": 32.86809
+  },
+  "besevler": {
+   "name": "Beşevler",
+   "lat": 39.93257,
+   "lon": 32.82889
+  },
+  "besikkaya9": {
+   "name": "Beşikkaya",
+   "lat": 39.97932,
+   "lon": 32.9449
+  },
+  "bestepe": {
+   "name": "Beştepe",
+   "lat": 39.92227,
+   "lon": 32.79913
+  },
+  "beynam": {
+   "name": "Beynam",
+   "lat": 39.6819,
+   "lon": 32.90005
+  },
+  "beysukent": {
+   "name": "Mutlukent",
+   "lat": 39.89047,
+   "lon": 32.70811
+  },
+  "beytepe": {
+   "name": "Beytepe",
+   "lat": 39.90616,
+   "lon": 32.73328
+  },
+  "bilkent": {
+   "name": "Bilkent",
+   "lat": 39.90747,
+   "lon": 32.76542
+  },
+  "bilkentc": {
+   "name": "Bilkent Center",
+   "lat": 39.88179,
+   "lon": 32.75741
+  },
+  "bilkentu": {
+   "name": "Bilkent Üniversitesi",
+   "lat": 39.86923,
+   "lon": 32.74894
+  },
+  "birlikM": {
+   "name": "Birlik",
+   "lat": 39.87847,
+   "lon": 32.88216
+  },
+  "bitik": {
+   "name": "Bitik",
+   "lat": 40.11521,
+   "lon": 32.62475
+  },
+  "botanik": {
+   "name": "Botanik",
+   "lat": 39.9808,
+   "lon": 32.69424
+  },
+  "bsh": {
+   "name": "Bilkent Şehir Hastanesi",
+   "lat": 39.9016,
+   "lon": 32.7573
+  },
+  "bugduz4": {
+   "name": "Büğdüz",
+   "lat": 40.11245,
+   "lon": 33.05522
+  },
+  "byesat": {
+   "name": "Büyükesat",
+   "lat": 39.90225,
+   "lon": 32.87963
+  },
+  "c1940": {
+   "name": "1940. Cadde",
+   "lat": 39.98285,
+   "lon": 32.72457
+  },
+  "cankayau": {
+   "name": "Çankaya Üniversitesi",
+   "lat": 39.81729,
+   "lon": 32.56057
+  },
+  "cansera": {
+   "name": "Çukurambar",
+   "lat": 39.90424,
+   "lon": 32.80274
+  },
+  "cayyolu": {
+   "name": "Çayyolu",
+   "lat": 39.89784,
+   "lon": 32.69119
+  },
+  "cayyolumh2": {
+   "name": "Çayyolu Mahallesi",
+   "lat": 39.88674,
+   "lon": 32.69828
+  },
+  "cebeci": {
+   "name": "Cebeci",
+   "lat": 39.9336,
+   "lon": 32.8765
+  },
+  "cengizhan": {
+   "name": "Cengizhan",
+   "lat": 39.90127,
+   "lon": 32.91928
+  },
+  "cetinemec": {
+   "name": "Çetin Emeç",
+   "lat": 39.89533,
+   "lon": 32.83136
+  },
+  "cezaevi": {
+   "name": "Sincan Cezaevi",
+   "lat": 40.02197,
+   "lon": 32.55316
+  },
+  "ciceklim": {
+   "name": "Çiçekli",
+   "lat": 39.98095,
+   "lon": 32.85691
+  },
+  "cigdem": {
+   "name": "Çiğdem",
+   "lat": 39.88137,
+   "lon": 32.80907
+  },
+  "cinnah": {
+   "name": "Çankaya",
+   "lat": 39.89183,
+   "lon": 32.86231
+  },
+  "cubukmerkez": {
+   "name": "Çubuk Merkez",
+   "lat": 40.23784,
+   "lon": 33.0327
+  },
+  "cubuksanayi": {
+   "name": "Çubuk Sanayi",
+   "lat": 40.21128,
+   "lon": 33.03343
+  },
+  "demetevler": {
+   "name": "Demetevler",
+   "lat": 39.96543,
+   "lon": 32.79392
+  },
+  "demirb": {
+   "name": "Demirlibahçe",
+   "lat": 39.94006,
+   "lon": 32.88272
+  },
+  "demirtepe": {
+   "name": "Demirtepe",
+   "lat": 39.9257,
+   "lon": 32.84766
+  },
+  "devletmh": {
+   "name": "Devlet Mahallesi",
+   "lat": 39.98144,
+   "lon": 32.61311
+  },
+  "dikimevi": {
+   "name": "Dikimevi",
+   "lat": 39.93253,
+   "lon": 32.87803
+  },
+  "dikmen": {
+   "name": "Dikmen",
+   "lat": 39.88203,
+   "lon": 32.83659
+  },
+  "dikmenvadisi": {
+   "name": "Dikmen Vadisi",
+   "lat": 39.89661,
+   "lon": 32.84404
+  },
+  "dirilis": {
+   "name": "Diriliş",
+   "lat": 39.94649,
+   "lon": 32.8993
+  },
+  "diskapi": {
+   "name": "Dışkapı",
+   "lat": 39.9554,
+   "lon": 32.85865
+  },
+  "dodurga1": {
+   "name": "Dodurga",
+   "lat": 39.83714,
+   "lon": 32.6598
+  },
+  "dogantepe9": {
+   "name": "Doğantepe",
+   "lat": 39.97371,
+   "lon": 32.91183
+  },
+  "dorapark1": {
+   "name": "Dora Park",
+   "lat": 39.86862,
+   "lon": 32.68611
+  },
+  "duralialic": {
+   "name": "Durali Alıç",
+   "lat": 39.90298,
+   "lon": 32.93101
+  },
+  "dutluk": {
+   "name": "Dutluk",
+   "lat": 39.9997,
+   "lon": 32.87134
+  },
+  "ehlibeyt": {
+   "name": "Ehlibeyt",
+   "lat": 39.89745,
+   "lon": 32.81749
+  },
+  "ekin9": {
+   "name": "Ekin",
+   "lat": 39.96101,
+   "lon": 32.94443
+  },
+  "elmadag": {
+   "name": "Elmadağ",
+   "lat": 39.92409,
+   "lon": 33.22764
+  },
+  "elvankent": {
+   "name": "Elvankent",
+   "lat": 39.95745,
+   "lon": 32.61524
+  },
+  "elvankentL": {
+   "name": "Elvankent",
+   "lat": 39.93981,
+   "lon": 32.62824
+  },
+  "emek": {
+   "name": "Emek",
+   "lat": 39.9232,
+   "lon": 32.81492
+  },
+  "ergazi": {
+   "name": "Ergazi",
+   "lat": 39.96428,
+   "lon": 32.70536
+  },
+  "eryaman": {
+   "name": "Eryaman YHT",
+   "lat": 39.95543,
+   "lon": 32.62999
+  },
+  "eryaman12": {
+   "name": "Eryaman 1-2",
+   "lat": 39.98055,
+   "lon": 32.64837
+  },
+  "eryaman5": {
+   "name": "Eryaman 5",
+   "lat": 39.98109,
+   "lon": 32.62738
+  },
+  "esat": {
+   "name": "Esat",
+   "lat": 39.90948,
+   "lon": 32.85973
+  },
+  "esenboga": {
+   "name": "Esenboğa Havalimanı",
+   "lat": 40.11345,
+   "lon": 32.99168
+  },
+  "esenbogamerkez": {
+   "name": "Esenboğa Merkez",
+   "lat": 40.13503,
+   "lon": 32.99101
+  },
+  "etimesgut": {
+   "name": "Etimesgut",
+   "lat": 39.94915,
+   "lon": 32.66244
+  },
+  "etlik": {
+   "name": "Etlik Şehir Hastanesi",
+   "lat": 39.96151,
+   "lon": 32.82906
+  },
+  "etlikm": {
+   "name": "Etlik",
+   "lat": 39.97886,
+   "lon": 32.82395
+  },
+  "etlikmeydani": {
+   "name": "Etlik Meydanı",
+   "lat": 39.97292,
+   "lon": 32.84232
+  },
+  "fahri": {
+   "name": "Fahri Korutürk",
+   "lat": 39.91153,
+   "lon": 32.91597
+  },
+  "fatih": {
+   "name": "Fatih",
+   "lat": 39.98405,
+   "lon": 32.58529
+  },
+  "forum": {
+   "name": "Forum",
+   "lat": 40.01495,
+   "lon": 32.83474
+  },
+  "fuar": {
+   "name": "Fuar",
+   "lat": 40.08011,
+   "lon": 32.96642
+  },
+  "galleria2": {
+   "name": "Galleria",
+   "lat": 39.89561,
+   "lon": 32.70367
+  },
+  "gar": {
+   "name": "Gar",
+   "lat": 39.93549,
+   "lon": 32.84372
+  },
+  "gazi": {
+   "name": "Gazi",
+   "lat": 39.94021,
+   "lon": 32.79566
+  },
+  "gazimh": {
+   "name": "Gazi Mahallesi",
+   "lat": 39.94403,
+   "lon": 32.81251
+  },
+  "gaziu": {
+   "name": "Gazi Üniversitesi",
+   "lat": 39.93613,
+   "lon": 32.8244
+  },
+  "gimat": {
+   "name": "GİMAT",
+   "lat": 39.95728,
+   "lon": 32.76409
+  },
+  "gokceyurt": {
+   "name": "Gökçeyurt",
+   "lat": 39.95129,
+   "lon": 33.05406
+  },
+  "gokkusagi": {
+   "name": "Gökkuşağı",
+   "lat": 39.87252,
+   "lon": 32.81112
+  },
+  "golbasik": {
+   "name": "Gölbaşı Kuzey",
+   "lat": 39.80104,
+   "lon": 32.80095
+  },
+  "golbasim": {
+   "name": "Gölbaşı Merkez",
+   "lat": 39.79012,
+   "lon": 32.80607
+  },
+  "gop": {
+   "name": "GOP",
+   "lat": 39.98584,
+   "lon": 32.57237
+  },
+  "gopc": {
+   "name": "Gaziosmanpaşa",
+   "lat": 39.89867,
+   "lon": 32.87057
+  },
+  "guldarpi": {
+   "name": "Güldarpı",
+   "lat": 40.15632,
+   "lon": 33.01159
+  },
+  "gulhane": {
+   "name": "Gülhane",
+   "lat": 39.96409,
+   "lon": 32.84798
+  },
+  "gulveren": {
+   "name": "Gülveren",
+   "lat": 39.94257,
+   "lon": 32.89229
+  },
+  "gunesevler9": {
+   "name": "Güneşevler–Solfasol",
+   "lat": 39.97299,
+   "lon": 32.88795
+  },
+  "guzelkent": {
+   "name": "Güzelkent",
+   "lat": 39.99002,
+   "lon": 32.61024
+  },
+  "gzd": {
+   "name": "General Zeki Doğan",
+   "lat": 39.91755,
+   "lon": 32.91079
+  },
+  "hacettepe": {
+   "name": "Hacettepe Üniversitesi",
+   "lat": 39.86899,
+   "lon": 32.73118
+  },
+  "harikalar": {
+   "name": "Harikalar Diyarı",
+   "lat": 39.98217,
+   "lon": 32.59927
+  },
+  "harman": {
+   "name": "Harman",
+   "lat": 39.93485,
+   "lon": 32.90885
+  },
+  "hasanoglan": {
+   "name": "Hasanoğlan",
+   "lat": 39.98217,
+   "lon": 33.16388
+  },
+  "hastane1": {
+   "name": "Hastane",
+   "lat": 39.96911,
+   "lon": 32.78341
+  },
+  "hastane7": {
+   "name": "Hastaneler",
+   "lat": 39.93085,
+   "lon": 32.85905
+  },
+  "havaduragi": {
+   "name": "Havadurağı",
+   "lat": 39.94194,
+   "lon": 32.68825
+  },
+  "hipodrom": {
+   "name": "Hipodrom",
+   "lat": 39.94431,
+   "lon": 32.82755
+  },
+  "hipodrom75": {
+   "name": "75. Yıl Hipodromu",
+   "lat": 39.97503,
+   "lon": 32.68266
+  },
+  "huseyingazi": {
+   "name": "Hüseyingazi",
+   "lat": 39.93911,
+   "lon": 32.91044
+  },
+  "ilkbahar": {
+   "name": "İlkbahar",
+   "lat": 39.85653,
+   "lon": 32.85259
+  },
+  "incirli": {
+   "name": "İncirli",
+   "lat": 39.98349,
+   "lon": 32.83997
+  },
+  "inonu": {
+   "name": "İnönü",
+   "lat": 39.95355,
+   "lon": 32.71703
+  },
+  "iscibl": {
+   "name": "İşçi Blokları",
+   "lat": 39.89334,
+   "lon": 32.79825
+  },
+  "istanbulyolu": {
+   "name": "İstanbul Yolu",
+   "lat": 39.97997,
+   "lon": 32.65862
+  },
+  "ivedik": {
+   "name": "İvedik",
+   "lat": 39.95723,
+   "lon": 32.81704
+  },
+  "ivedikkoy": {
+   "name": "İvedikköy",
+   "lat": 39.99197,
+   "lon": 32.77272
+  },
+  "iveosb": {
+   "name": "İvedik OSB",
+   "lat": 39.9951,
+   "lon": 32.75322
+  },
+  "kafkas7": {
+   "name": "Kafkas",
+   "lat": 40.03956,
+   "lon": 32.85484
+  },
+  "kahramankazan": {
+   "name": "Kahramankazan",
+   "lat": 40.206,
+   "lon": 32.6806
+  },
+  "kaletepe": {
+   "name": "Kaletepe",
+   "lat": 39.98001,
+   "lon": 32.78602
+  },
+  "kanuni7": {
+   "name": "Kanuni",
+   "lat": 40.02603,
+   "lon": 32.85686
+  },
+  "karakaya7": {
+   "name": "Karakaya",
+   "lat": 40.04268,
+   "lon": 32.84239
+  },
+  "karaoglan": {
+   "name": "Karaoğlan",
+   "lat": 39.74027,
+   "lon": 32.82689
+  },
+  "karapurcek9": {
+   "name": "Karapürçek",
+   "lat": 39.96945,
+   "lon": 32.97221
+  },
+  "karsiyaka": {
+   "name": "Yahyalar",
+   "lat": 39.98874,
+   "lon": 32.77004
+  },
+  "karsiyakag": {
+   "name": "Karşıyaka Mahallesi",
+   "lat": 39.79192,
+   "lon": 32.79351
+  },
+  "kasalar": {
+   "name": "Kasalar",
+   "lat": 39.97021,
+   "lon": 32.83485
+  },
+  "kayas": {
+   "name": "Kayaş",
+   "lat": 39.91364,
+   "lon": 32.96588
+  },
+  "kazan": {
+   "name": "Kazan Soda Fabrikası",
+   "lat": 40.10276,
+   "lon": 32.50407
+  },
+  "keklik": {
+   "name": "Keklik Pınarı",
+   "lat": 39.86802,
+   "lon": 32.82211
+  },
+  "kirkkonaklar": {
+   "name": "Kırkkonaklar",
+   "lat": 39.88777,
+   "lon": 32.88865
+  },
+  "kislali1": {
+   "name": "Ahmet Taner Kışlalı",
+   "lat": 39.87626,
+   "lon": 32.68726
+  },
+  "kizilay": {
+   "name": "Kızılay",
+   "lat": 39.9206,
+   "lon": 32.85392
+  },
+  "kolayli": {
+   "name": "Esertepe",
+   "lat": 39.98937,
+   "lon": 32.84345
+  },
+  "kolej": {
+   "name": "Kolej",
+   "lat": 39.92338,
+   "lon": 32.86139
+  },
+  "konutkent": {
+   "name": "Konutkent",
+   "lat": 39.87867,
+   "lon": 32.67538
+  },
+  "koru": {
+   "name": "Koru",
+   "lat": 39.8874,
+   "lon": 32.68673
+  },
+  "kostence": {
+   "name": "Köstence",
+   "lat": 39.91691,
+   "lon": 32.95253
+  },
+  "kugulu": {
+   "name": "Kuğulu Park",
+   "lat": 39.90168,
+   "lon": 32.85994
+  },
+  "kurtulusa": {
+   "name": "Kurtuluş",
+   "lat": 39.92871,
+   "lon": 32.86974
+  },
+  "kurtulusb": {
+   "name": "Kurtuluş",
+   "lat": 39.92887,
+   "lon": 32.86847
+  },
+  "kuscagiz9": {
+   "name": "Kuşcağız",
+   "lat": 39.999,
+   "lon": 32.85054
+  },
+  "kuyubasi": {
+   "name": "Kuyubaşı",
+   "lat": 39.9904,
+   "lon": 32.87545
+  },
+  "kuzeyankara": {
+   "name": "Kuzey Ankara",
+   "lat": 40.00872,
+   "lon": 32.89043
+  },
+  "lalahan": {
+   "name": "Lalahan",
+   "lat": 39.97061,
+   "lon": 33.11712
+  },
+  "lale": {
+   "name": "Lale",
+   "lat": 39.96143,
+   "lon": 32.59895
+  },
+  "macunkoy": {
+   "name": "Macunköy",
+   "lat": 39.9719,
+   "lon": 32.76651
+  },
+  "malazgirt": {
+   "name": "Malazgirt",
+   "lat": 39.8725,
+   "lon": 32.83136
+  },
+  "malazgirtL": {
+   "name": "Malazgirt",
+   "lat": 39.95171,
+   "lon": 32.56235
+  },
+  "malikoy": {
+   "name": "Malıköy",
+   "lat": 39.78855,
+   "lon": 32.38971
+  },
+  "maltepe": {
+   "name": "Maltepe",
+   "lat": 39.93211,
+   "lon": 32.84309
+  },
+  "mamak": {
+   "name": "Mamak",
+   "lat": 39.93143,
+   "lon": 32.91127
+  },
+  "marsandiz": {
+   "name": "Marşandiz",
+   "lat": 39.93426,
+   "lon": 32.77863
+  },
+  "mavigol": {
+   "name": "Mavi Göl",
+   "lat": 39.92201,
+   "lon": 32.98886
+  },
+  "mebs": {
+   "name": "MEBS Komutanlığı",
+   "lat": 39.94456,
+   "lon": 32.90723
+  },
+  "mecidiye": {
+   "name": "Mecidiye",
+   "lat": 39.98375,
+   "lon": 32.87538
+  },
+  "mesa": {
+   "name": "Mesa",
+   "lat": 39.97176,
+   "lon": 32.70313
+  },
+  "meteoroloji": {
+   "name": "Meteoroloji",
+   "lat": 39.96643,
+   "lon": 32.8638
+  },
+  "millikut": {
+   "name": "Millî Kütüphane",
+   "lat": 39.91537,
+   "lon": 32.82801
+  },
+  "misket": {
+   "name": "Misket",
+   "lat": 39.92645,
+   "lon": 32.91746
+  },
+  "mitmsb": {
+   "name": "MİT–MSB Yerleşkesi",
+   "lat": 39.91122,
+   "lon": 32.67686
+  },
+  "mogan": {
+   "name": "Mogan",
+   "lat": 39.7826,
+   "lon": 32.78743
+  },
+  "msblojman": {
+   "name": "MSB Lojmanları",
+   "lat": 39.9329,
+   "lon": 32.67045
+  },
+  "mta": {
+   "name": "MTA",
+   "lat": 39.90899,
+   "lon": 32.79632
+  },
+  "muradiye9": {
+   "name": "Muradiye",
+   "lat": 39.97165,
+   "lon": 32.96335
+  },
+  "mutlukent": {
+   "name": "Beysukent",
+   "lat": 39.88073,
+   "lon": 32.71182
+  },
+  "natoyolu": {
+   "name": "Natoyolu",
+   "lat": 39.89271,
+   "lon": 32.93297
+  },
+  "necatibey": {
+   "name": "Necatibey",
+   "lat": 39.9149,
+   "lon": 32.84438
+  },
+  "odtu": {
+   "name": "ODTÜ",
+   "lat": 39.90845,
+   "lon": 32.78457
+  },
+  "odtum": {
+   "name": "ODTÜ Merkez",
+   "lat": 39.89211,
+   "lon": 32.78319
+  },
+  "odtutk": {
+   "name": "ODTÜ Teknokent",
+   "lat": 39.8965,
+   "lon": 32.7745
+  },
+  "ogulbey": {
+   "name": "Oğulbey",
+   "lat": 39.68705,
+   "lon": 32.81746
+  },
+  "oguzlarL": {
+   "name": "Oğuzlar",
+   "lat": 39.94843,
+   "lon": 32.60532
+  },
+  "onder": {
+   "name": "Önder",
+   "lat": 39.9581,
+   "lon": 32.91235
+  },
+  "optimum": {
+   "name": "Optimum",
+   "lat": 39.96606,
+   "lon": 32.63619
+  },
+  "oran": {
+   "name": "Oran Şehri",
+   "lat": 39.84867,
+   "lon": 32.82742
+  },
+  "osmanliL": {
+   "name": "Osmanlı",
+   "lat": 39.94976,
+   "lon": 32.59152
+  },
+  "ostim": {
+   "name": "Ostim",
+   "lat": 39.97048,
+   "lon": 32.74571
+  },
+  "ostimosb": {
+   "name": "Ostim OSB",
+   "lat": 39.97915,
+   "lon": 32.74184
+  },
+  "ovacik": {
+   "name": "Ovacık",
+   "lat": 40.01933,
+   "lon": 32.84765
+  },
+  "ovacik7": {
+   "name": "Ovacık",
+   "lat": 40.00429,
+   "lon": 32.82351
+  },
+  "ovecler": {
+   "name": "Öveçler",
+   "lat": 39.8863,
+   "lon": 32.82552
+  },
+  "ozgunes": {
+   "name": "Özgüneş",
+   "lat": 39.95188,
+   "lon": 32.64917
+  },
+  "pamuklar": {
+   "name": "Pamuklar",
+   "lat": 39.98042,
+   "lon": 32.81597
+  },
+  "pinarbasiL": {
+   "name": "Pınarbaşı",
+   "lat": 39.94842,
+   "lon": 32.56976
+  },
+  "plevne": {
+   "name": "Plevne",
+   "lat": 39.96709,
+   "lon": 32.59834
+  },
+  "polatli": {
+   "name": "Polatlı",
+   "lat": 39.58582,
+   "lon": 32.14208
+  },
+  "poyraz": {
+   "name": "Poyraz",
+   "lat": 39.71098,
+   "lon": 32.2881
+  },
+  "roketsan": {
+   "name": "Roketsan",
+   "lat": 39.93466,
+   "lon": 33.20847
+  },
+  "sahap": {
+   "name": "Şahap Gürler",
+   "lat": 39.90729,
+   "lon": 32.95327
+  },
+  "sahintepe": {
+   "name": "Şahintepe",
+   "lat": 39.91876,
+   "lon": 32.91911
+  },
+  "saimekadin": {
+   "name": "Saimekadın",
+   "lat": 39.9376,
+   "lon": 32.89465
+  },
+  "sanatoryum": {
+   "name": "Sanatoryum",
+   "lat": 40.00368,
+   "lon": 32.8534
+  },
+  "sancak": {
+   "name": "Sancak",
+   "lat": 39.8692,
+   "lon": 32.86811
+  },
+  "sapka": {
+   "name": "Şapka Devrimi",
+   "lat": 39.97107,
+   "lon": 32.6093
+  },
+  "saraykoy": {
+   "name": "Sarayköy",
+   "lat": 40.07026,
+   "lon": 32.92235
+  },
+  "saraysb": {
+   "name": "Saray OSB-2",
+   "lat": 40.0618,
+   "lon": 32.6072
+  },
+  "saraysb1": {
+   "name": "Saray OSB-1",
+   "lat": 40.0365,
+   "lon": 32.6105
+  },
+  "sasmaz": {
+   "name": "Şaşmaz",
+   "lat": 39.94668,
+   "lon": 32.71039
+  },
+  "sazpinari": {
+   "name": "Sazpınarı",
+   "lat": 39.96197,
+   "lon": 32.56482
+  },
+  "sdhL": {
+   "name": "Sincan Devlet Hastanesi",
+   "lat": 39.98175,
+   "lon": 32.56965
+  },
+  "sehitler": {
+   "name": "Şehitler",
+   "lat": 39.99679,
+   "lon": 32.86147
+  },
+  "sekerfab": {
+   "name": "Şeker Fabrikası",
+   "lat": 39.96305,
+   "lon": 32.65386
+  },
+  "sentepe": {
+   "name": "Şentepe",
+   "lat": 39.98308,
+   "lon": 32.80179
+  },
+  "sentepeG": {
+   "name": "Şentepe Teleferik",
+   "lat": 39.9906,
+   "lon": 32.7999
+  },
+  "sentepeGM": {
+   "name": "Şentepe Metro",
+   "lat": 39.9839,
+   "lon": 32.8019
+  },
+  "serhat": {
+   "name": "Serhat",
+   "lat": 39.98371,
+   "lon": 32.75579
+  },
+  "seyfid": {
+   "name": "Seyfi Demirsoy",
+   "lat": 39.96206,
+   "lon": 32.89015
+  },
+  "seyhsamil": {
+   "name": "Şeyh Şamil",
+   "lat": 39.99976,
+   "lon": 32.62217
+  },
+  "sihhiye": {
+   "name": "Sıhhiye / Yenişehir",
+   "lat": 39.92897,
+   "lon": 32.85504
+  },
+  "sincan": {
+   "name": "Sincan",
+   "lat": 39.96441,
+   "lon": 32.58415
+  },
+  "sirintepe": {
+   "name": "Şirintepe",
+   "lat": 39.91139,
+   "lon": 32.92451
+  },
+  "siteler": {
+   "name": "Siteler",
+   "lat": 39.96078,
+   "lon": 32.89689
+  },
+  "sogutozu": {
+   "name": "Söğütözü",
+   "lat": 39.91096,
+   "lon": 32.80801
+  },
+  "sokullu": {
+   "name": "Sokullu",
+   "lat": 39.89655,
+   "lon": 32.8359
+  },
+  "solfasol": {
+   "name": "Hacı Bayram Veli",
+   "lat": 39.97892,
+   "lon": 32.90549
+  },
+  "sosb": {
+   "name": "Sincan OSB",
+   "lat": 39.97627,
+   "lon": 32.55013
+  },
+  "sunlu": {
+   "name": "Sünlü",
+   "lat": 40.18275,
+   "lon": 33.02208
+  },
+  "tarim": {
+   "name": "Tarım Bakanlığı-Danıştay",
+   "lat": 39.90702,
+   "lon": 32.75008
+  },
+  "taurus": {
+   "name": "Taurus",
+   "lat": 39.88888,
+   "lon": 32.81258
+  },
+  "tedk": {
+   "name": "TED Koleji",
+   "lat": 39.82732,
+   "lon": 32.77606
+  },
+  "temelli": {
+   "name": "Temelli",
+   "lat": 39.73073,
+   "lon": 32.34891
+  },
+  "tevfiksaglam": {
+   "name": "Tevfik Sağlam",
+   "lat": 39.97883,
+   "lon": 32.83803
+  },
+  "torekent": {
+   "name": "OSB-Törekent",
+   "lat": 39.98761,
+   "lon": 32.55877
+  },
+  "trt": {
+   "name": "TRT",
+   "lat": 39.84882,
+   "lon": 32.84056
+  },
+  "turgutozal": {
+   "name": "Turgut Özal",
+   "lat": 39.98998,
+   "lon": 32.70886
+  },
+  "turkobasi": {
+   "name": "Türkobası",
+   "lat": 39.82722,
+   "lon": 32.41224
+  },
+  "turkuaz": {
+   "name": "Turkuaz",
+   "lat": 39.81297,
+   "lon": 32.56923
+  },
+  "tusas": {
+   "name": "TUSAŞ",
+   "lat": 40.07529,
+   "lon": 32.59422
+  },
+  "tuzlucayir": {
+   "name": "Tuzluçayır",
+   "lat": 39.92339,
+   "lon": 32.90345
+  },
+  "ufuktepe": {
+   "name": "Ufuktepe",
+   "lat": 40.01464,
+   "lon": 32.8581
+  },
+  "ulubey": {
+   "name": "Ulubey",
+   "lat": 39.96348,
+   "lon": 32.90869
+  },
+  "ulus": {
+   "name": "Ulus",
+   "lat": 39.93925,
+   "lon": 32.85067
+  },
+  "umitkoy": {
+   "name": "Ümitköy",
+   "lat": 39.9049,
+   "lon": 32.70893
+  },
+  "universiteler": {
+   "name": "Üniversiteler",
+   "lat": 39.77547,
+   "lon": 32.82147
+  },
+  "uregil": {
+   "name": "Üreğil",
+   "lat": 39.92246,
+   "lon": 32.93214
+  },
+  "uregilmb": {
+   "name": "Üreğil Millet Bahçesi",
+   "lat": 39.90209,
+   "lon": 32.94378
+  },
+  "yakacik": {
+   "name": "Yakacık",
+   "lat": 39.98787,
+   "lon": 32.86858
+  },
+  "yapoyak": {
+   "name": "Yapracık OYAK",
+   "lat": 39.87425,
+   "lon": 32.59655
+  },
+  "yapracik": {
+   "name": "Yapracık Köyü",
+   "lat": 39.86363,
+   "lon": 32.58462
+  },
+  "yasg": {
+   "name": "Yaşamkent Giriş",
+   "lat": 39.87262,
+   "lon": 32.64799
+  },
+  "yasm": {
+   "name": "Yaşamkent Merkez",
+   "lat": 39.86084,
+   "lon": 32.64417
+  },
+  "yassit1": {
+   "name": "Yaşamkent Siteler",
+   "lat": 39.848,
+   "lon": 32.649
+  },
+  "yayla": {
+   "name": "Yayla",
+   "lat": 39.99704,
+   "lon": 32.81998
+  },
+  "ybati": {
+   "name": "Yeni Batı",
+   "lat": 39.96886,
+   "lon": 32.69378
+  },
+  "ybu": {
+   "name": "Yıldırım Beyazıt Üniversitesi",
+   "lat": 40.13071,
+   "lon": 32.95315
+  },
+  "yemreG": {
+   "name": "Yunus Emre",
+   "lat": 39.9696,
+   "lon": 32.8083
+  },
+  "yenibaglica": {
+   "name": "Yeni Bağlıca",
+   "lat": 39.89357,
+   "lon": 32.62951
+  },
+  "yenidogan": {
+   "name": "Yenidoğan",
+   "lat": 39.68789,
+   "lon": 32.24607
+  },
+  "yenimahalle": {
+   "name": "Yenimahalle",
+   "lat": 39.96147,
+   "lon": 32.80536
+  },
+  "yesiltepe9": {
+   "name": "Yeşiltepe",
+   "lat": 39.99759,
+   "lon": 32.89502
+  },
+  "yildirim": {
+   "name": "Yıldırım",
+   "lat": 39.9323,
+   "lon": 32.70478
+  },
+  "yildirimb": {
+   "name": "Yıldırımbeyazıt",
+   "lat": 40.17969,
+   "lon": 32.67084
+  },
+  "yildizF": {
+   "name": "Yıldız",
+   "lat": 39.8796,
+   "lon": 32.8614
+  },
+  "yildiztepe9": {
+   "name": "Yıldıztepe",
+   "lat": 39.97798,
+   "lon": 32.89665
+  },
+  "yk1": {
+   "name": "Yenikent-1",
+   "lat": 40.00311,
+   "lon": 32.52695
+  },
+  "yk2": {
+   "name": "Yenikent-2",
+   "lat": 40.02081,
+   "lon": 32.51607
+  },
+  "yukseltepe9": {
+   "name": "Yükseltepe",
+   "lat": 40.01595,
+   "lon": 32.80413
+  },
+  "yukyurtcu": {
+   "name": "Yukarıyurtçu",
+   "lat": 39.82314,
+   "lon": 32.55522
+  },
+  "yuzuncuyil": {
+   "name": "Yüzüncüyıl",
+   "lat": 39.89581,
+   "lon": 32.8061
+  },
+  "ziraat": {
+   "name": "Ziraat Fakültesi",
+   "lat": 39.9605,
+   "lon": 32.8528
+  },
+  "kazanyolu": {
+   "name": "Kazan Yolu",
+   "lat": 39.98996,
+   "lon": 32.54528
+  },
+  "ahmetcicek": {
+   "name": "Ahmet Çiçek Lisesi",
+   "lat": 40.0082,
+   "lon": 32.52692
+  },
+  "iksan": {
+   "name": "İksan Lisesi",
+   "lat": 40.01184,
+   "lon": 32.53104
+  },
+  "ekim29": {
+   "name": "29 Ekim",
+   "lat": 40.01744,
+   "lon": 32.53077
+  },
+  "menderesy": {
+   "name": "Menderes",
+   "lat": 40.01946,
+   "lon": 32.52349
+  },
+  "sanayisitesi": {
+   "name": "Sanayi Sitesi",
+   "lat": 40.02079,
+   "lon": 32.50763
+  },
+  "fevzicakmak": {
+   "name": "Fevzi Çakmak",
+   "lat": 40.01528,
+   "lon": 32.50405
+  },
+  "vuralbaylan": {
+   "name": "Vural Baylan",
+   "lat": 40.01028,
+   "lon": 32.50075
+  },
+  "bucuk": {
+   "name": "Bucuk",
+   "lat": 40.00649,
+   "lon": 32.50794
+  },
+  "yasemin": {
+   "name": "Yasemin Parkı",
+   "lat": 40.00328,
+   "lon": 32.51495
+  },
+  "mustafakemaly": {
+   "name": "Mustafa Kemal",
+   "lat": 39.99932,
+   "lon": 32.52038
+  },
+  "inonuy": {
+   "name": "İnönü",
+   "lat": 39.99691,
+   "lon": 32.52623
+  },
+  "nasuhakar": {
+   "name": "Nasuh Akar",
+   "lat": 39.90896,
+   "lon": 32.82462
+  },
+  "oguzlar6": {
+   "name": "Oğuzlar",
+   "lat": 39.90271,
+   "lon": 32.82237
+  },
+  "altinova9": {
+   "lat": 40.06809,
+   "lon": 32.97411,
+   "name": "Altınova"
+  },
+  "cubukcum": {
+   "lat": 40.22503,
+   "lon": 33.03449,
+   "name": "Cumhuriyet"
+  },
+  "yesiltepe4": {
+   "lat": 40.1358,
+   "lon": 33.08912,
+   "name": "Yeşiltepe"
+  },
+  "bahcelg": {
+   "lat": 39.7864,
+   "lon": 32.815,
+   "name": "Bahçelievler"
+  },
+  "orencikg": {
+   "lat": 39.7811,
+   "lon": 32.8371,
+   "name": "Örencik"
+  },
+  "yesilbayir": {
+   "lat": 39.9039,
+   "lon": 32.96241,
+   "name": "Yeşilbayır"
+  },
+  "yesilbayird": {
+   "lat": 39.90393,
+   "lon": 32.97445,
+   "name": "Küçük Kayaş"
+  },
+  "yenibayindir": {
+   "lat": 39.8996,
+   "lon": 32.98185,
+   "name": "Yeni Bayındır"
+  },
+  "baglum": {
+   "lat": 40.05328,
+   "lon": 32.84134,
+   "name": "Bağlum"
+  },
+  "ahielvanc": {
+   "lat": 39.9487,
+   "lon": 32.62731,
+   "name": "Ahi Elvan Caddesi"
+  },
+  "orucgazi": {
+   "lat": 39.93932,
+   "lon": 32.60469,
+   "name": "Oruç Gazi"
+  },
+  "saraycikt": {
+   "lat": 39.9366,
+   "lon": 32.59494,
+   "name": "Saraycık TOKİ"
+  },
+  "saraycik": {
+   "lat": 39.93962,
+   "lon": 32.57754,
+   "name": "Saraycık"
+  },
+  "yenipecenek": {
+   "lat": 39.91626,
+   "lon": 32.56717,
+   "name": "Yenipeçenek"
+  },
+  "cakir5": {
+   "lat": 39.98982,
+   "lon": 32.69469,
+   "name": "Çakırlar"
+  },
+  "cumhur5": {
+   "lat": 39.98917,
+   "lon": 32.66258,
+   "name": "Cumhuriyet Mahallesi"
+  },
+  "goksu5": {
+   "lat": 39.99896,
+   "lon": 32.64376,
+   "name": "Göksu"
+  },
+  "orhank9": {
+   "lat": 39.9696,
+   "lon": 32.9272,
+   "name": "Orhan Kemal"
+  },
+  "feridun9": {
+   "lat": 39.9696,
+   "lon": 32.9383,
+   "name": "Feridun Çelik"
+  },
+  "pursakg": {
+   "lat": 40.0312,
+   "lon": 32.90372,
+   "name": "Pursaklar Güney"
+  },
+  "pursakk": {
+   "lat": 40.04365,
+   "lon": 32.90511,
+   "name": "Pursaklar Kuzey"
+  },
+  "peyami5": {
+   "lat": 39.91887,
+   "lon": 32.89495,
+   "name": "Peyami Safa"
+  },
+  "pinarbasi11": {
+   "lat": 39.93635,
+   "lon": 32.5726,
+   "name": "Pınarbaşı"
+  },
+  "satikadin": {
+   "lat": 40.19752,
+   "lon": 32.67843,
+   "name": "Satıkadın"
+  },
+  "mehmetakif4": {
+   "lat": 39.9348,
+   "lon": 32.64729,
+   "name": "Mehmet Akif Ersoy"
+  },
+  "hikmetozer4": {
+   "lat": 39.93452,
+   "lon": 32.65616,
+   "name": "Şehit Hikmet Özer"
+  },
+  "agustos4": {
+   "lat": 39.94175,
+   "lon": 32.65955,
+   "name": "30 Ağustos"
+  },
+  "kubilayG": {
+   "lat": 39.9962,
+   "lon": 32.8062,
+   "name": "Şehit Kubilay"
+  },
+  "cobanogluG": {
+   "lat": 40.0072,
+   "lon": 32.804,
+   "name": "Murat Çobanoğlu"
+  },
+  "beytepe12": {
+   "lat": 39.85512,
+   "lon": 32.73288,
+   "name": "Beytepe Köyü"
+  },
+  "orhangazi12": {
+   "lat": 39.85335,
+   "lon": 32.72315,
+   "name": "Orhangazi"
+  },
+  "yavuz12": {
+   "lat": 39.83807,
+   "lon": 32.72134,
+   "name": "Yavuz Sultan Selim"
+  },
+  "ahlat12": {
+   "lat": 39.83263,
+   "lon": 32.73187,
+   "name": "Ahlatlıbel"
+  },
+  "kizilcasar12": {
+   "lat": 39.82586,
+   "lon": 32.72679,
+   "name": "Kızılcaşar"
+  },
+  "atilim12": {
+   "lat": 39.8177,
+   "lon": 32.71986,
+   "name": "Atılım Üniversitesi"
+  },
+  "baglar12": {
+   "lat": 39.81306,
+   "lon": 32.71105,
+   "name": "Bağlar"
+  },
+  "incek12": {
+   "lat": 39.80678,
+   "lon": 32.70025,
+   "name": "İncek"
+  },
+  "turkozu13": {
+   "lat": 39.91178,
+   "lon": 32.88968,
+   "name": "Türközü"
+  },
+  "mutlu13": {
+   "lat": 39.91036,
+   "lon": 32.90125,
+   "name": "Mutlu"
+  },
+  "yunusemre14": {
+   "lat": 40.03075,
+   "lon": 32.88717,
+   "name": "Yunus Emre"
+  },
+  "kafile14": {
+   "lat": 40.03679,
+   "lon": 32.8797,
+   "name": "Gazel"
+  },
+  "cagatay14": {
+   "lat": 40.04166,
+   "lon": 32.88517,
+   "name": "Çağatay"
+  },
+  "mimarsinan14": {
+   "lat": 40.04626,
+   "lon": 32.89181,
+   "name": "Mimar Sinan"
+  },
+  "beylerbeyi14": {
+   "lat": 40.04855,
+   "lon": 32.89866,
+   "name": "Beylerbeyi"
+  },
+  "yildizcad3": {
+   "lat": 39.96784,
+   "lon": 32.9216,
+   "name": "Yıldız Caddesi"
+  },
+  "ogretmen3": {
+   "lat": 39.97372,
+   "lon": 32.90732,
+   "name": "Öğretmenler Parkı"
+  },
+  "altay11": {
+   "lat": 39.96975,
+   "lon": 32.64216,
+   "name": "Altay"
+  },
+  "osmanavci11": {
+   "lat": 39.97266,
+   "lon": 32.6494,
+   "name": "Şehit Osman Avcı"
+  },
+  "goksup11": {
+   "lat": 39.99236,
+   "lon": 32.64488,
+   "name": "Göksu Parkı"
+  },
+  "susuzg11": {
+   "lat": 40.01162,
+   "lon": 32.64555,
+   "name": "Susuz Güney"
+  },
+  "susuz11": {
+   "lat": 40.0193,
+   "lon": 32.65531,
+   "name": "Susuz"
+  },
+  "kosk6": {
+   "name": "Köşk",
+   "lat": 40.00657,
+   "lon": 32.87953
+  },
+  "bademlik6": {
+   "name": "Bademlik",
+   "lat": 40.01278,
+   "lon": 32.87322
+  },
+  "saray3": {
+   "lat": 40.07253,
+   "lon": 32.94523,
+   "name": "Saray"
+  },
+  "yaylatepe": {
+   "lat": 39.9918,
+   "lon": 32.823,
+   "name": "Yayla Tepesi"
+  },
+  "yukesertepe": {
+   "lat": 39.9925,
+   "lon": 32.8325,
+   "name": "Yukarı Esertepe"
+  },
+  "altiagac": {
+   "lat": 39.9422,
+   "lon": 32.92,
+   "name": "Altıağaç"
+  },
+  "karaagac": {
+   "lat": 39.9398,
+   "lon": 32.9245,
+   "name": "Karaağaç"
+  },
+  "murseluluc": {
+   "lat": 39.8686,
+   "lon": 32.836,
+   "name": "Mürsel Uluç"
+  },
+  "dikmentepe": {
+   "lat": 39.8624,
+   "lon": 32.8302,
+   "name": "Dikmen Tepe"
+  },
+  "forum6": {
+   "name": "Ankara Forum",
+   "lat": 40.01349,
+   "lon": 32.82651
+  },
+  "avcilar9": {
+   "name": "Avcılar",
+   "lat": 39.98876,
+   "lon": 32.7833
+  },
+  "kubilay9": {
+   "name": "Şentepe Doğu",
+   "lat": 39.9898,
+   "lon": 32.8011
+  },
+  "esertepe9": {
+   "name": "Keçiören Batı",
+   "lat": 40.0045,
+   "lon": 32.8343
+  },
+  "yesiloz9": {
+   "name": "Yeşilöz",
+   "lat": 39.98624,
+   "lon": 32.896
+  },
+  "besik9": {
+   "name": "Beşikkaya Güney",
+   "lat": 39.96792,
+   "lon": 32.95006
+  },
+  "cankiri2": {
+   "name": "Çankırı Caddesi",
+   "lat": 39.94696,
+   "lon": 32.8553
+  },
+  "ulusM": {
+   "name": "Ulus",
+   "lat": 39.94065,
+   "lon": 32.8544
+  },
+  "denizciler": {
+   "name": "Denizciler",
+   "lat": 39.9364,
+   "lon": 32.85823
+  },
+  "hamamonu": {
+   "name": "Hamamönü",
+   "lat": 39.93358,
+   "lon": 32.86586
+  },
+  "ulucanlar": {
+   "name": "Ulucanlar",
+   "lat": 39.93693,
+   "lon": 32.87293
+  },
+  "anitkabir": {
+   "name": "Anıt",
+   "lat": 39.92125,
+   "lon": 32.83561
+  },
+  "bahceli6": {
+   "name": "Yukarı Bahçelievler",
+   "lat": 39.9279,
+   "lon": 32.8313
+  },
+  "iskitler": {
+   "name": "İskitler",
+   "lat": 39.95432,
+   "lon": 32.84338
+  },
+  "mayis6": {
+   "name": "19 Mayıs",
+   "lat": 39.98819,
+   "lon": 32.85033
+  },
+  "tepe6": {
+   "name": "Tepebaşı",
+   "lat": 39.98683,
+   "lon": 32.86105
+  },
+  "turkkizilayi": {
+   "lat": 39.94506,
+   "lon": 32.6763,
+   "name": "Türkkızılayı"
+  }
+ },
+ "lines": {
+  "A": {
+   "top_kmh": 80,
+   "cars": 3,
+   "train_capacity": 680,
+   "stop_s": 30,
+   "average_kmh_before": 34,
+   "stops": [
+    [
+     "odtum",
+     0.0
+    ],
+    [
+     "iscibl",
+     1.538
+    ],
+    [
+     "cansera",
+     3.021
+    ],
+    [
+     "sogutozu",
+     3.971
+    ],
+    [
+     "asti",
+     5.137
+    ],
+    [
+     "emek",
+     5.777
+    ],
+    [
+     "bahcelievler",
+     6.866
+    ],
+    [
+     "besevler",
+     7.697
+    ],
+    [
+     "anadolu",
+     8.561
+    ],
+    [
+     "maltepe",
+     9.202
+    ],
+    [
+     "demirtepe",
+     10.094
+    ],
+    [
+     "kizilay",
+     10.956
+    ],
+    [
+     "kolej",
+     11.733
+    ],
+    [
+     "kurtulusa",
+     12.741
+    ],
+    [
+     "dikimevi",
+     13.664
+    ],
+    [
+     "abidinpasa",
+     14.701
+    ],
+    [
+     "asikveysel",
+     15.5
+    ],
+    [
+     "tuzlucayir",
+     16.177
+    ],
+    [
+     "gzd",
+     17.097
+    ],
+    [
+     "fahri",
+     17.911
+    ],
+    [
+     "cengizhan",
+     19.215
+    ],
+    [
+     "aksemsettin",
+     19.977
+    ],
+    [
+     "natoyolu",
+     20.825
+    ],
+    [
+     "uregilmb",
+     22.519
+    ],
+    [
+     "sahap",
+     23.586
+    ],
+    [
+     "kayas",
+     24.929
+    ]
+   ]
+  },
+  "M1": {
+   "top_kmh": 80,
+   "cars": 6,
+   "train_capacity": 1240,
+   "stop_s": 30,
+   "average_kmh_before": 41,
+   "stops": [
+    [
+     "dodurga1",
+     0.0
+    ],
+    [
+     "yassit1",
+     1.593
+    ],
+    [
+     "yasm",
+     3.155
+    ],
+    [
+     "yasg",
+     4.64
+    ],
+    [
+     "konutkent",
+     7.195
+    ],
+    [
+     "koru",
+     8.641
+    ],
+    [
+     "cayyolu",
+     9.944
+    ],
+    [
+     "umitkoy",
+     11.776
+    ],
+    [
+     "beytepe",
+     13.906
+    ],
+    [
+     "tarim",
+     15.503
+    ],
+    [
+     "bilkent",
+     16.899
+    ],
+    [
+     "odtu",
+     18.672
+    ],
+    [
+     "mta",
+     19.767
+    ],
+    [
+     "sogutozu",
+     20.71
+    ],
+    [
+     "millikut",
+     22.505
+    ],
+    [
+     "necatibey",
+     24.075
+    ],
+    [
+     "kizilay",
+     25.231
+    ],
+    [
+     "sihhiye",
+     26.2
+    ],
+    [
+     "ulus",
+     27.446
+    ],
+    [
+     "akm",
+     28.283
+    ],
+    [
+     "akkopru",
+     29.678
+    ],
+    [
+     "ivedik",
+     31.367
+    ],
+    [
+     "yenimahalle",
+     32.514
+    ],
+    [
+     "demetevler",
+     33.661
+    ],
+    [
+     "hastane1",
+     34.689
+    ],
+    [
+     "macunkoy",
+     36.28
+    ],
+    [
+     "ostim",
+     38.157
+    ],
+    [
+     "batikent",
+     39.892
+    ],
+    [
+     "batimerkez",
+     40.665
+    ],
+    [
+     "mesa",
+     41.977
+    ],
+    [
+     "botanik",
+     43.4
+    ],
+    [
+     "istanbulyolu",
+     46.287
+    ],
+    [
+     "eryaman12",
+     47.562
+    ],
+    [
+     "eryaman5",
+     49.312
+    ],
+    [
+     "devletmh",
+     50.522
+    ],
+    [
+     "harikalar",
+     51.797
+    ],
+    [
+     "fatih",
+     52.914
+    ],
+    [
+     "gop",
+     53.879
+    ],
+    [
+     "torekent",
+     55.242
+    ],
+    [
+     "kazanyolu",
+     56.436
+    ],
+    [
+     "yk1",
+     58.587
+    ]
+   ]
+  },
+  "M2": {
+   "top_kmh": 80,
+   "cars": 3,
+   "train_capacity": 620,
+   "stop_s": 30,
+   "average_kmh_before": 41,
+   "stops": [
+    [
+     "forum",
+     0.0
+    ],
+    [
+     "ovacik",
+     1.205
+    ],
+    [
+     "ufuktepe",
+     2.88
+    ],
+    [
+     "sanatoryum",
+     4.301
+    ],
+    [
+     "sehitler",
+     6.685
+    ],
+    [
+     "dutluk",
+     7.73
+    ],
+    [
+     "kuyubasi",
+     8.999
+    ],
+    [
+     "mecidiye",
+     9.829
+    ],
+    [
+     "belediye",
+     10.858
+    ],
+    [
+     "meteoroloji",
+     12.373
+    ],
+    [
+     "diskapi",
+     13.887
+    ],
+    [
+     "aski",
+     15.358
+    ],
+    [
+     "akm",
+     15.989
+    ],
+    [
+     "gar",
+     16.994
+    ],
+    [
+     "adliye",
+     17.92
+    ],
+    [
+     "kizilay",
+     19.205
+    ],
+    [
+     "esat",
+     20.809
+    ],
+    [
+     "kugulu",
+     22.324
+    ],
+    [
+     "dikmenvadisi",
+     23.942
+    ],
+    [
+     "cetinemec",
+     25.158
+    ],
+    [
+     "ovecler",
+     26.502
+    ],
+    [
+     "dikmen",
+     27.601
+    ],
+    [
+     "malazgirt",
+     29.528
+    ],
+    [
+     "keklik",
+     30.489
+    ],
+    [
+     "akpinar",
+     31.708
+    ],
+    [
+     "ataturksitesi",
+     32.907
+    ],
+    [
+     "oran",
+     34.411
+    ],
+    [
+     "trt",
+     35.744
+    ],
+    [
+     "ilkbahar",
+     37.739
+    ],
+    [
+     "sancak",
+     39.727
+    ],
+    [
+     "birlikM",
+     41.371
+    ],
+    [
+     "kirkkonaklar",
+     42.609
+    ]
+   ]
+  },
+  "M3": {
+   "top_kmh": 120,
+   "cars": 6,
+   "train_capacity": 1245,
+   "stop_s": 30,
+   "average_kmh_before": 68,
+   "stops": [
+    [
+     "gar",
+     0.0
+    ],
+    [
+     "hastane7",
+     1.529
+    ],
+    [
+     "demirb",
+     4.096
+    ],
+    [
+     "siteler",
+     6.642
+    ],
+    [
+     "gunesevler9",
+     8.499
+    ],
+    [
+     "kuyubasi",
+     10.869
+    ],
+    [
+     "kuzeyankara",
+     13.235
+    ],
+    [
+     "pursakg",
+     15.978
+    ],
+    [
+     "pursakk",
+     17.369
+    ],
+    [
+     "saraykoy",
+     21.612
+    ],
+    [
+     "saray3",
+     23.614
+    ],
+    [
+     "fuar",
+     25.629
+    ],
+    [
+     "esenboga",
+     29.967
+    ],
+    [
+     "ybu",
+     34.58
+    ]
+   ],
+   "turn_s": {
+    "esenboga": 90
+   }
+  },
+  "AX": {
+   "top_kmh": 120,
+   "cars": 3,
+   "train_capacity": 620,
+   "stop_s": 60,
+   "average_kmh_before": 93,
+   "stops": [
+    [
+     "gar",
+     0.0
+    ],
+    [
+     "kuyubasi",
+     10.869
+    ],
+    [
+     "esenboga",
+     29.967
+    ]
+   ]
+  },
+  "M4": {
+   "top_kmh": 100,
+   "cars": 3,
+   "train_capacity": 620,
+   "stop_s": 30,
+   "average_kmh_before": 55,
+   "stops": [
+    [
+     "konutkent",
+     0.0
+    ],
+    [
+     "baskentu",
+     1.934
+    ],
+    [
+     "baglica",
+     3.728
+    ],
+    [
+     "ahimesut",
+     5.261
+    ],
+    [
+     "alsancak",
+     7.546
+    ],
+    [
+     "ahielvan",
+     9.528
+    ],
+    [
+     "eryaman",
+     11.73
+    ],
+    [
+     "sapka",
+     14.4
+    ],
+    [
+     "devletmh",
+     16.261
+    ],
+    [
+     "guzelkent",
+     17.26
+    ],
+    [
+     "seyhsamil",
+     18.805
+    ],
+    [
+     "atamh",
+     20.355
+    ],
+    [
+     "saraysb1",
+     23.158
+    ],
+    [
+     "saraysb",
+     26.274
+    ],
+    [
+     "tusas",
+     28.274
+    ]
+   ]
+  },
+  "M5": {
+   "top_kmh": 100,
+   "cars": 3,
+   "train_capacity": 620,
+   "stop_s": 30,
+   "average_kmh_before": 50,
+   "stops": [
+    [
+     "seyhsamil",
+     0.0
+    ],
+    [
+     "goksu5",
+     1.952
+    ],
+    [
+     "cumhur5",
+     4.105
+    ],
+    [
+     "cakir5",
+     6.981
+    ],
+    [
+     "turgutozal",
+     8.192
+    ],
+    [
+     "c1940",
+     10.055
+    ],
+    [
+     "batikent",
+     11.814
+    ],
+    [
+     "inonu",
+     13.699
+    ],
+    [
+     "sasmaz",
+     14.712
+    ],
+    [
+     "havaduragi",
+     16.698
+    ],
+    [
+     "msblojman",
+     18.592
+    ],
+    [
+     "mitmsb",
+     21.418
+    ],
+    [
+     "umitkoy",
+     24.605
+    ],
+    [
+     "beysukent",
+     26.416
+    ],
+    [
+     "mutlukent",
+     27.567
+    ],
+    [
+     "hacettepe",
+     29.704
+    ],
+    [
+     "bilkentu",
+     31.36
+    ],
+    [
+     "bilkentc",
+     33.116
+    ],
+    [
+     "bsh",
+     35.442
+    ],
+    [
+     "odtutk",
+     37.355
+    ],
+    [
+     "odtum",
+     38.256
+    ],
+    [
+     "yuzuncuyil",
+     40.464
+    ],
+    [
+     "ehlibeyt",
+     41.46
+    ],
+    [
+     "sokullu",
+     43.118
+    ],
+    [
+     "dikmenvadisi",
+     43.816
+    ],
+    [
+     "cinnah",
+     45.716
+    ],
+    [
+     "gopc",
+     46.893
+    ],
+    [
+     "byesat",
+     47.785
+    ],
+    [
+     "asikpasa",
+     48.634
+    ],
+    [
+     "akdere",
+     49.73
+    ],
+    [
+     "peyami5",
+     50.37
+    ],
+    [
+     "tuzlucayir",
+     51.284
+    ],
+    [
+     "mamak",
+     52.421
+    ]
+   ]
+  },
+  "M6": {
+   "top_kmh": 80,
+   "cars": 3,
+   "train_capacity": 620,
+   "stop_s": 30,
+   "average_kmh_before": 41,
+   "stops": [
+    [
+     "gar",
+     0.0
+    ],
+    [
+     "abb",
+     0.918
+    ],
+    [
+     "akkopru",
+     2.079
+    ],
+    [
+     "etlik",
+     3.373
+    ],
+    [
+     "antares",
+     4.36
+    ],
+    [
+     "etlikm",
+     5.425
+    ],
+    [
+     "ayvali",
+     6.502
+    ],
+    [
+     "yayla",
+     7.552
+    ],
+    [
+     "ovacik7",
+     8.413
+    ],
+    [
+     "forum6",
+     9.466
+    ],
+    [
+     "forum",
+     10.204
+    ],
+    [
+     "kanuni7",
+     12.496
+    ],
+    [
+     "kafkas7",
+     14.298
+    ],
+    [
+     "karakaya7",
+     15.489
+    ],
+    [
+     "baglum",
+     16.685
+    ]
+   ]
+  },
+  "M7": {
+   "top_kmh": 100,
+   "cars": 3,
+   "train_capacity": 620,
+   "stop_s": 30,
+   "average_kmh_before": 48,
+   "stops": [
+    [
+     "sincan",
+     0.0
+    ],
+    [
+     "plevne",
+     1.303
+    ],
+    [
+     "sapka",
+     2.385
+    ],
+    [
+     "optimum",
+     4.91
+    ],
+    [
+     "sekerfab",
+     6.463
+    ],
+    [
+     "hipodrom75",
+     9.711
+    ],
+    [
+     "ybati",
+     10.931
+    ],
+    [
+     "ergazi",
+     12.259
+    ],
+    [
+     "batikent",
+     14.538
+    ],
+    [
+     "ostimosb",
+     16.385
+    ],
+    [
+     "iveosb",
+     18.553
+    ],
+    [
+     "karsiyaka",
+     20.23
+    ],
+    [
+     "kaletepe",
+     21.982
+    ],
+    [
+     "sentepe",
+     23.435
+    ],
+    [
+     "pamuklar",
+     24.774
+    ],
+    [
+     "etlikm",
+     25.478
+    ],
+    [
+     "incirli",
+     26.946
+    ],
+    [
+     "ciceklim",
+     28.696
+    ],
+    [
+     "belediye",
+     29.793
+    ],
+    [
+     "aydinlikevler",
+     32.363
+    ],
+    [
+     "siteler",
+     34.008
+    ],
+    [
+     "onder",
+     35.382
+    ],
+    [
+     "huseyingazi",
+     37.721
+    ],
+    [
+     "mamak",
+     38.69
+    ],
+    [
+     "misket",
+     39.471
+    ],
+    [
+     "sahintepe",
+     40.497
+    ],
+    [
+     "sirintepe",
+     41.561
+    ],
+    [
+     "duralialic",
+     42.817
+    ],
+    [
+     "natoyolu",
+     43.984
+    ],
+    [
+     "yesilbayir",
+     47.06
+    ],
+    [
+     "yesilbayird",
+     48.097
+    ],
+    [
+     "yenibayindir",
+     49.042
+    ]
+   ]
+  },
+  "R": {
+   "top_kmh": 100,
+   "cars": 3,
+   "train_capacity": 620,
+   "stop_s": 30,
+   "average_kmh_before": 47,
+   "stops": [
+    [
+     "batikent",
+     0.0
+    ],
+    [
+     "ostimosb",
+     1.879
+    ],
+    [
+     "iveosb",
+     4.046
+    ],
+    [
+     "karsiyaka",
+     5.723
+    ],
+    [
+     "kaletepe",
+     7.475
+    ],
+    [
+     "sentepe",
+     8.927
+    ],
+    [
+     "pamuklar",
+     10.267
+    ],
+    [
+     "etlikm",
+     10.971
+    ],
+    [
+     "incirli",
+     12.439
+    ],
+    [
+     "ciceklim",
+     14.189
+    ],
+    [
+     "belediye",
+     15.285
+    ],
+    [
+     "aydinlikevler",
+     17.855
+    ],
+    [
+     "siteler",
+     19.5
+    ],
+    [
+     "onder",
+     20.874
+    ],
+    [
+     "huseyingazi",
+     23.212
+    ],
+    [
+     "mamak",
+     24.154
+    ],
+    [
+     "tuzlucayir",
+     25.299
+    ],
+    [
+     "peyami5",
+     26.212
+    ],
+    [
+     "akdere",
+     26.852
+    ],
+    [
+     "asikpasa",
+     27.949
+    ],
+    [
+     "byesat",
+     28.798
+    ],
+    [
+     "gopc",
+     29.689
+    ],
+    [
+     "cinnah",
+     30.866
+    ],
+    [
+     "dikmenvadisi",
+     32.766
+    ],
+    [
+     "sokullu",
+     33.464
+    ],
+    [
+     "ehlibeyt",
+     35.122
+    ],
+    [
+     "yuzuncuyil",
+     36.118
+    ],
+    [
+     "odtum",
+     38.326
+    ],
+    [
+     "odtutk",
+     39.226
+    ],
+    [
+     "bsh",
+     41.139
+    ],
+    [
+     "bilkentc",
+     43.464
+    ],
+    [
+     "bilkentu",
+     45.22
+    ],
+    [
+     "hacettepe",
+     46.876
+    ],
+    [
+     "mutlukent",
+     49.013
+    ],
+    [
+     "beysukent",
+     50.165
+    ],
+    [
+     "umitkoy",
+     51.976
+    ],
+    [
+     "mitmsb",
+     55.162
+    ],
+    [
+     "msblojman",
+     57.989
+    ],
+    [
+     "havaduragi",
+     59.882
+    ],
+    [
+     "sasmaz",
+     61.869
+    ],
+    [
+     "inonu",
+     62.882
+    ],
+    [
+     "batikent",
+     64.766
+    ]
+   ]
+  },
+  "M8": {
+   "top_kmh": 100,
+   "cars": 3,
+   "train_capacity": 620,
+   "stop_s": 30,
+   "average_kmh_before": 48,
+   "stops": [
+    [
+     "iveosb",
+     0.0
+    ],
+    [
+     "serhat",
+     1.485
+    ],
+    [
+     "macunkoy",
+     3.496
+    ],
+    [
+     "gimat",
+     5.15
+    ],
+    [
+     "marsandiz",
+     8.292
+    ],
+    [
+     "aoc",
+     9.373
+    ],
+    [
+     "bestepe",
+     11.238
+    ],
+    [
+     "sogutozu",
+     12.768
+    ],
+    [
+     "balgat",
+     13.503
+    ],
+    [
+     "ehlibeyt",
+     14.622
+    ],
+    [
+     "taurus",
+     15.708
+    ],
+    [
+     "cigdem",
+     16.61
+    ],
+    [
+     "gokkusagi",
+     17.615
+    ],
+    [
+     "ataturksitesi",
+     20.291
+    ],
+    [
+     "aymy",
+     22.601
+    ],
+    [
+     "tedk",
+     25.533
+    ],
+    [
+     "golbasik",
+     29.379
+    ]
+   ]
+  },
+  "M9": {
+   "top_kmh": 80,
+   "cars": 3,
+   "train_capacity": 620,
+   "stop_s": 30,
+   "average_kmh_before": 45,
+   "stops": [
+    [
+     "iveosb",
+     0.0
+    ],
+    [
+     "ivedikkoy",
+     2.005
+    ],
+    [
+     "avcilar9",
+     3.406
+    ],
+    [
+     "kubilay9",
+     4.939
+    ],
+    [
+     "yayla",
+     6.79
+    ],
+    [
+     "esertepe9",
+     8.32
+    ],
+    [
+     "atapark9",
+     9.197
+    ],
+    [
+     "kuscagiz9",
+     10.886
+    ],
+    [
+     "sehitler",
+     11.929
+    ],
+    [
+     "adnanm9",
+     13.554
+    ],
+    [
+     "kuzeyankara",
+     14.921
+    ],
+    [
+     "yesiltepe9",
+     16.485
+    ],
+    [
+     "yesiloz9",
+     17.869
+    ],
+    [
+     "yildiztepe9",
+     18.8
+    ],
+    [
+     "dogantepe9",
+     20.209
+    ],
+    [
+     "orhank9",
+     21.659
+    ],
+    [
+     "feridun9",
+     22.609
+    ],
+    [
+     "besik9",
+     23.647
+    ],
+    [
+     "karapurcek9",
+     25.61
+    ]
+   ]
+  },
+  "M10": {
+   "top_kmh": 80,
+   "cars": 3,
+   "train_capacity": 680,
+   "stop_s": 30,
+   "average_kmh_before": 34,
+   "stops": [
+    [
+     "ehlibeyt",
+     0.0
+    ],
+    [
+     "oguzlar6",
+     0.811
+    ],
+    [
+     "nasuhakar",
+     1.542
+    ],
+    [
+     "millikut",
+     2.321
+    ],
+    [
+     "anitkabir",
+     3.319
+    ],
+    [
+     "bahceli6",
+     4.149
+    ],
+    [
+     "besevler",
+     4.71
+    ],
+    [
+     "gaziu",
+     5.261
+    ],
+    [
+     "hipodrom",
+     6.307
+    ],
+    [
+     "akkopru",
+     7.287
+    ],
+    [
+     "iskitler",
+     8.153
+    ],
+    [
+     "gulhane",
+     9.335
+    ],
+    [
+     "etlikmeydani",
+     10.441
+    ],
+    [
+     "tevfiksaglam",
+     11.218
+    ],
+    [
+     "incirli",
+     11.814
+    ],
+    [
+     "kolayli",
+     12.606
+    ],
+    [
+     "mayis6",
+     13.231
+    ],
+    [
+     "tepe6",
+     14.185
+    ],
+    [
+     "yakacik",
+     14.875
+    ],
+    [
+     "kuyubasi",
+     15.604
+    ],
+    [
+     "adnanm9",
+     16.821
+    ],
+    [
+     "kosk6",
+     17.516
+    ],
+    [
+     "bademlik6",
+     18.4
+    ]
+   ]
+  },
+  "B1": {
+   "top_kmh": 100,
+   "cars": 6,
+   "train_capacity": 1105,
+   "stop_s": 40,
+   "average_kmh_before": 58,
+   "stops": [
+    [
+     "kazan",
+     0.0
+    ],
+    [
+     "akcaoren",
+     5.662
+    ],
+    [
+     "yk2",
+     9.363
+    ],
+    [
+     "yk1",
+     11.609
+    ],
+    [
+     "sosb",
+     15.653
+    ],
+    [
+     "sincan",
+     18.851
+    ],
+    [
+     "lale",
+     20.242
+    ],
+    [
+     "elvankent",
+     21.841
+    ],
+    [
+     "eryaman",
+     23.187
+    ],
+    [
+     "ozgunes",
+     24.944
+    ],
+    [
+     "etimesgut",
+     26.235
+    ],
+    [
+     "havaduragi",
+     28.691
+    ],
+    [
+     "yildirim",
+     30.589
+    ],
+    [
+     "behicbey",
+     34.689
+    ],
+    [
+     "marsandiz",
+     37.322
+    ],
+    [
+     "gazi",
+     39.01
+    ],
+    [
+     "gazimh",
+     40.633
+    ],
+    [
+     "hipodrom",
+     41.844
+    ],
+    [
+     "gar",
+     43.801
+    ],
+    [
+     "sihhiye",
+     45.089
+    ],
+    [
+     "kurtulusb",
+     46.251
+    ],
+    [
+     "cebeci",
+     47.193
+    ],
+    [
+     "demirb",
+     48.172
+    ],
+    [
+     "saimekadin",
+     49.278
+    ],
+    [
+     "mamak",
+     50.942
+    ],
+    [
+     "bagderesi",
+     52.215
+    ],
+    [
+     "uregil",
+     53.116
+    ],
+    [
+     "kostence",
+     55.064
+    ],
+    [
+     "kayas",
+     56.323
+    ],
+    [
+     "mavigol",
+     58.636
+    ],
+    [
+     "gokceyurt",
+     65.134
+    ],
+    [
+     "lalahan",
+     71.255
+    ],
+    [
+     "hasanoglan",
+     75.812
+    ],
+    [
+     "roketsan",
+     85.55
+    ],
+    [
+     "elmadag",
+     88.016
+    ]
+   ]
+  },
+  "B1K": {
+   "top_kmh": 100,
+   "cars": 6,
+   "train_capacity": 1105,
+   "stop_s": 40,
+   "average_kmh_before": 58,
+   "stops": [
+    [
+     "sosb",
+     0.0
+    ],
+    [
+     "cezaevi",
+     5.783
+    ],
+    [
+     "akinci",
+     8.643
+    ],
+    [
+     "tusas",
+     12.677
+    ],
+    [
+     "bitik",
+     17.86
+    ],
+    [
+     "yildirimb",
+     26.108
+    ],
+    [
+     "satikadin",
+     28.2
+    ],
+    [
+     "kahramankazan",
+     29.159
+    ]
+   ]
+  },
+  "B1P": {
+   "top_kmh": 100,
+   "cars": 6,
+   "train_capacity": 1105,
+   "stop_s": 40,
+   "average_kmh_before": 60,
+   "stops": [
+    [
+     "sincan",
+     0.0
+    ],
+    [
+     "sazpinari",
+     1.853
+    ],
+    [
+     "turkobasi",
+     23.83
+    ],
+    [
+     "malikoy",
+     28.551
+    ],
+    [
+     "temelli",
+     36.357
+    ],
+    [
+     "poyraz",
+     42.258
+    ],
+    [
+     "yenidogan",
+     46.742
+    ],
+    [
+     "polatli",
+     62.512
+    ]
+   ]
+  },
+  "T1": {
+   "top_kmh": 90,
+   "cars": 2,
+   "train_capacity": 525,
+   "stop_s": 30,
+   "average_kmh_before": 58,
+   "stops": [
+    [
+     "ybu",
+     0.0
+    ],
+    [
+     "esenbogamerkez",
+     4.57
+    ],
+    [
+     "guldarpi",
+     7.539
+    ],
+    [
+     "sunlu",
+     10.61
+    ],
+    [
+     "cubuksanayi",
+     13.935
+    ],
+    [
+     "cubukcum",
+     15.482
+    ],
+    [
+     "cubukmerkez",
+     16.913
+    ]
+   ]
+  },
+  "T2": {
+   "top_kmh": 50,
+   "cars": 1,
+   "train_capacity": 263,
+   "stop_s": 0,
+   "average_kmh_before": 24,
+   "stops": [
+    [
+     "etlikm",
+     0.0
+    ],
+    [
+     "kasalar",
+     1.334
+    ],
+    [
+     "asagieglence",
+     1.806
+    ],
+    [
+     "gulhane",
+     2.779
+    ],
+    [
+     "ziraat",
+     3.353
+    ],
+    [
+     "diskapi",
+     4.221
+    ],
+    [
+     "cankiri2",
+     5.339
+    ],
+    [
+     "ulusM",
+     6.047
+    ],
+    [
+     "denizciler",
+     6.767
+    ],
+    [
+     "hamamonu",
+     7.662
+    ],
+    [
+     "ulucanlar",
+     8.568
+    ],
+    [
+     "demirb",
+     9.78
+    ],
+    [
+     "gulveren",
+     10.788
+    ],
+    [
+     "dirilis",
+     11.596
+    ],
+    [
+     "mebs",
+     12.313
+    ],
+    [
+     "huseyingazi",
+     13.074
+    ],
+    [
+     "harman",
+     13.644
+    ],
+    [
+     "mamak",
+     14.146
+    ]
+   ],
+   "fixed_average_kmh": 24
+  },
+  "T3": {
+   "top_kmh": 70,
+   "cars": 2,
+   "train_capacity": 525,
+   "stop_s": 30,
+   "average_kmh_before": 38,
+   "stops": [
+    [
+     "siteler",
+     0.0
+    ],
+    [
+     "ulubey",
+     1.343
+    ],
+    [
+     "battalgazi9",
+     2.932
+    ],
+    [
+     "ekin9",
+     4.977
+    ],
+    [
+     "basak9",
+     6.133
+    ],
+    [
+     "karapurcek9",
+     7.726
+    ],
+    [
+     "muradiye9",
+     8.732
+    ],
+    [
+     "altinkoy9",
+     9.815
+    ],
+    [
+     "besikkaya9",
+     11.139
+    ],
+    [
+     "baspinar9",
+     13.247
+    ],
+    [
+     "yildizcad3",
+     14.091
+    ],
+    [
+     "ogretmen3",
+     15.659
+    ],
+    [
+     "solfasol",
+     16.413
+    ],
+    [
+     "yildiztepe9",
+     17.253
+    ],
+    [
+     "gunesevler9",
+     18.586
+    ],
+    [
+     "seyfid",
+     19.899
+    ],
+    [
+     "siteler",
+     20.496
+    ]
+   ]
+  },
+  "T4": {
+   "top_kmh": 70,
+   "cars": 2,
+   "train_capacity": 525,
+   "stop_s": 30,
+   "average_kmh_before": 41,
+   "stops": [
+    [
+     "havaduragi",
+     0.0
+    ],
+    [
+     "turkkizilayi",
+     1.086
+    ],
+    [
+     "etimesgut",
+     2.369
+    ],
+    [
+     "agustos4",
+     3.209
+    ],
+    [
+     "hikmetozer4",
+     4.079
+    ],
+    [
+     "mehmetakif4",
+     5.147
+    ],
+    [
+     "ahielvan",
+     6.088
+    ],
+    [
+     "elvankentL",
+     7.111
+    ],
+    [
+     "ayyildizL",
+     8.057
+    ],
+    [
+     "oguzlarL",
+     9.423
+    ],
+    [
+     "osmanliL",
+     10.627
+    ],
+    [
+     "andicenL",
+     11.673
+    ],
+    [
+     "pinarbasiL",
+     12.672
+    ],
+    [
+     "malazgirtL",
+     13.625
+    ],
+    [
+     "ataturkL",
+     15.099
+    ],
+    [
+     "sincan",
+     16.557
+    ],
+    [
+     "ahievranL",
+     18.1
+    ],
+    [
+     "sdhL",
+     20.218
+    ],
+    [
+     "torekent",
+     21.563
+    ]
+   ]
+  },
+  "T5": {
+   "top_kmh": 50,
+   "cars": 2,
+   "train_capacity": 525,
+   "stop_s": 0,
+   "average_kmh_before": 28,
+   "fixed_average_kmh": 28,
+   "stops": [
+    [
+     "yk1",
+     0.0
+    ],
+    [
+     "ahmetcicek",
+     0.699
+    ],
+    [
+     "iksan",
+     1.306
+    ],
+    [
+     "ekim29",
+     1.928
+    ],
+    [
+     "menderesy",
+     2.613
+    ],
+    [
+     "yk2",
+     3.252
+    ],
+    [
+     "sanayisitesi",
+     3.988
+    ],
+    [
+     "fevzicakmak",
+     4.679
+    ],
+    [
+     "vuralbaylan",
+     5.354
+    ],
+    [
+     "bucuk",
+     6.101
+    ],
+    [
+     "yasemin",
+     6.797
+    ],
+    [
+     "mustafakemaly",
+     7.441
+    ],
+    [
+     "inonuy",
+     8.069
+    ],
+    [
+     "yk1",
+     8.781
+    ]
+   ]
+  },
+  "T6": {
+   "top_kmh": 70,
+   "cars": 1,
+   "train_capacity": 263,
+   "stop_s": 30,
+   "average_kmh_before": 37,
+   "stops": [
+    [
+     "umitkoy",
+     0.0
+    ],
+    [
+     "galleria2",
+     1.114
+    ],
+    [
+     "cayyolumh2",
+     2.304
+    ],
+    [
+     "bangabandhu2",
+     3.066
+    ],
+    [
+     "kislali1",
+     3.964
+    ],
+    [
+     "dorapark1",
+     4.855
+    ],
+    [
+     "alacaatli2",
+     5.959
+    ],
+    [
+     "alacaatli1",
+     7.649
+    ],
+    [
+     "dodurga1",
+     9.411
+    ]
+   ]
+  },
+  "T7": {
+   "top_kmh": 70,
+   "cars": 2,
+   "train_capacity": 525,
+   "stop_s": 30,
+   "average_kmh_before": 41,
+   "stops": [
+    [
+     "susuz11",
+     0.0
+    ],
+    [
+     "susuzg11",
+     1.539
+    ],
+    [
+     "goksu5",
+     3.201
+    ],
+    [
+     "goksup11",
+     4.287
+    ],
+    [
+     "eryaman12",
+     5.871
+    ],
+    [
+     "osmanavci11",
+     6.779
+    ],
+    [
+     "altay11",
+     7.575
+    ],
+    [
+     "optimum",
+     8.617
+    ],
+    [
+     "eryaman",
+     10.612
+    ],
+    [
+     "ahielvanc",
+     11.393
+    ],
+    [
+     "ayyildizL",
+     12.594
+    ],
+    [
+     "orucgazi",
+     14.01
+    ],
+    [
+     "saraycikt",
+     14.915
+    ],
+    [
+     "saraycik",
+     16.823
+    ],
+    [
+     "pinarbasi11",
+     17.565
+    ],
+    [
+     "yenipecenek",
+     19.921
+    ]
+   ]
+  },
+  "T8": {
+   "top_kmh": 70,
+   "cars": 2,
+   "train_capacity": 525,
+   "stop_s": 30,
+   "average_kmh_before": 50,
+   "stops": [
+    [
+     "baglica",
+     0.0
+    ],
+    [
+     "yenibaglica",
+     1.662
+    ],
+    [
+     "yapoyak",
+     5.733
+    ],
+    [
+     "yapracik",
+     7.32
+    ],
+    [
+     "atayurt",
+     11.309
+    ],
+    [
+     "yukyurtcu",
+     13.833
+    ],
+    [
+     "cankayau",
+     14.755
+    ],
+    [
+     "turkuaz",
+     15.916
+    ]
+   ]
+  },
+  "T9": {
+   "top_kmh": 90,
+   "cars": 2,
+   "train_capacity": 525,
+   "stop_s": 30,
+   "average_kmh_before": 59,
+   "stops": [
+    [
+     "mogan",
+     0.0
+    ],
+    [
+     "karsiyakag",
+     1.178
+    ],
+    [
+     "golbasik",
+     2.464
+    ],
+    [
+     "golbasim",
+     3.996
+    ],
+    [
+     "bahcelg",
+     5.063
+    ],
+    [
+     "orencikg",
+     7.224
+    ],
+    [
+     "universiteler",
+     9.218
+    ],
+    [
+     "karaoglan",
+     14.052
+    ],
+    [
+     "aselsan",
+     18.406
+    ],
+    [
+     "ogulbey",
+     21.839
+    ],
+    [
+     "beynam",
+     29.429
+    ]
+   ]
+  },
+  "F1": {
+   "top_kmh": 36,
+   "cars": 2,
+   "train_capacity": 250,
+   "stop_s": 30,
+   "average_kmh_before": 26,
+   "stops": [
+    [
+     "kugulu",
+     0.0
+    ],
+    [
+     "atakule",
+     1.799
+    ],
+    [
+     "yildizF",
+     2.692
+    ],
+    [
+     "sancak",
+     4.023
+    ]
+   ]
+  },
+  "T10": {
+   "top_kmh": 70,
+   "cars": 2,
+   "train_capacity": 525,
+   "stop_s": 30,
+   "average_kmh_before": 54,
+   "stops": [
+    [
+     "fuar",
+     0.0
+    ],
+    [
+     "altinova9",
+     2.202
+    ],
+    [
+     "akyurtsan4",
+     6.688
+    ],
+    [
+     "bugduz4",
+     11.144
+    ],
+    [
+     "akyurt4",
+     13.982
+    ],
+    [
+     "yesiltepe4",
+     15.446
+    ]
+   ]
+  },
+  "T11": {
+   "top_kmh": 70,
+   "cars": 1,
+   "train_capacity": 263,
+   "stop_s": 30,
+   "average_kmh_before": 50,
+   "stops": [
+    [
+     "hacettepe",
+     0.0
+    ],
+    [
+     "beytepe12",
+     2.91
+    ],
+    [
+     "orhangazi12",
+     3.77
+    ],
+    [
+     "yavuz12",
+     6.063
+    ],
+    [
+     "ahlat12",
+     7.165
+    ],
+    [
+     "kizilcasar12",
+     8.334
+    ],
+    [
+     "atilim12",
+     9.472
+    ],
+    [
+     "baglar12",
+     10.419
+    ],
+    [
+     "incek12",
+     11.584
+    ]
+   ]
+  },
+  "T12": {
+   "top_kmh": 70,
+   "cars": 1,
+   "train_capacity": 263,
+   "stop_s": 30,
+   "average_kmh_before": 50,
+   "stops": [
+    [
+     "asikpasa",
+     0.0
+    ],
+    [
+     "turkozu13",
+     0.743
+    ],
+    [
+     "mutlu13",
+     1.971
+    ],
+    [
+     "fahri",
+     3.544
+    ],
+    [
+     "sahintepe",
+     4.379
+    ]
+   ]
+  },
+  "T13": {
+   "top_kmh": 70,
+   "cars": 1,
+   "train_capacity": 263,
+   "stop_s": 30,
+   "average_kmh_before": 50,
+   "stops": [
+    [
+     "pursakg",
+     0.0
+    ],
+    [
+     "yunusemre14",
+     1.767
+    ],
+    [
+     "kafile14",
+     3.049
+    ],
+    [
+     "cagatay14",
+     4.592
+    ],
+    [
+     "mimarsinan14",
+     5.363
+    ],
+    [
+     "beylerbeyi14",
+     6.162
+    ],
+    [
+     "pursakk",
+     7.134
+    ]
+   ]
+  },
+  "TF1": {
+   "top_kmh": 20,
+   "cars": 1,
+   "train_capacity": 10,
+   "stop_s": 0,
+   "average_kmh_before": 15,
+   "stops": [
+    [
+     "yenimahalle",
+     0.0
+    ],
+    [
+     "yemreG",
+     0.952
+    ],
+    [
+     "antenler",
+     1.54
+    ],
+    [
+     "sentepeGM",
+     2.647
+    ],
+    [
+     "sentepeG",
+     3.41
+    ],
+    [
+     "kubilayG",
+     4.232
+    ],
+    [
+     "cobanogluG",
+     5.468
+    ],
+    [
+     "yukseltepe9",
+     6.445
+    ]
+   ],
+   "fixed_average_kmh": 15
+  },
+  "TF2": {
+   "top_kmh": 20,
+   "cars": 1,
+   "train_capacity": 10,
+   "stop_s": 0,
+   "average_kmh_before": 18,
+   "stops": [
+    [
+     "huseyingazi",
+     0.0
+    ],
+    [
+     "altiagac",
+     0.886
+    ],
+    [
+     "karaagac",
+     1.354
+    ]
+   ],
+   "fixed_average_kmh": 18
+  },
+  "TF3": {
+   "top_kmh": 20,
+   "cars": 1,
+   "train_capacity": 10,
+   "stop_s": 0,
+   "average_kmh_before": 18,
+   "stops": [
+    [
+     "malazgirt",
+     0.0
+    ],
+    [
+     "murseluluc",
+     0.587
+    ],
+    [
+     "dikmentepe",
+     1.435
+    ]
+   ],
+   "fixed_average_kmh": 18
+  },
+  "TF4": {
+   "top_kmh": 20,
+   "cars": 1,
+   "train_capacity": 10,
+   "stop_s": 0,
+   "average_kmh_before": 18,
+   "stops": [
+    [
+     "ayvali",
+     0.0
+    ],
+    [
+     "yaylatepe",
+     0.546
+    ],
+    [
+     "yukesertepe",
+     1.361
+    ],
+    [
+     "kolayli",
+     2.358
+    ]
+   ],
+   "fixed_average_kmh": 18
+  }
+ },
+ "walk_links": [
+  [
+   "sentepe",
+   "sentepeGM"
+  ],
+  [
+   "gar",
+   "maltepe",
+   7
+  ],
+  [
+   "kurtulusa",
+   "kurtulusb",
+   5
+  ],
+  [
+   "forum",
+   "forum6",
+   12
+  ],
+  [
+   "kubilay9",
+   "sentepeG",
+   4
+  ],
+  [
+   "ulus",
+   "ulusM",
+   6
+  ]
+ ]
 }

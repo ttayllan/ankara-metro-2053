@@ -78,7 +78,7 @@ class Night:
         s.all, s.new, s.con, s.T = {}, {}, {}, {}; w = np.exp(-(s.t0 - 1440) / A["decay"]); s.when = w / w.sum(); day = sv.trains["weekday"]
         for kind in ("fs", "wk"):
             T, N = trains(sv.phases, sv.year, sv.ph, kind, o["ring"], o["express"], day); s.new[kind] = N; s.all[kind] = sorted(T + [(p, t + 1440) for p, t in day if t < 500], key=lambda x: x[1]); s.con[kind] = TB.connections(s.all[kind], IX)
-            q = S._run(s.con[kind], s.t0, skimw=s.when, change=sv.change); s.T[kind] = np.where(q["W"] > .6, q["T"] / np.maximum(q["W"], 1e-9), np.inf)
+            q = S._run(s.con[kind], s.t0, skimw=s.when, change=sv.change); W = q["W"][0]; s.T[kind] = np.where(W > .6, q["T"][0] / np.maximum(W, 1e-9), np.inf)
         s.lines = {q for k in s.new for q in (p["show"] for p, _ in s.new[k])}; s.on = np.zeros(NS, bool)
         for p, _ in s.new["fs"]:
             if p["show"] in NIGHT: s.on[[IX[x] for x in p["stops"]]] = True

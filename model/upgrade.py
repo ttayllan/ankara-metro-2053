@@ -1,10 +1,10 @@
 """Tests one upgrade against the plan: trips, riders by line, crowding, trains and costs. Nothing in data/ is changed.
 
-python3 upgrade.py --remove T5                                    without a line, or a section: "M5|umitkoy"
+python3 upgrade.py --remove T6                                    without a line, or a section: "M5|umitkoy"
 python3 upgrade.py --extend "M5 start: Fatih@39.957,32.572"       more stations before the first (start) or after the last (end); existing stations by id, several with ;
 python3 upgrade.py --insert "M7 after natoyolu: Peyami Safa@39.92,32.95"
-python3 upgrade.py --every M1=2.5 T8=3/5/10/7.5                   minutes between trains: peak, or peak/day/evening/weekend
-python3 upgrade.py --phase T5=2 --year 2038
+python3 upgrade.py --every M1=2.5 T9=3/5/10/7.5                   minutes between trains: peak, or peak/day/evening/weekend
+python3 upgrade.py --phase T6=2 --year 2038
 python3 upgrade.py --change kizilay=3                             minutes to change trains at a station
 python3 upgrade.py --file my.json                                 anything net.apply() takes, such as a new line
 Options: --year 2053, --cost 0.4 0.6 (billion $, low and high), --ids (list lines, sections and station ids)
@@ -15,15 +15,14 @@ import argparse, json, os, pickle, re, subprocess, sys, tempfile, time
 def measure(out, year):
     import net, model as M, plan, simulate as S, choose, measure as D
     from stages import stage, key, CORE, LAND, STORE
-    m = plan.Plan(); k = key(m.key, net.open_in(year), code=CORE + ("measure.py", "night.py", "timetable.py", "choose.py"), data=LAND)
+    m = plan.Plan(); m.state(year); k = key(m.key, net.open_in(year), code=CORE + ("measure.py", "night.py", "timetable.py", "choose.py"), data=LAND)
     def make():
-        sv = S.Service(M.PHASES, year); f = os.path.join(STORE, f"gondolas-{year}.pkl")
-        u = json.load(open(os.environ["UPGRADE"], encoding="utf-8")) if os.environ.get("UPGRADE") else {}
-        gondola = any(k.split("|")[0] in M.GONDOLA_CAP for w in ("extend", "insert", "lines", "remove", "every") for k in u.get(w, []))
-        if u and not gondola and os.path.exists(f): full = m.full[year] = pickle.load(open(f, "rb"))             # the same limits as in the plan, unless a gondola itself changes
-        else: full = m.fit_gondolas(year, sv); u or pickle.dump(full, open(f, "wb"))
-        Q = m.trips(year, sv)[1]; r = D.day(sv, Q, 3.); h = D.day(sv, m.trips(year, sv, **choose.high(year))[1], 3.); s = D.supply(sv, year)
-        return dict(trips=float(Q.sum()), change=float(r["tot"][5]), lines={l: float(v) for l, v in r["B"].items()}, stations={x: float(r["entries"][i]) for x, i in M.IX.items()}, peak={l: (v["load"], v["capacity"], v["at"]) for l, v in r["peak"].items()}, high={l: v["load"] / v["capacity"] for l, v in h["peak"].items()}, trains=s["trains"], run=s["run"], fleet=s["fleet"])
+        again = json.load(open(os.environ["UPGRADE"])).get("retime", []) if os.environ.get("UPGRADE") else []
+        if again:                                                                                 # light rail lines whose trains are timed again, as the upgrade moves the trains they meet
+            import align; sv = S.Service(M.PHASES, year); score = align.Score(year, m.trips(year, sv, passes=2)[1], sv)
+            for l in again: align.place(score, l, year, [dict(net.TT[str(year)][l])])
+        sv = S.Service(M.PHASES, year); n = 3 if os.environ.get("UPGRADE") else 2; Q = m.trips(year, sv, passes=n)[1]; r = D.day(sv, Q, 3.); h = D.day(sv, m.trips(year, sv, start=m.end, passes=1, crowd=False, **choose.high(year))[1], 3.); s = D.supply(sv, year)
+        return dict(trips=float(Q.sum()), change=float(r["tot"][5]), lines={l: float(v) for l, v in r["B"].items()}, stations={x: float(r["entries"][i]) for x, i in M.IX.items()}, peak={l: (v["load"], v["capacity"], v["at"]) for l, v in r["peak"].items()}, high={l: v["load"] / v["capacity"] for l, v in h["peak"].items()}, trains=s["trains"], run=s["run"], fleet=s["fleet"], changes={x: float(r["change"][i]) for x, i in M.IX.items()})
     pickle.dump(stage(f"base-{year}", k, make, quiet=True) if not os.environ.get("UPGRADE") else make(), open(out, "wb"))
 
 def spot(x, u, S):

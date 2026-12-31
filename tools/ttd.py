@@ -2,7 +2,7 @@
 import json, os, sys
 sys.path.insert(0, sys.argv[1]); os.chdir(sys.argv[1])
 import model as M, simulate as S, night
-sv = S.Service(M.PHASES, 2053); nt = night.Night(sv); ORDER = "A M1 M2 M3 AX M4 M5 M6 M7 R M8 M9 B1 T1 T2 T3 T4 T5 T6 T7 T8 T9 T10 T11 T12 T13 T14 F1 TF2 TF3 TF4".split()
+sv = S.Service(M.PHASES, 2053); nt = night.Night(sv); ORDER = "A M1 M2 M3 AX M4 M5 M6 M7 R M8 M9 M10 B1 T1 T2 T3 T4 T5 T6 T7 T8 T9 T10 T11 T12 T13 F1 TF4 TF2 TF3".split()
 q = lambda v: int(round(float(v) * 10 + 1e-7)); out = {}
 days = dict(wd=sv.trains["weekday"], we=sv.trains["weekend"], fs=nt.new["fs"], wk=nt.new["wk"])
 for l in ORDER:

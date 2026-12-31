@@ -1,0 +1,57 @@
+station,line,boardings_a_day,name
+kizilay,metro,50745,15 Temmuz Kızılay Millî İrade (M1 M2 M3)
+kizilay,ankaray,23747,15 Temmuz Kızılay Millî İrade (Ankaray)
+kizilay,kecioren,2259,15 Temmuz Kızılay Millî İrade (M4)
+sihhiye,metro,22778,Sıhhiye
+dikimevi,ankaray,21040,Dikimevi
+akkopru,metro,18911,Akköprü
+koru,metro,18531,Koru
+hastane1,metro,15689,Hastane
+millikut,metro,13929,Millî Kütüphane
+sogutozu,metro,13855,Söğütözü
+sogutozu,ankaray,1992,SOGUTOZU A!
+ostim,metro,12022,Ostim
+asti,ankaray,11626,AŞTİ
+batikent,metro,11194,Batıkent
+demetevler,metro,10059,Demetevler
+ulus,metro,10048,Ulus
+besevler,ankaray,9997,Beşevler
+ivedik,metro,9542,İvedik
+kurtulusa,ankaray,8789,Kurtuluş
+batimerkez,metro,8081,Batı Merkez
+yenimahalle,metro,7754,Yenimahalle
+tarim,metro,7451,Tarım Bakanlığı-Danıştay
+umitkoy,metro,7192,Ümitköy
+bilkent,metro,7155,Bilkent
+devletmh,metro,6533,Devlet Mahallesi/1910 Ankaragücü
+botanik,metro,6211,Botanik
+beytepe,metro,6083,Beytepe
+dutluk,kecioren,5967,Dutluk
+macunkoy,metro,5962,Macunköy
+torekent,metro,5774,OSB-Törekent
+maltepe,ankaray,5346,Maltepe
+kuyubasi,kecioren,5324,Kuyubaşı
+kolej,ankaray,5323,Kolej
+bahcelievler,ankaray,5181,Bahçelievler
+odtu,metro,5150,ODTÜ
+diskapi,kecioren,5076,Dışkapı
+sehitler,kecioren,5030,Şehitler
+fatih,metro,4923,Fatih
+mta,metro,4901,MTA
+belediye,kecioren,4774,Belediye
+cayyolu,metro,4640,Çayyolu
+gar,kecioren,4586,Gar
+anadolu,ankaray,4195,Anadolu/Anıtkabir
+necatibey,metro,3762,Necatibey
+mesa,metro,3609,Mesa
+akm,metro,3534,Atatürk Kültür Merkezi
+istanbulyolu,metro,3531,İstanbul Yolu
+mecidiye,kecioren,3498,Mecidiye
+gop,metro,3112,GOP
+demirtepe,ankaray,3062,Demirtepe
+harikalar,metro,2886,Harikalar Diyarı
+emek,ankaray,2572,Emek
+meteoroloji,kecioren,2173,Meteoroloji
+aski,kecioren,1684,ASKİ
+adliye,kecioren,613,Adliye
+eryaman12+eryaman5,metro,14889,Eryaman (both stations on one row)

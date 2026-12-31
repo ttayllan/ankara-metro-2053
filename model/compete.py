@@ -11,7 +11,8 @@ A = dict(theta=.035,                       # how strongly people react to a minu
          parallel=10.,                     # minutes added to a bus trip once direct buses that duplicate rail feed it instead; a change to another bus would cost 20, but some direct buses and dolmuş stay
          start=2.0, park=(1.0, 8.0),       # minutes to reach the car, and to park and walk where few or many people are around
          hh=2.9,                           # people in a household
-         growth={2025: 1., 2032: 1.05, 2038: 1.09, 2046: 1.12, 2053: 1.15})          # cars per person against 2025
+         growth={2025: 1., 2032: 1.05, 2038: 1.09, 2046: 1.12, 2053: 1.15},          # cars per person against 2025 if nothing holds them back
+         held={2025: 1., 2032: 1.011, 2038: 1.028, 2046: 1.042, 2053: 1.059})          # the plan: a limit on ownership keeps cars per person at today's level; these make up for the fewer cars near stations
 # cars per 1,000 people, relative to each other: estimates from TÜİK's 2023 household status by district; scaled so that the city matches the province's 367
 OWN = dict(Çankaya=500, Yenimahalle=430, Etimesgut=410, Gölbaşı=400, Keçiören=320, Pursaklar=300, Sincan=290, Mamak=280, Altındağ=230, Akyurt=330, Çubuk=330, Kahramankazan=340, Elmadağ=310)
 CITY = 367.
@@ -34,7 +35,7 @@ def fit():
     global _fit
     if _fit is not None: return _fit
     from scipy.optimize import lsq_linear
-    st = json.load(open(os.path.join(HERE, "data/network.json"), encoding="utf-8"))["stations"]; st.setdefault("pursaklar", dict(lat=40.039, lon=32.8998)); q = lambda s: np.array([[st[s]["lon"] * KX, st[s]["lat"] * KY]])
+    st = json.load(open(os.path.join(HERE, "data/network.json"), encoding="utf-8"))["stations"]; st.setdefault("pursaklar", dict(lat=40.039, lon=32.8998)); st.setdefault("mayis19", dict(lat=39.98832, lon=32.85241)); q = lambda s: np.array([[st[s]["lon"] * KX, st[s]["lat"] * KY]])
     r = list(csv.DictReader(open(os.path.join(HERE, "data/sampled_trips.csv"), encoding="utf-8"))); X = np.array([lengths(q(x["origin"]), q(x["destination"]), 60)[0][0, 0] for x in r]); o = []
     for c, pr in (("car_peak_min", 2.5), ("car_free_min", 1.7)):
         t = np.array([float(x[c]) for x in r]); o.append(lsq_linear(np.vstack([X / np.sqrt(t)[:, None], np.eye(7) * .3]), np.r_[np.sqrt(t), .3 * np.array([pr] * 6 + [4.])], bounds=(.8, 15)).x)
@@ -55,9 +56,9 @@ def grid(year, xy, jx, opp):
 def cars_per_1000(district, xy, res):
     c = np.array([OWN[x] for x in district], float); x, y = (xy - CENTRE).T; c = np.where((np.asarray(district) == "Çankaya") & ((x < -7.5) | (y < -6.5)), c * 1.25, c)       # Çayyolu, Yaşamkent, Oran and İncek: more cars than the rest of Çankaya
     return c * CITY / ((c * res).sum() / res.sum())
-def owners(year, district, cxy, cres, xy, housing, growth=None):
+def owners(year, district, cxy, cres, xy, housing, growth=None, fewer=1.):
     """Chance that a household has a car, at every cell; new housing counts as 10% above its district. Whether it is free for a trip depends on the purpose."""
-    c = cars_per_1000(district, cxy, cres); s = c[0] / OWN[district[0]] if district[0] != "Çankaya" else c.mean() / 400; new = np.array([OWN[d] * 1.1 * s for d, *_ in housing]); c = np.r_[c, new][:len(xy)] * (A["growth"][year] if growth is None else growth)
+    c = cars_per_1000(district, cxy, cres); s = c[0] / OWN[district[0]] if district[0] != "Çankaya" else c.mean() / 400; new = np.array([OWN[d] * 1.1 * s for d, *_ in housing]); c = np.r_[c, new][:len(xy)] * (A["held"][year] if growth is None else growth) * fewer
     return 1 - np.exp(-c / 1000 * A["hh"])
 def park(dens): a, b = A["park"]; return a + b * np.clip(np.asarray(dens) / 150000, 0, 1)
 def bus(km): a, b, w = A["bus"]; return a + b * km + w * A["wait"]

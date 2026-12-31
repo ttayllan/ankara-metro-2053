@@ -12,6 +12,7 @@ def day(sv, Q, dt=1.):
     for (l, a, b), v in o.items():
         w = hr(v) * TERM; h = int(w.argmax()); c = hr(n[l, a, b])[h] * CAP[l]
         if w[h] > pk.get(l, dict(load=0))["load"]: pk[l] = dict(load=w[h], at=(a, b), time=h * 30, capacity=c, hours=[float(x) for x in hr(v)[::2][:27] * TERM], room=[float(x) for x in hr(n[l, a, b])[::2][:27] * CAP[l]])
+    for l, v in pk.items(): a, b = v["at"]; z = np.zeros(72); v["back"] = [float(x) for x in hr(o.get((l, b, a), z))[::2][:27] * TERM]           # the same section the other way
     out["peak"] = pk; best = {}
     for (l, a, b), v in o.items():                                                            # sections M5 or M7 share with the Ring
         if l in LOOPS and ("R", a, b) in o:
@@ -41,4 +42,4 @@ def supply(sv, y, n=None):
         for p, t in n.new[k]: nk[p["show"]] = nk.get(p["show"], 0) + p["km"][-1] * w
     for l, v in nk.items(): km[l] += v
     cars = {l: f[l] * CARS[l] for l in f}; ck = {l: km[l] * CARS[l] for l in km}
-    return dict(night=sum(v * CARS[l] for l, v in nk.items()) * choose.CARKM, trains=f, cars=cars, train_km=km, car_km=ck, run=sum(ck.values()) * choose.CARKM, fleet=sum(cars.values()) * choose.CARYEAR)
+    return dict(night=sum(v * (CARS[l] * choose.CARKM + choose.TRAINKM) for l, v in nk.items()), trains=f, cars=cars, train_km=km, car_km=ck, run=sum(ck.values()) * choose.CARKM + sum(km.values()) * choose.TRAINKM, fleet=sum(cars.values()) * choose.CARYEAR)

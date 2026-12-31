@@ -6,7 +6,7 @@ import numpy as np
 NAMES = ["work", "school", "university", "health", "other"]
 SHARE = np.array([.435, .10, .05, .07, .345])          # health from hospital visits: about 150,000 patients on a weekday and their companions; trips not from home are counted with other
 SERVIS = np.array([.17, .45, 0., 0., 0.])              # taken by contracted minibuses, out of rail's reach; at industrial zones more, elsewhere less (P["industry_weight"] in model.py)
-CAR = np.array([.80, .30, .35, 1., 1.])                # chance that a household's car is free for the trip: one person takes it to work, errands and hospital visits are often made together
+CAR = np.array([.88, .42, .47, 1., 1.])                # chance that someone from a household with a car can go by car, at the wheel or as a passenger; set so that 13% of today's rail riders come to the station by car, as in the 2007 survey
 KM = np.array([1.13, .60, 1.26, 1.0, .90])             # length against the average trip
 WEEKDAY = np.array([.93, 1., .95, .93, .72])           # share of a week's trips made from Monday to Friday
 OPEN = SHARE * (1 - SERVIS)                            # trips that choose between rail, car and bus

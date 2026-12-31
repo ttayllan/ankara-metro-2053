@@ -14,7 +14,7 @@ def from_site(t, lang):
     return t.replace(a, "<!doctype html><html><head>", 1).replace(b, "", 1)
 def geojson(P):
     Y = ["2025", "2032", "2038", "2046", "2053"]; ME = {m["k"]: m for m in P["meta"]}; xy = lambda x, y: [round(31.9 + x * 2e-5, 5), round(39.4 + y * 2e-5, 5)]; nm = lambda s: P["st"][s][0]
-    ST = dict(op=("Operating", "op", ""), uc=("Under construction", "uc", "10 6"), pl=("Planned", "pl", "14 8"), ct=("Contracted", "pl", "14 8"), pr=("Proposed in this plan", "pr", "2 9")); KD = dict(t="mapped railway track", s="suggested, along streets", f="indicative curve", x="direct between stations")
+    ST = dict(op=("Operating", "op", ""), uc=("Under construction", "uc", "10 6"), pl=("Planned", "pl", "14 8"), ct=("Contracted", "pl", "14 8"), pr=("Proposed in this plan", "pr", "2 9")); KD = dict(t="mapped railway track", s="suggested, along streets", o="official route, as mapped", f="indicative curve", x="direct between stations")
     F, op, at = [], {}, {}
     for l in P["lines"]:
         k = l["k"]; m = ME[k]; w = 3 if k[0] in "TFG" or k in ("R", "AX") else 5
